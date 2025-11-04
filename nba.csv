@@ -1,0 +1,3787 @@
+,H,A,Result
+0,Boston Celtics,Philadelphia 76ers,126 - 117
+1,Golden State Warriors,Los Angeles Lakers,123 - 109
+2,Detroit Pistons,Orlando Magic,113 - 109
+3,Indiana Pacers,Washington Wizards,107 - 114
+4,Atlanta Hawks,Houston Rockets,117 - 107
+5,Brooklyn Nets,New Orleans Pelicans,108 - 130
+6,Miami Heat,Chicago Bulls,108 - 116
+7,Toronto Raptors,Cleveland Cavaliers,108 - 105
+8,Memphis Grizzlies,New York Knicks,115 - 112
+9,Minnesota Timberwolves,Oklahoma City Thunder,115 - 108
+10,San Antonio Spurs,Charlotte Hornets,102 - 129
+11,Utah Jazz,Denver Nuggets,123 - 102
+12,Phoenix Suns,Dallas Mavericks,107 - 105
+13,Sacramento Kings,Portland Trail Blazers,108 - 115
+14,Philadelphia 76ers,Milwaukee Bucks,88 - 90
+15,Los Angeles Lakers,LA Clippers,97 - 103
+16,Charlotte Hornets,New Orleans Pelicans,112 - 124
+17,Indiana Pacers,San Antonio Spurs,134 - 137
+18,Washington Wizards,Chicago Bulls,102 - 100
+19,Atlanta Hawks,Orlando Magic,108 - 98
+20,Brooklyn Nets,Toronto Raptors,109 - 105
+21,Miami Heat,Boston Celtics,104 - 111
+22,New York Knicks,Detroit Pistons,130 - 106
+23,Houston Rockets,Memphis Grizzlies,122 - 129
+24,Minnesota Timberwolves,Utah Jazz,126 - 132
+25,Golden State Warriors,Denver Nuggets,123 - 128
+26,Portland Trail Blazers,Phoenix Suns,113 - 111
+27,Philadelphia 76ers,San Antonio Spurs,105 - 114
+28,Indiana Pacers,Detroit Pistons,124 - 115
+29,Orlando Magic,Boston Celtics,120 - 126
+30,Miami Heat,Toronto Raptors,112 - 109
+31,Chicago Bulls,Cleveland Cavaliers,96 - 128
+32,Milwaukee Bucks,Houston Rockets,125 - 105
+33,Dallas Mavericks,Memphis Grizzlies,137 - 96
+34,Denver Nuggets,Oklahoma City Thunder,122 - 117
+35,Sacramento Kings,LA Clippers,109 - 111
+36,Los Angeles Lakers,Portland Trail Blazers,104 - 106
+37,Atlanta Hawks,Charlotte Hornets,109 - 126
+38,Cleveland Cavaliers,Washington Wizards,117 - 107
+39,New Orleans Pelicans,Utah Jazz,121 - 122
+40,Oklahoma City Thunder,Minnesota Timberwolves,106 - 116
+41,Golden State Warriors,Sacramento Kings,130 - 125
+42,LA Clippers,Phoenix Suns,95 - 112
+43,Philadelphia 76ers,Indiana Pacers,120 - 106
+44,Miami Heat,Toronto Raptors,90 - 98
+45,New York Knicks,Orlando Magic,115 - 102
+46,Chicago Bulls,Boston Celtics,120 - 102
+47,Houston Rockets,Utah Jazz,114 - 108
+48,Memphis Grizzlies,Brooklyn Nets,134 - 124
+49,Minnesota Timberwolves,San Antonio Spurs,106 - 115
+50,Portland Trail Blazers,Denver Nuggets,135 - 110
+51,Washington Wizards,Detroit Pistons,120 - 99
+52,New Orleans Pelicans,Dallas Mavericks,113 - 111
+53,Oklahoma City Thunder,LA Clippers,108 - 94
+54,Phoenix Suns,Golden State Warriors,134 - 105
+55,Cleveland Cavaliers,Orlando Magic,103 - 92
+56,Detroit Pistons,Atlanta Hawks,113 - 118
+57,New York Knicks,Charlotte Hornets,134 - 131
+58,Toronto Raptors,Philadelphia 76ers,119 - 109
+59,Milwaukee Bucks,Brooklyn Nets,110 - 99
+60,Chicago Bulls,Indiana Pacers,124 - 109
+61,Minnesota Timberwolves,San Antonio Spurs,134 - 122
+62,Utah Jazz,Houston Rockets,109 - 101
+63,Denver Nuggets,Los Angeles Lakers,110 - 99
+64,Portland Trail Blazers,Miami Heat,98 - 119
+65,Brooklyn Nets,Dallas Mavericks,125 - 129
+66,Oklahoma City Thunder,LA Clippers,118 - 110
+67,Golden State Warriors,Miami Heat,123 - 110
+68,Sacramento Kings,Memphis Grizzlies,110 - 125
+69,Detroit Pistons,Atlanta Hawks,112 - 136
+70,Orlando Magic,Charlotte Hornets,113 - 93
+71,Boston Celtics,Cleveland Cavaliers,123 - 132
+72,Toronto Raptors,Philadelphia 76ers,90 - 112
+73,Washington Wizards,Indiana Pacers,117 - 127
+74,Milwaukee Bucks,New York Knicks,119 - 108
+75,Minnesota Timberwolves,Los Angeles Lakers,111 - 102
+76,San Antonio Spurs,Chicago Bulls,129 - 124
+77,Denver Nuggets,Utah Jazz,117 - 101
+78,Phoenix Suns,New Orleans Pelicans,124 - 111
+79,Portland Trail Blazers,Houston Rockets,125 - 111
+80,Sacramento Kings,Miami Heat,119 - 113
+81,Charlotte Hornets,Golden State Warriors,120 - 113
+82,Brooklyn Nets,Indiana Pacers,116 - 125
+83,Chicago Bulls,Philadelphia 76ers,109 - 114
+84,Milwaukee Bucks,Atlanta Hawks,123 - 115
+85,Dallas Mavericks,Oklahoma City Thunder,111 - 117
+86,Utah Jazz,Memphis Grizzlies,124 - 123
+87,LA Clippers,New Orleans Pelicans,91 - 112
+88,Boston Celtics,Washington Wizards,112 - 94
+89,Cleveland Cavaliers,New York Knicks,121 - 108
+90,Detroit Pistons,Golden State Warriors,128 - 114
+91,San Antonio Spurs,Minnesota Timberwolves,107 - 98
+92,Dallas Mavericks,Orlando Magic,114 - 105
+93,Phoenix Suns,Houston Rockets,124 - 109
+94,Los Angeles Lakers,Denver Nuggets,121 - 110
+95,Charlotte Hornets,Sacramento Kings,108 - 115
+96,Washington Wizards,Philadelphia 76ers,111 - 118
+97,Brooklyn Nets,Indiana Pacers,116 - 109
+98,Toronto Raptors,Atlanta Hawks,139 - 109
+99,Milwaukee Bucks,Detroit Pistons,110 - 108
+100,Utah Jazz,Memphis Grizzlies,121 - 105
+101,LA Clippers,Houston Rockets,95 - 93
+102,Brooklyn Nets,Chicago Bulls,99 - 108
+103,Miami Heat,Golden State Warriors,116 - 109
+104,Oklahoma City Thunder,Orlando Magic,116 - 108
+105,Phoenix Suns,Minnesota Timberwolves,116 - 107
+106,Philadelphia 76ers,Washington Wizards,111 - 121
+107,Cleveland Cavaliers,Boston Celtics,114 - 113
+108,Miami Heat,Sacramento Kings,110 - 107
+109,New York Knicks,Atlanta Hawks,99 - 112
+110,Chicago Bulls,Charlotte Hornets,106 - 88
+111,Houston Rockets,LA Clippers,101 - 109
+112,Milwaukee Bucks,Detroit Pistons,116 - 91
+113,San Antonio Spurs,Toronto Raptors,100 - 143
+114,Dallas Mavericks,Utah Jazz,103 - 100
+115,Portland Trail Blazers,Memphis Grizzlies,106 - 111
+116,Los Angeles Lakers,New Orleans Pelicans,120 - 117
+117,Orlando Magic,Golden State Warriors,130 - 129
+118,Oklahoma City Thunder,Denver Nuggets,110 - 122
+119,Detroit Pistons,Cleveland Cavaliers,88 - 112
+120,Indiana Pacers,Miami Heat,101 - 99
+121,Philadelphia 76ers,New York Knicks,104 - 106
+122,Washington Wizards,Brooklyn Nets,86 - 128
+123,Boston Celtics,Chicago Bulls,123 - 119
+124,Memphis Grizzlies,Charlotte Hornets,130 - 99
+125,San Antonio Spurs,LA Clippers,106 - 113
+126,Dallas Mavericks,Toronto Raptors,111 - 110
+127,New Orleans Pelicans,Golden State Warriors,114 - 105
+128,Minnesota Timberwolves,Milwaukee Bucks,102 - 115
+129,Phoenix Suns,Portland Trail Blazers,106 - 108
+130,Los Angeles Lakers,Utah Jazz,116 - 130
+131,Orlando Magic,Sacramento Kings,123 - 126
+132,Charlotte Hornets,Brooklyn Nets,94 - 98
+133,Atlanta Hawks,New Orleans Pelicans,124 - 121
+134,New York Knicks,Boston Celtics,118 - 133
+135,Milwaukee Bucks,Oklahoma City Thunder,108 - 94
+136,Minnesota Timberwolves,Houston Rockets,129 - 117
+137,Denver Nuggets,San Antonio Spurs,126 - 101
+138,Phoenix Suns,Portland Trail Blazers,102 - 82
+139,Los Angeles Lakers,Cleveland Cavaliers,100 - 114
+140,Toronto Raptors,Chicago Bulls,113 - 104
+141,Memphis Grizzlies,Washington Wizards,103 - 97
+142,LA Clippers,Utah Jazz,102 - 110
+143,Charlotte Hornets,Washington Wizards,100 - 108
+144,Orlando Magic,Houston Rockets,127 - 134
+145,Detroit Pistons,Oklahoma City Thunder,112 - 103
+146,Indiana Pacers,New Orleans Pelicans,129 - 122
+147,Philadelphia 76ers,Phoenix Suns,100 - 88
+148,Atlanta Hawks,Milwaukee Bucks,117 - 98
+149,Miami Heat,Portland Trail Blazers,107 - 110
+150,Chicago Bulls,Toronto Raptors,111 - 97
+151,Memphis Grizzlies,Boston Celtics,106 - 109
+152,Minnesota Timberwolves,New York Knicks,107 - 120
+153,San Antonio Spurs,Denver Nuggets,109 - 115
+154,Dallas Mavericks,Brooklyn Nets,96 - 94
+155,Golden State Warriors,Sacramento Kings,116 - 113
+156,Utah Jazz,Los Angeles Lakers,139 - 116
+157,LA Clippers,Cleveland Cavaliers,119 - 117
+158,Orlando Magic,Dallas Mavericks,94 - 87
+159,Charlotte Hornets,Portland Trail Blazers,95 - 105
+160,Indiana Pacers,Denver Nuggets,119 - 122
+161,Atlanta Hawks,Utah Jazz,119 - 125
+162,Boston Celtics,Detroit Pistons,128 - 112
+163,Brooklyn Nets,New York Knicks,112 - 85
+164,Toronto Raptors,Houston Rockets,116 - 109
+165,Chicago Bulls,New Orleans Pelicans,111 - 115
+166,Minnesota Timberwolves,Phoenix Suns,117 - 129
+167,Oklahoma City Thunder,Milwaukee Bucks,132 - 136
+168,San Antonio Spurs,Memphis Grizzlies,122 - 124
+169,LA Clippers,Los Angeles Lakers,114 - 101
+170,Sacramento Kings,Cleveland Cavaliers,127 - 120
+171,Washington Wizards,Dallas Mavericks,113 - 105
+172,Atlanta Hawks,Philadelphia 76ers,104 - 95
+173,Miami Heat,Charlotte Hornets,117 - 112
+174,New Orleans Pelicans,Portland Trail Blazers,95 - 106
+175,Boston Celtics,Denver Nuggets,131 - 112
+176,Orlando Magic,Phoenix Suns,114 - 97
+177,New York Knicks,Detroit Pistons,121 - 112
+178,Oklahoma City Thunder,Toronto Raptors,132 - 113
+179,San Antonio Spurs,Milwaukee Bucks,111 - 93
+180,Memphis Grizzlies,Minnesota Timberwolves,114 - 103
+181,Golden State Warriors,Cleveland Cavaliers,106 - 101
+182,Los Angeles Lakers,Sacramento Kings,114 - 120
+183,LA Clippers,Brooklyn Nets,95 - 110
+184,Washington Wizards,Utah Jazz,121 - 112
+185,Detroit Pistons,Boston Celtics,108 - 117
+186,Indiana Pacers,Toronto Raptors,118 - 104
+187,Philadelphia 76ers,Atlanta Hawks,121 - 109
+188,Miami Heat,Charlotte Hornets,132 - 115
+189,Dallas Mavericks,Portland Trail Blazers,117 - 112
+190,New Orleans Pelicans,Houston Rockets,119 - 106
+191,New York Knicks,Oklahoma City Thunder,135 - 145
+192,Cleveland Cavaliers,Minnesota Timberwolves,124 - 129
+193,Washington Wizards,Memphis Grizzlies,102 - 92
+194,Philadelphia 76ers,Utah Jazz,105 - 98
+195,Chicago Bulls,Denver Nuggets,103 - 126
+196,Sacramento Kings,Golden State Warriors,122 - 115
+197,Los Angeles Lakers,Brooklyn Nets,116 - 103
+198,Detroit Pistons,Toronto Raptors,111 - 115
+199,Orlando Magic,Charlotte Hornets,105 - 112
+200,Boston Celtics,Oklahoma City Thunder,126 - 122
+201,Miami Heat,Phoenix Suns,113 - 112
+202,Houston Rockets,LA Clippers,106 - 122
+203,Milwaukee Bucks,Atlanta Hawks,106 - 121
+204,Golden State Warriors,San Antonio Spurs,132 - 95
+205,New Orleans Pelicans,Memphis Grizzlies,113 - 102
+206,Dallas Mavericks,LA Clippers,103 - 101
+207,Utah Jazz,New York Knicks,111 - 118
+208,Portland Trail Blazers,San Antonio Spurs,117 - 110
+209,Sacramento Kings,Brooklyn Nets,153 - 121
+210,Charlotte Hornets,Indiana Pacers,113 - 125
+211,Orlando Magic,Minnesota Timberwolves,108 - 126
+212,Washington Wizards,Oklahoma City Thunder,120 - 121
+213,Atlanta Hawks,Boston Celtics,101 - 126
+214,Toronto Raptors,Miami Heat,112 - 104
+215,Milwaukee Bucks,Cleveland Cavaliers,113 - 98
+216,New Orleans Pelicans,Chicago Bulls,124 - 110
+217,Dallas Mavericks,Houston Rockets,92 - 101
+218,Denver Nuggets,New York Knicks,103 - 106
+219,Phoenix Suns,Golden State Warriors,130 - 119
+220,Portland Trail Blazers,Brooklyn Nets,107 - 109
+221,Sacramento Kings,San Antonio Spurs,130 - 112
+222,LA Clippers,Detroit Pistons,96 - 91
+223,Washington Wizards,Miami Heat,107 - 106
+224,Cleveland Cavaliers,Charlotte Hornets,132 - 122
+225,Philadelphia 76ers,Milwaukee Bucks,110 - 102
+226,Chicago Bulls,Orlando Magic,107 - 108
+227,Houston Rockets,Indiana Pacers,91 - 99
+228,Memphis Grizzlies,Oklahoma City Thunder,121 - 110
+229,Dallas Mavericks,Denver Nuggets,127 - 99
+230,New Orleans Pelicans,Boston Celtics,109 - 117
+231,Utah Jazz,Phoenix Suns,134 - 133
+232,Golden State Warriors,New York Knicks,111 - 101
+233,Los Angeles Lakers,Detroit Pistons,128 - 121
+234,Atlanta Hawks,Toronto Raptors,124 - 122
+235,Indiana Pacers,Orlando Magic,114 - 113
+236,Philadelphia 76ers,Minnesota Timberwolves,109 - 112
+237,Portland Trail Blazers,Utah Jazz,113 - 118
+238,LA Clippers,San Antonio Spurs,119 - 97
+239,Phoenix Suns,New York Knicks,116 - 95
+240,Washington Wizards,Charlotte Hornets,106 - 102
+241,Sacramento Kings,Detroit Pistons,137 - 129
+242,Brooklyn Nets,Memphis Grizzlies,127 - 115
+243,Cleveland Cavaliers,Miami Heat,113 - 87
+244,Houston Rockets,Golden State Warriors,120 - 127
+245,Dallas Mavericks,Denver Nuggets,97 - 98
+246,Los Angeles Lakers,San Antonio Spurs,123 - 92
+247,Cleveland Cavaliers,Atlanta Hawks,114 - 102
+248,Indiana Pacers,Orlando Magic,123 - 102
+249,Chicago Bulls,Boston Celtics,121 - 107
+250,Milwaukee Bucks,Portland Trail Blazers,119 - 111
+251,Minnesota Timberwolves,Miami Heat,105 - 101
+252,New Orleans Pelicans,Golden State Warriors,128 - 83
+253,Oklahoma City Thunder,New York Knicks,119 - 129
+254,LA Clippers,Utah Jazz,121 - 114
+255,Philadelphia 76ers,Brooklyn Nets,115 - 106
+256,Memphis Grizzlies,Sacramento Kings,109 - 113
+257,Denver Nuggets,Detroit Pistons,108 - 110
+258,Phoenix Suns,Los Angeles Lakers,115 - 105
+259,Charlotte Hornets,Philadelphia 76ers,107 - 101
+260,Cleveland Cavaliers,Portland Trail Blazers,114 - 96
+261,Indiana Pacers,Minnesota Timberwolves,101 - 115
+262,Atlanta Hawks,Sacramento Kings,115 - 106
+263,Boston Celtics,Dallas Mavericks,125 - 112
+264,Miami Heat,Washington Wizards,113 - 105
+265,Toronto Raptors,Brooklyn Nets,98 - 112
+266,Milwaukee Bucks,Chicago Bulls,113 - 118
+267,Oklahoma City Thunder,Denver Nuggets,126 - 131
+268,San Antonio Spurs,New Orleans Pelicans,110 - 129
+269,Utah Jazz,Detroit Pistons,116 - 125
+270,Golden State Warriors,LA Clippers,124 - 107
+271,Charlotte Hornets,Minnesota Timberwolves,110 - 108
+272,Orlando Magic,Philadelphia 76ers,99 - 107
+273,New York Knicks,Portland Trail Blazers,129 - 132
+274,Boston Celtics,Sacramento Kings,122 - 104
+275,Indiana Pacers,Brooklyn Nets,128 - 117
+276,Miami Heat,Washington Wizards,110 - 107
+277,Houston Rockets,Atlanta Hawks,128 - 122
+278,Memphis Grizzlies,New Orleans Pelicans,132 - 111
+279,Milwaukee Bucks,Cleveland Cavaliers,117 - 102
+280,Oklahoma City Thunder,Chicago Bulls,123 - 119
+281,San Antonio Spurs,Los Angeles Lakers,94 - 105
+282,Phoenix Suns,Detroit Pistons,108 - 102
+283,Golden State Warriors,Utah Jazz,129 - 118
+284,LA Clippers,Denver Nuggets,104 - 114
+285,Toronto Raptors,Dallas Mavericks,105 - 100
+286,Houston Rockets,Oklahoma City Thunder,118 - 105
+287,San Antonio Spurs,Los Angeles Lakers,138 - 143
+288,Phoenix Suns,Utah Jazz,113 - 112
+289,Brooklyn Nets,Portland Trail Blazers,111 - 97
+290,Minnesota Timberwolves,Golden State Warriors,114 - 137
+291,LA Clippers,Indiana Pacers,114 - 100
+292,Atlanta Hawks,Miami Heat,98 - 106
+293,Boston Celtics,Washington Wizards,130 - 121
+294,Detroit Pistons,Cleveland Cavaliers,94 - 102
+295,New York Knicks,Memphis Grizzlies,123 - 127
+296,Orlando Magic,Philadelphia 76ers,103 - 133
+297,Milwaukee Bucks,Dallas Mavericks,124 - 115
+298,Philadelphia 76ers,Atlanta Hawks,104 - 101
+299,Washington Wizards,Minnesota Timberwolves,142 - 127
+300,Boston Celtics,Charlotte Hornets,140 - 105
+301,Brooklyn Nets,Orlando Magic,109 - 102
+302,Toronto Raptors,Cleveland Cavaliers,100 - 88
+303,New Orleans Pelicans,Oklahoma City Thunder,105 - 101
+304,Denver Nuggets,Houston Rockets,129 - 113
+305,Utah Jazz,Chicago Bulls,107 - 114
+306,Sacramento Kings,Phoenix Suns,117 - 122
+307,Los Angeles Lakers,Indiana Pacers,115 - 116
+308,Detroit Pistons,New York Knicks,110 - 140
+309,Dallas Mavericks,Golden State Warriors,116 - 113
+310,Portland Trail Blazers,LA Clippers,112 - 118
+311,Cleveland Cavaliers,Philadelphia 76ers,113 - 85
+312,Orlando Magic,Atlanta Hawks,108 - 125
+313,Boston Celtics,Miami Heat,134 - 121
+314,Brooklyn Nets,Washington Wizards,113 - 107
+315,New York Knicks,Milwaukee Bucks,103 - 109
+316,Minnesota Timberwolves,Memphis Grizzlies,109 - 101
+317,New Orleans Pelicans,Toronto Raptors,126 - 108
+318,Oklahoma City Thunder,San Antonio Spurs,119 - 111
+319,Denver Nuggets,Houston Rockets,120 - 100
+320,Phoenix Suns,Chicago Bulls,132 - 113
+321,Utah Jazz,LA Clippers,125 - 112
+322,Sacramento Kings,Indiana Pacers,137 - 114
+323,Los Angeles Lakers,Portland Trail Blazers,128 - 109
+324,Detroit Pistons,Dallas Mavericks,131 - 125
+325,Charlotte Hornets,Washington Wizards,117 - 116
+326,Atlanta Hawks,Denver Nuggets,117 - 109
+327,Boston Celtics,Miami Heat,116 - 120
+328,Brooklyn Nets,Toronto Raptors,114 - 105
+329,Cleveland Cavaliers,Orlando Magic,107 - 96
+330,Milwaukee Bucks,Los Angeles Lakers,129 - 133
+331,Memphis Grizzlies,Philadelphia 76ers,117 - 109
+332,San Antonio Spurs,New Orleans Pelicans,99 - 117
+333,Phoenix Suns,Houston Rockets,121 - 122
+334,Utah Jazz,Indiana Pacers,139 - 119
+335,Golden State Warriors,Chicago Bulls,119 - 111
+336,New York Knicks,Dallas Mavericks,100 - 121
+337,LA Clippers,Sacramento Kings,96 - 123
+338,Charlotte Hornets,Milwaukee Bucks,96 - 105
+339,Toronto Raptors,Orlando Magic,121 - 108
+340,Minnesota Timberwolves,Oklahoma City Thunder,128 - 135
+341,Golden State Warriors,Houston Rockets,120 - 101
+342,Utah Jazz,Portland Trail Blazers,111 - 116
+343,New Orleans Pelicans,Denver Nuggets,121 - 106
+344,San Antonio Spurs,Phoenix Suns,95 - 133
+345,Brooklyn Nets,Boston Celtics,92 - 103
+346,Detroit Pistons,Memphis Grizzlies,112 - 122
+347,New York Knicks,Cleveland Cavaliers,92 - 81
+348,Washington Wizards,Los Angeles Lakers,119 - 130
+349,Sacramento Kings,Chicago Bulls,110 - 101
+350,Portland Trail Blazers,Indiana Pacers,116 - 100
+351,Charlotte Hornets,LA Clippers,117 - 119
+352,Orlando Magic,Milwaukee Bucks,102 - 109
+353,Atlanta Hawks,Oklahoma City Thunder,114 - 121
+354,Toronto Raptors,Boston Celtics,110 - 116
+355,Houston Rockets,Philadelphia 76ers,132 - 123
+356,Memphis Grizzlies,Miami Heat,101 - 93
+357,Dallas Mavericks,Phoenix Suns,130 - 111
+358,Golden State Warriors,Indiana Pacers,104 - 112
+359,Cleveland Cavaliers,Los Angeles Lakers,116 - 102
+360,Miami Heat,Detroit Pistons,96 - 116
+361,Denver Nuggets,Dallas Mavericks,115 - 116
+362,Orlando Magic,LA Clippers,116 - 111
+363,Brooklyn Nets,Charlotte Hornets,122 - 116
+364,New York Knicks,Atlanta Hawks,113 - 89
+365,Toronto Raptors,Los Angeles Lakers,126 - 113
+366,Chicago Bulls,Washington Wizards,115 - 111
+367,Memphis Grizzlies,Oklahoma City Thunder,123 - 102
+368,Milwaukee Bucks,Sacramento Kings,126 - 113
+369,Minnesota Timberwolves,Indiana Pacers,121 - 115
+370,New Orleans Pelicans,Detroit Pistons,104 - 98
+371,Utah Jazz,Golden State Warriors,124 - 123
+372,Phoenix Suns,Boston Celtics,98 - 125
+373,Miami Heat,LA Clippers,115 - 110
+374,San Antonio Spurs,Houston Rockets,118 - 109
+375,Portland Trail Blazers,Denver Nuggets,120 - 121
+376,Charlotte Hornets,New York Knicks,102 - 121
+377,Indiana Pacers,Washington Wizards,121 - 111
+378,Orlando Magic,Toronto Raptors,113 - 109
+379,Brooklyn Nets,Atlanta Hawks,120 - 116
+380,Cleveland Cavaliers,Sacramento Kings,95 - 106
+381,Philadelphia 76ers,Los Angeles Lakers,133 - 122
+382,Memphis Grizzlies,Detroit Pistons,114 - 103
+383,New Orleans Pelicans,Phoenix Suns,128 - 117
+384,Utah Jazz,Minnesota Timberwolves,108 - 118
+385,Dallas Mavericks,Milwaukee Bucks,105 - 106
+386,Miami Heat,San Antonio Spurs,111 - 115
+387,Indiana Pacers,Brooklyn Nets,133 - 136
+388,Washington Wizards,LA Clippers,107 - 114
+389,Cleveland Cavaliers,Oklahoma City Thunder,110 - 102
+390,Chicago Bulls,Dallas Mavericks,144 - 115
+391,Golden State Warriors,Boston Celtics,123 - 107
+392,Denver Nuggets,Utah Jazz,115 - 110
+393,Portland Trail Blazers,Minnesota Timberwolves,124 - 118
+394,New Orleans Pelicans,Phoenix Suns,129 - 124
+395,Detroit Pistons,Los Angeles Lakers,117 - 124
+396,New York Knicks,Sacramento Kings,112 - 99
+397,Orlando Magic,Toronto Raptors,111 - 99
+398,Philadelphia 76ers,Charlotte Hornets,131 - 113
+399,Atlanta Hawks,Chicago Bulls,123 - 122
+400,Houston Rockets,Milwaukee Bucks,97 - 92
+401,Indiana Pacers,Miami Heat,82 - 87
+402,Washington Wizards,Brooklyn Nets,100 - 112
+403,Memphis Grizzlies,Atlanta Hawks,128 - 103
+404,Dallas Mavericks,Oklahoma City Thunder,121 - 114
+405,San Antonio Spurs,Cleveland Cavaliers,112 - 111
+406,Portland Trail Blazers,Minnesota Timberwolves,133 - 112
+407,LA Clippers,Boston Celtics,113 - 93
+408,Philadelphia 76ers,Sacramento Kings,123 - 103
+409,Milwaukee Bucks,Golden State Warriors,128 - 111
+410,Houston Rockets,Phoenix Suns,111 - 97
+411,Utah Jazz,New Orleans Pelicans,121 - 100
+412,Los Angeles Lakers,Boston Celtics,118 - 122
+413,Charlotte Hornets,Detroit Pistons,134 - 141
+414,Indiana Pacers,Golden State Warriors,125 - 119
+415,Orlando Magic,Atlanta Hawks,135 - 124
+416,Toronto Raptors,Sacramento Kings,123 - 124
+417,Chicago Bulls,New York Knicks,120 - 128
+418,Oklahoma City Thunder,Miami Heat,108 - 110
+419,San Antonio Spurs,Portland Trail Blazers,112 - 128
+420,Dallas Mavericks,Cleveland Cavaliers,90 - 105
+421,Denver Nuggets,Washington Wizards,141 - 128
+422,LA Clippers,Minnesota Timberwolves,99 - 88
+423,Houston Rockets,Miami Heat,108 - 111
+424,Memphis Grizzlies,Milwaukee Bucks,142 - 101
+425,Utah Jazz,New Orleans Pelicans,132 - 129
+426,LA Clippers,Phoenix Suns,95 - 111
+427,Charlotte Hornets,Atlanta Hawks,106 - 125
+428,Detroit Pistons,Sacramento Kings,113 - 122
+429,Boston Celtics,Orlando Magic,109 - 117
+430,Cleveland Cavaliers,Indiana Pacers,118 - 112
+431,Philadelphia 76ers,Golden State Warriors,118 - 106
+432,Toronto Raptors,Brooklyn Nets,116 - 119
+433,Chicago Bulls,New York Knicks,91 - 114
+434,Oklahoma City Thunder,Minnesota Timberwolves,110 - 112
+435,Dallas Mavericks,Portland Trail Blazers,130 - 110
+436,Los Angeles Lakers,Denver Nuggets,126 - 108
+437,LA Clippers,Washington Wizards,102 - 93
+438,San Antonio Spurs,Miami Heat,101 - 111
+439,Cleveland Cavaliers,Dallas Mavericks,100 - 99
+440,Houston Rockets,Portland Trail Blazers,95 - 107
+441,Milwaukee Bucks,Utah Jazz,123 - 97
+442,Oklahoma City Thunder,Memphis Grizzlies,115 - 109
+443,Phoenix Suns,New Orleans Pelicans,118 - 114
+444,Boston Celtics,Orlando Magic,92 - 95
+445,Indiana Pacers,New York Knicks,106 - 109
+446,Detroit Pistons,Brooklyn Nets,121 - 124
+447,Toronto Raptors,Golden State Warriors,110 - 126
+448,Minnesota Timberwolves,Chicago Bulls,150 - 126
+449,Denver Nuggets,Charlotte Hornets,119 - 115
+450,Los Angeles Lakers,Washington Wizards,119 - 117
+451,Cleveland Cavaliers,Utah Jazz,122 - 99
+452,Philadelphia 76ers,Toronto Raptors,104 - 101
+453,Atlanta Hawks,Orlando Magic,126 - 125
+454,Houston Rockets,San Antonio Spurs,105 - 124
+455,Minnesota Timberwolves,Dallas Mavericks,116 - 106
+456,New Orleans Pelicans,Milwaukee Bucks,119 - 128
+457,Oklahoma City Thunder,Portland Trail Blazers,123 - 121
+458,Phoenix Suns,Los Angeles Lakers,130 - 104
+459,Sacramento Kings,Charlotte Hornets,119 - 125
+460,Detroit Pistons,Utah Jazz,111 - 126
+461,Miami Heat,Chicago Bulls,103 - 113
+462,New York Knicks,Golden State Warriors,132 - 94
+463,Phoenix Suns,Washington Wizards,110 - 113
+464,Denver Nuggets,Memphis Grizzlies,105 - 91
+465,Cleveland Cavaliers,Milwaukee Bucks,114 - 106
+466,Philadelphia 76ers,Detroit Pistons,113 - 93
+467,Atlanta Hawks,Chicago Bulls,108 - 110
+468,Boston Celtics,Indiana Pacers,112 - 117
+469,Brooklyn Nets,Golden State Warriors,143 - 113
+470,New York Knicks,Toronto Raptors,106 - 113
+471,Houston Rockets,Orlando Magic,110 - 116
+472,Minnesota Timberwolves,Dallas Mavericks,99 - 104
+473,Oklahoma City Thunder,Portland Trail Blazers,101 - 98
+474,Sacramento Kings,Los Angeles Lakers,134 - 120
+475,LA Clippers,Charlotte Hornets,126 - 105
+476,New Orleans Pelicans,San Antonio Spurs,126 - 117
+477,Utah Jazz,Washington Wizards,120 - 112
+478,Orlando Magic,San Antonio Spurs,133 - 113
+479,Philadelphia 76ers,LA Clippers,119 - 114
+480,Atlanta Hawks,Detroit Pistons,130 - 105
+481,Boston Celtics,Minnesota Timberwolves,121 - 109
+482,Brooklyn Nets,Milwaukee Bucks,118 - 100
+483,Cleveland Cavaliers,Toronto Raptors,107 - 118
+484,New York Knicks,Chicago Bulls,117 - 118
+485,Miami Heat,Indiana Pacers,108 - 111
+486,Houston Rockets,Dallas Mavericks,106 - 112
+487,Oklahoma City Thunder,New Orleans Pelicans,125 - 128
+488,Denver Nuggets,Portland Trail Blazers,120 - 107
+489,Phoenix Suns,Memphis Grizzlies,100 - 125
+490,Sacramento Kings,Washington Wizards,111 - 125
+491,Los Angeles Lakers,Charlotte Hornets,130 - 134
+492,New York Knicks,Philadelphia 76ers,112 - 119
+493,Dallas Mavericks,Los Angeles Lakers,124 - 115
+494,Boston Celtics,Milwaukee Bucks,139 - 118
+495,Golden State Warriors,Memphis Grizzlies,123 - 109
+496,Denver Nuggets,Phoenix Suns,128 - 125
+497,Cleveland Cavaliers,Brooklyn Nets,117 - 125
+498,Detroit Pistons,LA Clippers,131 - 142
+499,Miami Heat,Minnesota Timberwolves,113 - 110
+500,Chicago Bulls,Houston Rockets,118 - 133
+501,New Orleans Pelicans,Indiana Pacers,113 - 93
+502,San Antonio Spurs,Utah Jazz,126 - 122
+503,Portland Trail Blazers,Charlotte Hornets,124 - 113
+504,Orlando Magic,Los Angeles Lakers,110 - 129
+505,Washington Wizards,Philadelphia 76ers,116 - 111
+506,Boston Celtics,Houston Rockets,126 - 102
+507,Indiana Pacers,Atlanta Hawks,129 - 114
+508,Toronto Raptors,LA Clippers,113 - 124
+509,Memphis Grizzlies,Phoenix Suns,108 - 125
+510,Oklahoma City Thunder,San Antonio Spurs,130 - 114
+511,Dallas Mavericks,New York Knicks,126 - 121
+512,Golden State Warriors,Charlotte Hornets,110 - 105
+513,Sacramento Kings,Denver Nuggets,106 - 113
+514,Detroit Pistons,Orlando Magic,121 - 101
+515,Washington Wizards,Phoenix Suns,127 - 102
+516,Atlanta Hawks,Brooklyn Nets,107 - 108
+517,Miami Heat,Los Angeles Lakers,112 - 98
+518,Chicago Bulls,Milwaukee Bucks,119 - 113
+519,New Orleans Pelicans,Minnesota Timberwolves,119 - 118
+520,Golden State Warriors,Utah Jazz,112 - 107
+521,Sacramento Kings,Denver Nuggets,127 - 126
+522,Charlotte Hornets,Oklahoma City Thunder,121 - 113
+523,Indiana Pacers,Cleveland Cavaliers,135 - 126
+524,Boston Celtics,LA Clippers,116 - 110
+525,Toronto Raptors,Memphis Grizzlies,106 - 119
+526,San Antonio Spurs,New York Knicks,122 - 115
+527,Dallas Mavericks,Houston Rockets,129 - 114
+528,Orlando Magic,Washington Wizards,100 - 119
+529,Atlanta Hawks,Los Angeles Lakers,121 - 130
+530,Toronto Raptors,Phoenix Suns,113 - 104
+531,Chicago Bulls,Detroit Pistons,132 - 118
+532,Milwaukee Bucks,Minnesota Timberwolves,123 - 114
+533,New Orleans Pelicans,Philadelphia 76ers,127 - 116
+534,Denver Nuggets,Miami Heat,124 - 119
+535,Golden State Warriors,Portland Trail Blazers,118 - 112
+536,Sacramento Kings,Utah Jazz,126 - 125
+537,Indiana Pacers,LA Clippers,131 - 130
+538,Charlotte Hornets,Brooklyn Nets,106 - 123
+539,Chicago Bulls,Cleveland Cavaliers,102 - 103
+540,Houston Rockets,New York Knicks,88 - 108
+541,San Antonio Spurs,Dallas Mavericks,125 - 126
+542,Memphis Grizzlies,New Orleans Pelicans,116 - 101
+543,Minnesota Timberwolves,Detroit Pistons,104 - 116
+544,Oklahoma City Thunder,Philadelphia 76ers,96 - 115
+545,Utah Jazz,Miami Heat,123 - 126
+546,Memphis Grizzlies,Sacramento Kings,118 - 108
+547,Milwaukee Bucks,Washington Wizards,95 - 118
+548,Denver Nuggets,Boston Celtics,123 - 111
+549,New York Knicks,Phoenix Suns,102 - 83
+550,Charlotte Hornets,Los Angeles Lakers,115 - 121
+551,Cleveland Cavaliers,Chicago Bulls,145 - 134
+552,Indiana Pacers,Toronto Raptors,122 - 114
+553,Philadelphia 76ers,New Orleans Pelicans,120 - 111
+554,Brooklyn Nets,San Antonio Spurs,139 - 103
+555,Houston Rockets,Dallas Mavericks,106 - 111
+556,Minnesota Timberwolves,Denver Nuggets,124 - 111
+557,Golden State Warriors,Atlanta Hawks,143 - 141
+558,Portland Trail Blazers,Detroit Pistons,135 - 106
+559,LA Clippers,Miami Heat,100 - 110
+560,Milwaukee Bucks,Washington Wizards,123 - 113
+561,Oklahoma City Thunder,Boston Celtics,150 - 117
+562,Utah Jazz,Sacramento Kings,115 - 117
+563,Charlotte Hornets,Memphis Grizzlies,107 - 131
+564,Cleveland Cavaliers,Phoenix Suns,90 - 88
+565,Orlando Magic,Oklahoma City Thunder,126 - 115
+566,Philadelphia 76ers,Indiana Pacers,129 - 126
+567,New York Knicks,San Antonio Spurs,117 - 114
+568,Toronto Raptors,Milwaukee Bucks,101 - 104
+569,Chicago Bulls,Brooklyn Nets,121 - 112
+570,Minnesota Timberwolves,Portland Trail Blazers,113 - 106
+571,New Orleans Pelicans,Houston Rockets,119 - 108
+572,Golden State Warriors,Detroit Pistons,119 - 122
+573,Los Angeles Lakers,Miami Heat,112 - 109
+574,Sacramento Kings,Atlanta Hawks,117 - 120
+575,Orlando Magic,Memphis Grizzlies,115 - 123
+576,Dallas Mavericks,Boston Celtics,95 - 124
+577,Houston Rockets,Utah Jazz,114 - 131
+578,Denver Nuggets,LA Clippers,122 - 91
+579,Indiana Pacers,Portland Trail Blazers,108 - 99
+580,Philadelphia 76ers,Chicago Bulls,112 - 126
+581,Toronto Raptors,New York Knicks,108 - 112
+582,New Orleans Pelicans,Brooklyn Nets,102 - 108
+583,Milwaukee Bucks,Charlotte Hornets,109 - 138
+584,Oklahoma City Thunder,Washington Wizards,127 - 110
+585,San Antonio Spurs,Detroit Pistons,121 - 109
+586,Minnesota Timberwolves,LA Clippers,128 - 115
+587,Denver Nuggets,Cleveland Cavaliers,121 - 108
+588,Phoenix Suns,Miami Heat,96 - 104
+589,Los Angeles Lakers,Atlanta Hawks,130 - 114
+590,San Antonio Spurs,Boston Celtics,116 - 121
+591,Chicago Bulls,Utah Jazz,126 - 118
+592,Dallas Mavericks,New Orleans Pelicans,127 - 117
+593,Golden State Warriors,Orlando Magic,101 - 115
+594,Sacramento Kings,Los Angeles Lakers,134 - 136
+595,Detroit Pistons,Philadelphia 76ers,111 - 123
+596,Toronto Raptors,Portland Trail Blazers,117 - 105
+597,Indiana Pacers,Charlotte Hornets,116 - 111
+598,Miami Heat,Brooklyn Nets,101 - 102
+599,Memphis Grizzlies,Utah Jazz,123 - 118
+600,Houston Rockets,Minnesota Timberwolves,96 - 104
+601,Oklahoma City Thunder,Dallas Mavericks,120 - 109
+602,Phoenix Suns,Cleveland Cavaliers,98 - 112
+603,LA Clippers,Atlanta Hawks,108 - 112
+604,Washington Wizards,New Orleans Pelicans,112 - 132
+605,Boston Celtics,Chicago Bulls,107 - 99
+606,New York Knicks,Milwaukee Bucks,107 - 111
+607,Memphis Grizzlies,San Antonio Spurs,121 - 113
+608,Denver Nuggets,Los Angeles Lakers,122 - 109
+609,Sacramento Kings,Orlando Magic,136 - 111
+610,Philadelphia 76ers,Detroit Pistons,147 - 116
+611,Miami Heat,Oklahoma City Thunder,112 - 111
+612,Toronto Raptors,Charlotte Hornets,132 - 120
+613,Utah Jazz,Cleveland Cavaliers,116 - 114
+614,Golden State Warriors,Phoenix Suns,113 - 125
+615,Portland Trail Blazers,Orlando Magic,106 - 109
+616,LA Clippers,Dallas Mavericks,113 - 101
+617,Detroit Pistons,Minnesota Timberwolves,135 - 118
+618,Washington Wizards,Chicago Bulls,100 - 97
+619,Atlanta Hawks,Milwaukee Bucks,105 - 114
+620,Boston Celtics,New Orleans Pelicans,125 - 114
+621,New York Knicks,Indiana Pacers,119 - 113
+622,Memphis Grizzlies,San Antonio Spurs,135 - 129
+623,Denver Nuggets,Phoenix Suns,126 - 97
+624,Sacramento Kings,Houston Rockets,135 - 115
+625,Philadelphia 76ers,Oklahoma City Thunder,114 - 133
+626,Brooklyn Nets,Boston Celtics,98 - 109
+627,Miami Heat,Milwaukee Bucks,108 - 102
+628,Toronto Raptors,Charlotte Hornets,124 - 114
+629,Los Angeles Lakers,Dallas Mavericks,115 - 119
+630,Portland Trail Blazers,Cleveland Cavaliers,113 - 119
+631,Detroit Pistons,New Orleans Pelicans,110 - 116
+632,Indiana Pacers,Atlanta Hawks,111 - 113
+633,Washington Wizards,New York Knicks,108 - 112
+634,San Antonio Spurs,Golden State Warriors,113 - 144
+635,Chicago Bulls,Oklahoma City Thunder,110 - 124
+636,Minnesota Timberwolves,Phoenix Suns,121 - 116
+637,Utah Jazz,Orlando Magic,112 - 108
+638,LA Clippers,Denver Nuggets,103 - 115
+639,Sacramento Kings,Houston Rockets,139 - 114
+640,Miami Heat,Milwaukee Bucks,111 - 95
+641,Charlotte Hornets,Boston Celtics,106 - 122
+642,Indiana Pacers,Memphis Grizzlies,112 - 130
+643,Toronto Raptors,Atlanta Hawks,103 - 114
+644,Minnesota Timberwolves,Cleveland Cavaliers,110 - 102
+645,Utah Jazz,Philadelphia 76ers,117 - 118
+646,Portland Trail Blazers,Dallas Mavericks,136 - 119
+647,Detroit Pistons,New York Knicks,104 - 117
+648,LA Clippers,Houston Rockets,121 - 100
+649,Chicago Bulls,Golden State Warriors,132 - 118
+650,Brooklyn Nets,Oklahoma City Thunder,102 - 112
+651,San Antonio Spurs,Sacramento Kings,119 - 132
+652,Denver Nuggets,Orlando Magic,119 - 116
+653,Portland Trail Blazers,Dallas Mavericks,140 - 123
+654,Los Angeles Lakers,Philadelphia 76ers,112 - 113
+655,Charlotte Hornets,Boston Celtics,118 - 130
+656,Milwaukee Bucks,Indiana Pacers,132 - 119
+657,Cleveland Cavaliers,New Orleans Pelicans,113 - 103
+658,New York Knicks,Toronto Raptors,121 - 123
+659,Washington Wizards,Golden State Warriors,118 - 127
+660,Atlanta Hawks,Miami Heat,121 - 113
+661,Minnesota Timberwolves,Utah Jazz,125 - 126
+662,Memphis Grizzlies,Phoenix Suns,136 - 106
+663,Los Angeles Lakers,Houston Rockets,140 - 132
+664,Milwaukee Bucks,Toronto Raptors,130 - 122
+665,San Antonio Spurs,Brooklyn Nets,106 - 98
+666,Denver Nuggets,Portland Trail Blazers,122 - 113
+667,LA Clippers,Philadelphia 76ers,110 - 120
+668,New York Knicks,Washington Wizards,105 - 116
+669,Dallas Mavericks,Atlanta Hawks,122 - 130
+670,Houston Rockets,Charlotte Hornets,117 - 122
+671,Memphis Grizzlies,Cleveland Cavaliers,115 - 114
+672,New Orleans Pelicans,Miami Heat,98 - 124
+673,Oklahoma City Thunder,Indiana Pacers,126 - 106
+674,Utah Jazz,LA Clippers,126 - 103
+675,Denver Nuggets,Minnesota Timberwolves,122 - 118
+676,Los Angeles Lakers,Sacramento Kings,111 - 116
+677,Detroit Pistons,Chicago Bulls,108 - 126
+678,Boston Celtics,Golden State Warriors,121 - 118
+679,Minnesota Timberwolves,Toronto Raptors,128 - 126
+680,Phoenix Suns,Brooklyn Nets,117 - 112
+681,Portland Trail Blazers,Philadelphia 76ers,95 - 105
+682,Orlando Magic,New Orleans Pelicans,123 - 110
+683,Atlanta Hawks,New York Knicks,139 - 124
+684,Cleveland Cavaliers,Golden State Warriors,114 - 120
+685,Dallas Mavericks,Miami Heat,115 - 90
+686,San Antonio Spurs,LA Clippers,126 - 131
+687,Denver Nuggets,Indiana Pacers,134 - 111
+688,Utah Jazz,Brooklyn Nets,106 - 117
+689,Los Angeles Lakers,Memphis Grizzlies,122 - 121
+690,Sacramento Kings,Oklahoma City Thunder,118 - 113
+691,Toronto Raptors,Boston Celtics,104 - 106
+692,Washington Wizards,Orlando Magic,138 - 118
+693,Atlanta Hawks,Charlotte Hornets,118 - 122
+694,Cleveland Cavaliers,Milwaukee Bucks,114 - 102
+695,Minnesota Timberwolves,Houston Rockets,113 - 104
+696,Phoenix Suns,Indiana Pacers,112 - 107
+697,Sacramento Kings,Philadelphia 76ers,127 - 129
+698,Dallas Mavericks,LA Clippers,98 - 112
+699,Miami Heat,New Orleans Pelicans,100 - 96
+700,Toronto Raptors,New York Knicks,125 - 116
+701,Denver Nuggets,Oklahoma City Thunder,99 - 101
+702,Phoenix Suns,Memphis Grizzlies,112 - 110
+703,Golden State Warriors,Brooklyn Nets,116 - 120
+704,Portland Trail Blazers,Los Angeles Lakers,112 - 121
+705,Detroit Pistons,Milwaukee Bucks,130 - 150
+706,Orlando Magic,Boston Celtics,113 - 98
+707,Chicago Bulls,Atlanta Hawks,111 - 100
+708,Houston Rockets,Minnesota Timberwolves,119 - 114
+709,Utah Jazz,Charlotte Hornets,120 - 102
+710,Portland Trail Blazers,San Antonio Spurs,147 - 127
+711,Sacramento Kings,Memphis Grizzlies,133 - 100
+712,Indiana Pacers,Chicago Bulls,116 - 110
+713,Miami Heat,Boston Celtics,98 - 95
+714,New York Knicks,Cleveland Cavaliers,105 - 103
+715,New Orleans Pelicans,Denver Nuggets,98 - 99
+716,Dallas Mavericks,Washington Wizards,126 - 127
+717,Phoenix Suns,Charlotte Hornets,128 - 97
+718,Los Angeles Lakers,LA Clippers,115 - 133
+719,Orlando Magic,Indiana Pacers,126 - 120
+720,Philadelphia 76ers,Brooklyn Nets,137 - 133
+721,Houston Rockets,Washington Wizards,103 - 108
+722,Milwaukee Bucks,Denver Nuggets,107 - 99
+723,New Orleans Pelicans,Minnesota Timberwolves,102 - 111
+724,Oklahoma City Thunder,Atlanta Hawks,132 - 137
+725,Golden State Warriors,Memphis Grizzlies,122 - 120
+726,Portland Trail Blazers,Utah Jazz,134 - 124
+727,Sacramento Kings,Toronto Raptors,95 - 113
+728,Los Angeles Lakers,San Antonio Spurs,113 - 104
+729,Boston Celtics,New York Knicks,117 - 120
+730,Brooklyn Nets,Detroit Pistons,122 - 130
+731,Charlotte Hornets,Chicago Bulls,111 - 96
+732,Houston Rockets,Cleveland Cavaliers,95 - 113
+733,Phoenix Suns,Dallas Mavericks,95 - 99
+734,LA Clippers,San Antonio Spurs,138 - 100
+735,Indiana Pacers,Milwaukee Bucks,131 - 141
+736,Minnesota Timberwolves,Memphis Grizzlies,111 - 100
+737,Miami Heat,Orlando Magic,110 - 105
+738,Oklahoma City Thunder,Cleveland Cavaliers,112 - 100
+739,Golden State Warriors,Toronto Raptors,129 - 117
+740,Philadelphia 76ers,Denver Nuggets,126 - 119
+741,Brooklyn Nets,New York Knicks,122 - 115
+742,Detroit Pistons,Houston Rockets,114 - 117
+743,Orlando Magic,Chicago Bulls,109 - 128
+744,Atlanta Hawks,LA Clippers,113 - 120
+745,Minnesota Timberwolves,Sacramento Kings,117 - 110
+746,New Orleans Pelicans,Washington Wizards,103 - 113
+747,San Antonio Spurs,Phoenix Suns,118 - 128
+748,Boston Celtics,Los Angeles Lakers,125 - 121
+749,Utah Jazz,Dallas Mavericks,108 - 100
+750,Portland Trail Blazers,Toronto Raptors,105 - 123
+751,Charlotte Hornets,Miami Heat,122 - 117
+752,Memphis Grizzlies,Indiana Pacers,112 - 100
+753,Cleveland Cavaliers,LA Clippers,122 - 99
+754,Milwaukee Bucks,New Orleans Pelicans,135 - 110
+755,Philadelphia 76ers,Orlando Magic,109 - 119
+756,Brooklyn Nets,Los Angeles Lakers,121 - 104
+757,Minnesota Timberwolves,Sacramento Kings,111 - 118
+758,Oklahoma City Thunder,Golden State Warriors,120 - 128
+759,San Antonio Spurs,Washington Wizards,106 - 127
+760,Dallas Mavericks,Detroit Pistons,111 - 105
+761,Phoenix Suns,Toronto Raptors,114 - 106
+762,Portland Trail Blazers,Atlanta Hawks,129 - 125
+763,Cleveland Cavaliers,Miami Heat,97 - 100
+764,New York Knicks,Los Angeles Lakers,123 - 129
+765,Chicago Bulls,LA Clippers,103 - 108
+766,Milwaukee Bucks,Charlotte Hornets,124 - 115
+767,Denver Nuggets,New Orleans Pelicans,122 - 113
+768,Philadelphia 76ers,Orlando Magic,105 - 94
+769,Memphis Grizzlies,Portland Trail Blazers,112 - 122
+770,Boston Celtics,Brooklyn Nets,139 - 96
+771,Houston Rockets,Oklahoma City Thunder,112 - 106
+772,Minnesota Timberwolves,Golden State Warriors,119 - 114
+773,San Antonio Spurs,Sacramento Kings,109 - 119
+774,Utah Jazz,Toronto Raptors,131 - 128
+775,Phoenix Suns,Atlanta Hawks,100 - 132
+776,Indiana Pacers,Los Angeles Lakers,111 - 112
+777,Cleveland Cavaliers,Memphis Grizzlies,128 - 113
+778,New York Knicks,Miami Heat,106 - 104
+779,Chicago Bulls,Charlotte Hornets,114 - 98
+780,Dallas Mavericks,New Orleans Pelicans,111 - 106
+781,Denver Nuggets,Golden State Warriors,134 - 117
+782,Milwaukee Bucks,LA Clippers,106 - 105
+783,Detroit Pistons,Charlotte Hornets,118 - 112
+784,Indiana Pacers,Sacramento Kings,107 - 104
+785,Washington Wizards,Portland Trail Blazers,116 - 124
+786,Boston Celtics,Phoenix Suns,94 - 106
+787,Houston Rockets,Toronto Raptors,111 - 117
+788,Minnesota Timberwolves,Orlando Magic,120 - 127
+789,San Antonio Spurs,Philadelphia 76ers,125 - 137
+790,Utah Jazz,Atlanta Hawks,108 - 115
+791,Brooklyn Nets,Washington Wizards,125 - 123
+792,New Orleans Pelicans,Los Angeles Lakers,131 - 126
+793,Detroit Pistons,Phoenix Suns,100 - 116
+794,New York Knicks,LA Clippers,128 - 134
+795,Chicago Bulls,Portland Trail Blazers,129 - 121
+796,Milwaukee Bucks,Miami Heat,123 - 115
+797,Oklahoma City Thunder,Houston Rockets,153 - 121
+798,Golden State Warriors,Dallas Mavericks,119 - 113
+799,Denver Nuggets,Atlanta Hawks,128 - 108
+800,Charlotte Hornets,Orlando Magic,113 - 119
+801,Indiana Pacers,Cleveland Cavaliers,103 - 122
+802,New York Knicks,Philadelphia 76ers,108 - 97
+803,Memphis Grizzlies,Toronto Raptors,103 - 106
+804,Minnesota Timberwolves,Denver Nuggets,128 - 98
+805,New Orleans Pelicans,Sacramento Kings,136 - 104
+806,Detroit Pistons,Boston Celtics,99 - 111
+807,Washington Wizards,Cleveland Cavaliers,91 - 114
+808,Brooklyn Nets,LA Clippers,116 - 124
+809,Chicago Bulls,San Antonio Spurs,128 - 104
+810,Houston Rockets,Sacramento Kings,120 - 140
+811,Utah Jazz,Dallas Mavericks,111 - 124
+812,Golden State Warriors,Oklahoma City Thunder,141 - 114
+813,Portland Trail Blazers,Milwaukee Bucks,108 - 127
+814,Orlando Magic,New York Knicks,98 - 102
+815,Brooklyn Nets,Phoenix Suns,112 - 116
+816,New Orleans Pelicans,Atlanta Hawks,116 - 107
+817,Memphis Grizzlies,Chicago Bulls,104 - 89
+818,Denver Nuggets,Minnesota Timberwolves,146 - 112
+819,Los Angeles Lakers,Oklahoma City Thunder,130 - 133
+820,Cleveland Cavaliers,Detroit Pistons,113 - 85
+821,Washington Wizards,Charlotte Hornets,118 - 104
+822,Boston Celtics,Philadelphia 76ers,106 - 99
+823,Miami Heat,Indiana Pacers,116 - 111
+824,Toronto Raptors,San Antonio Spurs,112 - 98
+825,Houston Rockets,Sacramento Kings,128 - 130
+826,Utah Jazz,Minnesota Timberwolves,118 - 143
+827,LA Clippers,Dallas Mavericks,104 - 110
+828,Portland Trail Blazers,Golden State Warriors,125 - 122
+829,Orlando Magic,Denver Nuggets,115 - 104
+830,Atlanta Hawks,Phoenix Suns,116 - 107
+831,Brooklyn Nets,Chicago Bulls,116 - 105
+832,Los Angeles Lakers,Milwaukee Bucks,106 - 115
+833,Detroit Pistons,San Antonio Spurs,138 - 131
+834,Indiana Pacers,Phoenix Suns,104 - 117
+835,Philadelphia 76ers,New York Knicks,119 - 108
+836,Boston Celtics,Charlotte Hornets,127 - 116
+837,Toronto Raptors,Utah Jazz,116 - 122
+838,Miami Heat,Houston Rockets,97 - 95
+839,Memphis Grizzlies,Minnesota Timberwolves,128 - 107
+840,New Orleans Pelicans,Cleveland Cavaliers,107 - 118
+841,Portland Trail Blazers,Oklahoma City Thunder,129 - 138
+842,Sacramento Kings,Dallas Mavericks,114 - 122
+843,LA Clippers,Milwaukee Bucks,106 - 119
+844,Brooklyn Nets,Philadelphia 76ers,98 - 101
+845,Charlotte Hornets,Denver Nuggets,105 - 119
+846,Orlando Magic,Miami Heat,103 - 107
+847,Washington Wizards,Indiana Pacers,127 - 113
+848,Atlanta Hawks,San Antonio Spurs,125 - 106
+849,New York Knicks,Utah Jazz,126 - 120
+850,Cleveland Cavaliers,Chicago Bulls,97 - 89
+851,Golden State Warriors,Los Angeles Lakers,103 - 109
+852,Sacramento Kings,Dallas Mavericks,133 - 128
+853,Boston Celtics,Memphis Grizzlies,119 - 109
+854,Toronto Raptors,Detroit Pistons,119 - 118
+855,Charlotte Hornets,Atlanta Hawks,144 - 138
+856,Cleveland Cavaliers,San Antonio Spurs,117 - 109
+857,Indiana Pacers,Utah Jazz,117 - 123
+858,Philadelphia 76ers,Houston Rockets,123 - 104
+859,Miami Heat,Denver Nuggets,108 - 112
+860,New York Knicks,Brooklyn Nets,124 - 106
+861,Chicago Bulls,Orlando Magic,91 - 100
+862,Oklahoma City Thunder,New Orleans Pelicans,100 - 103
+863,Dallas Mavericks,Minnesota Timberwolves,121 - 124
+864,Golden State Warriors,Washington Wizards,135 - 126
+865,Portland Trail Blazers,Los Angeles Lakers,127 - 115
+866,Toronto Raptors,Orlando Magic,123 - 113
+867,Milwaukee Bucks,Boston Celtics,131 - 125
+868,Phoenix Suns,Sacramento Kings,120 - 109
+869,LA Clippers,Golden State Warriors,134 - 124
+870,Portland Trail Blazers,Washington Wizards,101 - 126
+871,Charlotte Hornets,San Antonio Spurs,120 - 110
+872,Indiana Pacers,Chicago Bulls,117 - 113
+873,Philadelphia 76ers,Cleveland Cavaliers,118 - 112
+874,Atlanta Hawks,New York Knicks,101 - 122
+875,Boston Celtics,Detroit Pistons,127 - 109
+876,Brooklyn Nets,Miami Heat,116 - 105
+877,Memphis Grizzlies,Utah Jazz,117 - 111
+878,Oklahoma City Thunder,Houston Rockets,133 - 96
+879,Denver Nuggets,Dallas Mavericks,118 - 109
+880,Los Angeles Lakers,New Orleans Pelicans,120 - 102
+881,Chicago Bulls,Milwaukee Bucks,100 - 112
+882,Minnesota Timberwolves,Washington Wizards,106 - 114
+883,Phoenix Suns,LA Clippers,107 - 116
+884,Cleveland Cavaliers,Denver Nuggets,109 - 115
+885,Indiana Pacers,Boston Celtics,138 - 142
+886,Orlando Magic,Detroit Pistons,108 - 106
+887,Philadelphia 76ers,Memphis Grizzlies,110 - 105
+888,Toronto Raptors,New Orleans Pelicans,115 - 110
+889,Dallas Mavericks,San Antonio Spurs,142 - 116
+890,Utah Jazz,Oklahoma City Thunder,120 - 119
+891,Los Angeles Lakers,Golden State Warriors,124 - 111
+892,Sacramento Kings,Portland Trail Blazers,133 - 116
+893,Washington Wizards,New York Knicks,109 - 115
+894,Atlanta Hawks,Cleveland Cavaliers,136 - 119
+895,Milwaukee Bucks,Miami Heat,128 - 99
+896,Minnesota Timberwolves,Charlotte Hornets,113 - 121
+897,Chicago Bulls,Brooklyn Nets,131 - 87
+898,Phoenix Suns,Oklahoma City Thunder,124 - 115
+899,Golden State Warriors,Houston Rockets,116 - 101
+900,LA Clippers,Sacramento Kings,175 - 176
+901,Detroit Pistons,Toronto Raptors,91 - 95
+902,Charlotte Hornets,Miami Heat,108 - 103
+903,Orlando Magic,Indiana Pacers,108 - 121
+904,New York Knicks,New Orleans Pelicans,128 - 106
+905,Memphis Grizzlies,Denver Nuggets,112 - 94
+906,Philadelphia 76ers,Boston Celtics,107 - 110
+907,Utah Jazz,San Antonio Spurs,118 - 102
+908,Milwaukee Bucks,Phoenix Suns,104 - 101
+909,Atlanta Hawks,Brooklyn Nets,129 - 127
+910,Chicago Bulls,Washington Wizards,102 - 82
+911,Dallas Mavericks,Los Angeles Lakers,108 - 111
+912,Cleveland Cavaliers,Toronto Raptors,118 - 93
+913,Oklahoma City Thunder,Sacramento Kings,115 - 124
+914,Golden State Warriors,Minnesota Timberwolves,109 - 104
+915,Portland Trail Blazers,Houston Rockets,131 - 114
+916,Denver Nuggets,LA Clippers,134 - 124
+917,Charlotte Hornets,Detroit Pistons,117 - 106
+918,Philadelphia 76ers,Miami Heat,99 - 101
+919,New York Knicks,Boston Celtics,109 - 94
+920,New Orleans Pelicans,Orlando Magic,93 - 101
+921,Atlanta Hawks,Washington Wizards,116 - 119
+922,Brooklyn Nets,Milwaukee Bucks,104 - 118
+923,Toronto Raptors,Chicago Bulls,104 - 98
+924,Memphis Grizzlies,Los Angeles Lakers,121 - 109
+925,Houston Rockets,Denver Nuggets,112 - 133
+926,Oklahoma City Thunder,Sacramento Kings,117 - 123
+927,Dallas Mavericks,Indiana Pacers,122 - 124
+928,Utah Jazz,San Antonio Spurs,94 - 102
+929,Golden State Warriors,Portland Trail Blazers,123 - 105
+930,LA Clippers,Minnesota Timberwolves,101 - 108
+931,Charlotte Hornets,Phoenix Suns,91 - 105
+932,Detroit Pistons,Chicago Bulls,115 - 117
+933,Boston Celtics,Cleveland Cavaliers,117 - 113
+934,Miami Heat,Philadelphia 76ers,96 - 119
+935,New York Knicks,Brooklyn Nets,142 - 118
+936,Houston Rockets,Memphis Grizzlies,99 - 113
+937,Milwaukee Bucks,Orlando Magic,139 - 117
+938,Oklahoma City Thunder,Los Angeles Lakers,117 - 123
+939,Portland Trail Blazers,New Orleans Pelicans,110 - 121
+940,Washington Wizards,Toronto Raptors,119 - 108
+941,Dallas Mavericks,Philadelphia 76ers,133 - 126
+942,San Antonio Spurs,Indiana Pacers,110 - 99
+943,Golden State Warriors,LA Clippers,115 - 91
+944,Charlotte Hornets,Orlando Magic,106 - 117
+945,Atlanta Hawks,Portland Trail Blazers,129 - 111
+946,Boston Celtics,Brooklyn Nets,105 - 115
+947,Miami Heat,New York Knicks,120 - 122
+948,Chicago Bulls,Phoenix Suns,104 - 125
+949,Oklahoma City Thunder,Utah Jazz,130 - 103
+950,Denver Nuggets,Memphis Grizzlies,113 - 97
+951,Golden State Warriors,New Orleans Pelicans,108 - 99
+952,Sacramento Kings,LA Clippers,128 - 127
+953,Los Angeles Lakers,Minnesota Timberwolves,102 - 110
+954,Washington Wizards,Toronto Raptors,109 - 116
+955,Cleveland Cavaliers,Detroit Pistons,114 - 90
+956,Miami Heat,Atlanta Hawks,117 - 109
+957,San Antonio Spurs,Houston Rockets,110 - 122
+958,Milwaukee Bucks,Philadelphia 76ers,130 - 133
+959,Sacramento Kings,Minnesota Timberwolves,134 - 138
+960,Dallas Mavericks,Phoenix Suns,126 - 130
+961,Chicago Bulls,Indiana Pacers,122 - 125
+962,Los Angeles Lakers,Golden State Warriors,113 - 105
+963,Brooklyn Nets,Charlotte Hornets,102 - 86
+964,Orlando Magic,Portland Trail Blazers,119 - 122
+965,Houston Rockets,San Antonio Spurs,142 - 110
+966,Oklahoma City Thunder,Utah Jazz,129 - 119
+967,Boston Celtics,New York Knicks,129 - 131
+968,Washington Wizards,Milwaukee Bucks,111 - 117
+969,LA Clippers,Memphis Grizzlies,135 - 129
+970,Cleveland Cavaliers,Boston Celtics,118 - 114
+971,Indiana Pacers,Philadelphia 76ers,143 - 147
+972,Detroit Pistons,Portland Trail Blazers,104 - 110
+973,Miami Heat,Atlanta Hawks,130 - 128
+974,Denver Nuggets,Toronto Raptors,118 - 113
+975,Sacramento Kings,New Orleans Pelicans,123 - 108
+976,Detroit Pistons,Washington Wizards,117 - 119
+977,Orlando Magic,Milwaukee Bucks,123 - 134
+978,New York Knicks,Charlotte Hornets,105 - 112
+979,Minnesota Timberwolves,Philadelphia 76ers,94 - 117
+980,Houston Rockets,Brooklyn Nets,96 - 118
+981,Oklahoma City Thunder,Golden State Warriors,137 - 128
+982,Dallas Mavericks,Utah Jazz,120 - 116
+983,Los Angeles Lakers,Memphis Grizzlies,112 - 103
+984,Washington Wizards,Atlanta Hawks,120 - 122
+985,Boston Celtics,Portland Trail Blazers,115 - 93
+986,Miami Heat,Cleveland Cavaliers,100 - 104
+987,New Orleans Pelicans,Dallas Mavericks,113 - 106
+988,Denver Nuggets,Chicago Bulls,96 - 117
+989,Phoenix Suns,Oklahoma City Thunder,132 - 101
+990,LA Clippers,Toronto Raptors,108 - 100
+991,Detroit Pistons,Charlotte Hornets,103 - 113
+992,Indiana Pacers,Houston Rockets,134 - 125
+993,Orlando Magic,Utah Jazz,124 - 131
+994,Memphis Grizzlies,Golden State Warriors,131 - 110
+995,Milwaukee Bucks,Brooklyn Nets,118 - 113
+996,Sacramento Kings,New York Knicks,122 - 117
+997,Philadelphia 76ers,Portland Trail Blazers,120 - 119
+998,Washington Wizards,Atlanta Hawks,107 - 114
+999,Miami Heat,Cleveland Cavaliers,119 - 115
+1000,Minnesota Timberwolves,Brooklyn Nets,123 - 124
+1001,San Antonio Spurs,Denver Nuggets,128 - 120
+1002,Los Angeles Lakers,Toronto Raptors,122 - 112
+1003,LA Clippers,New York Knicks,106 - 95
+1004,Charlotte Hornets,Utah Jazz,111 - 119
+1005,Detroit Pistons,Indiana Pacers,115 - 121
+1006,Orlando Magic,Miami Heat,126 - 114
+1007,Atlanta Hawks,Boston Celtics,125 - 134
+1008,Houston Rockets,Chicago Bulls,111 - 119
+1009,Memphis Grizzlies,Dallas Mavericks,112 - 108
+1010,New Orleans Pelicans,Oklahoma City Thunder,96 - 110
+1011,Golden State Warriors,Milwaukee Bucks,125 - 116
+1012,Phoenix Suns,Sacramento Kings,119 - 128
+1013,Denver Nuggets,Brooklyn Nets,120 - 122
+1014,Charlotte Hornets,Cleveland Cavaliers,108 - 114
+1015,Philadelphia 76ers,Washington Wizards,112 - 93
+1016,New Orleans Pelicans,Portland Trail Blazers,127 - 110
+1017,San Antonio Spurs,Oklahoma City Thunder,90 - 102
+1018,Los Angeles Lakers,New York Knicks,108 - 112
+1019,Detroit Pistons,Indiana Pacers,117 - 97
+1020,Atlanta Hawks,Minnesota Timberwolves,115 - 136
+1021,Miami Heat,Utah Jazz,119 - 115
+1022,Dallas Mavericks,Memphis Grizzlies,88 - 104
+1023,Houston Rockets,Boston Celtics,111 - 109
+1024,Golden State Warriors,Phoenix Suns,123 - 112
+1025,Sacramento Kings,Milwaukee Bucks,124 - 133
+1026,Charlotte Hornets,Cleveland Cavaliers,104 - 120
+1027,Washington Wizards,Detroit Pistons,117 - 97
+1028,Toronto Raptors,Denver Nuggets,125 - 110
+1029,New Orleans Pelicans,Los Angeles Lakers,108 - 123
+1030,Oklahoma City Thunder,Brooklyn Nets,121 - 107
+1031,San Antonio Spurs,Orlando Magic,132 - 114
+1032,Phoenix Suns,Milwaukee Bucks,104 - 116
+1033,Portland Trail Blazers,New York Knicks,107 - 123
+1034,Cleveland Cavaliers,Philadelphia 76ers,109 - 118
+1035,Miami Heat,Memphis Grizzlies,138 - 119
+1036,Chicago Bulls,Sacramento Kings,114 - 117
+1037,Houston Rockets,Los Angeles Lakers,114 - 110
+1038,Minnesota Timberwolves,Boston Celtics,102 - 104
+1039,San Antonio Spurs,Dallas Mavericks,128 - 137
+1040,LA Clippers,Golden State Warriors,134 - 126
+1041,Detroit Pistons,Denver Nuggets,100 - 119
+1042,Brooklyn Nets,Sacramento Kings,96 - 101
+1043,Toronto Raptors,Oklahoma City Thunder,128 - 111
+1044,Milwaukee Bucks,Indiana Pacers,123 - 139
+1045,Phoenix Suns,Orlando Magic,116 - 113
+1046,Charlotte Hornets,Philadelphia 76ers,82 - 121
+1047,Atlanta Hawks,Golden State Warriors,127 - 119
+1048,Cleveland Cavaliers,Washington Wizards,117 - 94
+1049,Chicago Bulls,Minnesota Timberwolves,139 - 131
+1050,Houston Rockets,New Orleans Pelicans,114 - 112
+1051,San Antonio Spurs,Memphis Grizzlies,120 - 126
+1052,Portland Trail Blazers,Boston Celtics,112 - 126
+1053,Los Angeles Lakers,Dallas Mavericks,110 - 111
+1054,New York Knicks,Denver Nuggets,116 - 110
+1055,LA Clippers,Orlando Magic,108 - 113
+1056,Indiana Pacers,Philadelphia 76ers,121 - 141
+1057,Toronto Raptors,Minnesota Timberwolves,122 - 107
+1058,Washington Wizards,Sacramento Kings,118 - 132
+1059,Chicago Bulls,Miami Heat,113 - 99
+1060,Memphis Grizzlies,Golden State Warriors,133 - 119
+1061,Utah Jazz,Boston Celtics,118 - 117
+1062,Brooklyn Nets,Denver Nuggets,102 - 108
+1063,Oklahoma City Thunder,Phoenix Suns,124 - 120
+1064,San Antonio Spurs,Atlanta Hawks,126 - 118
+1065,Detroit Pistons,Miami Heat,100 - 112
+1066,Houston Rockets,New Orleans Pelicans,107 - 117
+1067,Milwaukee Bucks,Toronto Raptors,118 - 111
+1068,Portland Trail Blazers,LA Clippers,102 - 117
+1069,Los Angeles Lakers,Orlando Magic,111 - 105
+1070,Charlotte Hornets,Indiana Pacers,115 - 109
+1071,Philadelphia 76ers,Chicago Bulls,105 - 109
+1072,New York Knicks,Minnesota Timberwolves,134 - 140
+1073,Houston Rockets,Golden State Warriors,108 - 121
+1074,Memphis Grizzlies,Dallas Mavericks,112 - 108
+1075,Utah Jazz,Sacramento Kings,128 - 120
+1076,Orlando Magic,Washington Wizards,122 - 112
+1077,Atlanta Hawks,Detroit Pistons,129 - 107
+1078,Brooklyn Nets,Cleveland Cavaliers,109 - 115
+1079,New Orleans Pelicans,San Antonio Spurs,119 - 84
+1080,Sacramento Kings,Boston Celtics,109 - 132
+1081,LA Clippers,Oklahoma City Thunder,100 - 101
+1082,Washington Wizards,Denver Nuggets,104 - 118
+1083,Miami Heat,New York Knicks,127 - 120
+1084,Toronto Raptors,Indiana Pacers,114 - 118
+1085,Dallas Mavericks,Golden State Warriors,125 - 127
+1086,Chicago Bulls,Philadelphia 76ers,91 - 116
+1087,Memphis Grizzlies,Houston Rockets,130 - 125
+1088,Milwaukee Bucks,San Antonio Spurs,130 - 94
+1089,Minnesota Timberwolves,Atlanta Hawks,125 - 124
+1090,Utah Jazz,Portland Trail Blazers,115 - 127
+1091,Los Angeles Lakers,Phoenix Suns,122 - 111
+1092,Orlando Magic,New York Knicks,111 - 106
+1093,Brooklyn Nets,Cleveland Cavaliers,114 - 116
+1094,New Orleans Pelicans,Charlotte Hornets,115 - 96
+1095,LA Clippers,Oklahoma City Thunder,127 - 105
+1096,Boston Celtics,Indiana Pacers,120 - 95
+1097,Washington Wizards,San Antonio Spurs,136 - 124
+1098,Toronto Raptors,Detroit Pistons,118 - 97
+1099,Memphis Grizzlies,Houston Rockets,151 - 114
+1100,Dallas Mavericks,Charlotte Hornets,109 - 117
+1101,Utah Jazz,Milwaukee Bucks,116 - 144
+1102,Golden State Warriors,Philadelphia 76ers,120 - 112
+1103,Portland Trail Blazers,Chicago Bulls,96 - 124
+1104,Sacramento Kings,Phoenix Suns,135 - 127
+1105,Los Angeles Lakers,Oklahoma City Thunder,116 - 111
+1106,Atlanta Hawks,Indiana Pacers,143 - 130
+1107,Miami Heat,Brooklyn Nets,100 - 129
+1108,Denver Nuggets,Milwaukee Bucks,129 - 106
+1109,Phoenix Suns,Philadelphia 76ers,125 - 105
+1110,Sacramento Kings,Utah Jazz,121 - 113
+1111,LA Clippers,New Orleans Pelicans,110 - 131
+1112,Charlotte Hornets,Dallas Mavericks,110 - 104
+1113,Los Angeles Lakers,Chicago Bulls,108 - 118
+1114,Atlanta Hawks,Memphis Grizzlies,119 - 123
+1115,Boston Celtics,San Antonio Spurs,137 - 93
+1116,Cleveland Cavaliers,Houston Rockets,108 - 91
+1117,Orlando Magic,Brooklyn Nets,119 - 106
+1118,Toronto Raptors,Washington Wizards,114 - 104
+1119,Portland Trail Blazers,Oklahoma City Thunder,112 - 118
+1120,Golden State Warriors,Minnesota Timberwolves,96 - 99
+1121,Detroit Pistons,Milwaukee Bucks,117 - 126
+1122,Indiana Pacers,Dallas Mavericks,104 - 127
+1123,New York Knicks,Houston Rockets,137 - 115
+1124,Utah Jazz,Phoenix Suns,103 - 117
+1125,Denver Nuggets,Philadelphia 76ers,116 - 111
+1126,Portland Trail Blazers,New Orleans Pelicans,90 - 124
+1127,Sacramento Kings,Minnesota Timberwolves,115 - 119
+1128,LA Clippers,Chicago Bulls,124 - 112
+1129,Washington Wizards,Boston Celtics,130 - 111
+1130,Atlanta Hawks,Cleveland Cavaliers,120 - 118
+1131,Toronto Raptors,Miami Heat,106 - 92
+1132,Memphis Grizzlies,Orlando Magic,113 - 108
+1133,Oklahoma City Thunder,Charlotte Hornets,134 - 137
+1134,Golden State Warriors,New Orleans Pelicans,120 - 109
+1135,Indiana Pacers,Milwaukee Bucks,136 - 149
+1136,Brooklyn Nets,Houston Rockets,123 - 114
+1137,New York Knicks,Miami Heat,101 - 92
+1138,Philadelphia 76ers,Dallas Mavericks,116 - 108
+1139,Chicago Bulls,Los Angeles Lakers,110 - 121
+1140,Memphis Grizzlies,LA Clippers,132 - 141
+1141,Oklahoma City Thunder,Detroit Pistons,107 - 106
+1142,San Antonio Spurs,Utah Jazz,117 - 128
+1143,Phoenix Suns,Minnesota Timberwolves,107 - 100
+1144,Portland Trail Blazers,Sacramento Kings,80 - 120
+1145,Milwaukee Bucks,Boston Celtics,99 - 140
+1146,Denver Nuggets,New Orleans Pelicans,88 - 107
+1147,Charlotte Hornets,Chicago Bulls,91 - 121
+1148,Indiana Pacers,Oklahoma City Thunder,121 - 117
+1149,Philadelphia 76ers,Toronto Raptors,117 - 110
+1150,Washington Wizards,Orlando Magic,109 - 116
+1151,Boston Celtics,Utah Jazz,122 - 114
+1152,Brooklyn Nets,Atlanta Hawks,124 - 107
+1153,Cleveland Cavaliers,New York Knicks,116 - 130
+1154,Houston Rockets,Detroit Pistons,121 - 115
+1155,Memphis Grizzlies,LA Clippers,108 - 94
+1156,Minnesota Timberwolves,Los Angeles Lakers,111 - 123
+1157,Golden State Warriors,San Antonio Spurs,130 - 115
+1158,Portland Trail Blazers,Sacramento Kings,114 - 138
+1159,Phoenix Suns,Denver Nuggets,100 - 93
+1160,Miami Heat,Dallas Mavericks,129 - 122
+1161,New Orleans Pelicans,LA Clippers,122 - 114
+1162,Charlotte Hornets,Toronto Raptors,108 - 128
+1163,Brooklyn Nets,Utah Jazz,111 - 110
+1164,Chicago Bulls,Memphis Grizzlies,128 - 107
+1165,Minnesota Timberwolves,Portland Trail Blazers,105 - 107
+1166,Atlanta Hawks,Dallas Mavericks,132 - 130
+1167,New York Knicks,Washington Wizards,118 - 109
+1168,Orlando Magic,Detroit Pistons,128 - 102
+1169,Sacramento Kings,San Antonio Spurs,134 - 142
+1170,Houston Rockets,Los Angeles Lakers,109 - 134
+1171,Oklahoma City Thunder,Phoenix Suns,118 - 128
+1172,Cleveland Cavaliers,Indiana Pacers,115 - 105
+1173,Milwaukee Bucks,Philadelphia 76ers,117 - 104
+1174,Denver Nuggets,Golden State Warriors,112 - 110
+1175,Charlotte Hornets,Toronto Raptors,100 - 120
+1176,Detroit Pistons,Miami Heat,105 - 118
+1177,Orlando Magic,Cleveland Cavaliers,113 - 117
+1178,Washington Wizards,Milwaukee Bucks,128 - 140
+1179,Brooklyn Nets,Minnesota Timberwolves,102 - 107
+1180,Philadelphia 76ers,Boston Celtics,103 - 101
+1181,Chicago Bulls,Atlanta Hawks,105 - 123
+1182,Houston Rockets,Denver Nuggets,124 - 103
+1183,Memphis Grizzlies,Portland Trail Blazers,119 - 109
+1184,New Orleans Pelicans,Sacramento Kings,103 - 121
+1185,Utah Jazz,Los Angeles Lakers,133 - 135
+1186,Golden State Warriors,Oklahoma City Thunder,136 - 125
+1187,Phoenix Suns,San Antonio Spurs,115 - 94
+1188,Detroit Pistons,Brooklyn Nets,108 - 123
+1189,Indiana Pacers,New York Knicks,129 - 138
+1190,Atlanta Hawks,Washington Wizards,134 - 116
+1191,Boston Celtics,Toronto Raptors,97 - 93
+1192,Milwaukee Bucks,Chicago Bulls,105 - 92
+1193,New Orleans Pelicans,Memphis Grizzlies,138 - 131
+1194,Dallas Mavericks,Sacramento Kings,123 - 119
+1195,LA Clippers,Los Angeles Lakers,125 - 118
+1196,Orlando Magic,Cleveland Cavaliers,94 - 118
+1197,Philadelphia 76ers,Miami Heat,101 - 129
+1198,San Antonio Spurs,Portland Trail Blazers,129 - 127
+1199,Utah Jazz,Oklahoma City Thunder,98 - 114
+1200,Phoenix Suns,Denver Nuggets,119 - 115
+1201,Charlotte Hornets,Houston Rockets,109 - 112
+1202,Indiana Pacers,Detroit Pistons,115 - 122
+1203,Washington Wizards,Miami Heat,114 - 108
+1204,Atlanta Hawks,Philadelphia 76ers,131 - 136
+1205,Boston Celtics,Toronto Raptors,121 - 102
+1206,Brooklyn Nets,Orlando Magic,101 - 84
+1207,Milwaukee Bucks,Memphis Grizzlies,114 - 137
+1208,New Orleans Pelicans,New York Knicks,113 - 105
+1209,Dallas Mavericks,Chicago Bulls,112 - 115
+1210,Sacramento Kings,Golden State Warriors,97 - 119
+1211,Los Angeles Lakers,Phoenix Suns,121 - 107
+1212,Utah Jazz,Denver Nuggets,118 - 114
+1213,San Antonio Spurs,Minnesota Timberwolves,131 - 151
+1214,LA Clippers,Portland Trail Blazers,136 - 125
+1215,Boston Celtics,Atlanta Hawks,120 - 114
+1216,Brooklyn Nets,Philadelphia 76ers,105 - 134
+1217,Cleveland Cavaliers,Charlotte Hornets,95 - 106
+1218,Miami Heat,Orlando Magic,123 - 110
+1219,New York Knicks,Indiana Pacers,136 - 141
+1220,Toronto Raptors,Milwaukee Bucks,121 - 105
+1221,Washington Wizards,Houston Rockets,109 - 114
+1222,Chicago Bulls,Detroit Pistons,103 - 81
+1223,Dallas Mavericks,San Antonio Spurs,117 - 138
+1224,Minnesota Timberwolves,New Orleans Pelicans,113 - 108
+1225,Oklahoma City Thunder,Memphis Grizzlies,115 - 100
+1226,Denver Nuggets,Sacramento Kings,109 - 95
+1227,Los Angeles Lakers,Utah Jazz,128 - 117
+1228,Phoenix Suns,LA Clippers,114 - 119
+1229,Portland Trail Blazers,Golden State Warriors,101 - 157
+0,Denver Nuggets,Los Angeles Lakers,119 - 107
+1,Golden State Warriors,Phoenix Suns,104 - 108
+2,Charlotte Hornets,Atlanta Hawks,116 - 110
+3,Indiana Pacers,Washington Wizards,143 - 120
+4,New York Knicks,Boston Celtics,104 - 108
+5,Orlando Magic,Houston Rockets,116 - 86
+6,Brooklyn Nets,Cleveland Cavaliers,113 - 114
+7,Miami Heat,Detroit Pistons,103 - 102
+8,Toronto Raptors,Minnesota Timberwolves,97 - 94
+9,Chicago Bulls,Oklahoma City Thunder,104 - 124
+10,Memphis Grizzlies,New Orleans Pelicans,104 - 111
+11,Utah Jazz,Sacramento Kings,114 - 130
+12,San Antonio Spurs,Dallas Mavericks,119 - 126
+13,LA Clippers,Portland Trail Blazers,126 - 111
+14,Milwaukee Bucks,Philadelphia 76ers,118 - 117
+15,Los Angeles Lakers,Phoenix Suns,100 - 95
+16,Charlotte Hornets,Detroit Pistons,99 - 111
+17,Memphis Grizzlies,Denver Nuggets,104 - 108
+18,Atlanta Hawks,New York Knicks,120 - 126
+19,Boston Celtics,Miami Heat,119 - 111
+20,Cleveland Cavaliers,Oklahoma City Thunder,105 - 108
+21,Chicago Bulls,Toronto Raptors,104 - 103
+22,San Antonio Spurs,Houston Rockets,126 - 122
+23,Dallas Mavericks,Brooklyn Nets,125 - 120
+24,Utah Jazz,LA Clippers,120 - 118
+25,Portland Trail Blazers,Orlando Magic,97 - 102
+26,Sacramento Kings,Golden State Warriors,114 - 122
+27,Detroit Pistons,Chicago Bulls,118 - 102
+28,Washington Wizards,Memphis Grizzlies,113 - 106
+29,New Orleans Pelicans,New York Knicks,96 - 87
+30,Cleveland Cavaliers,Indiana Pacers,113 - 125
+31,Toronto Raptors,Philadelphia 76ers,107 - 114
+32,Minnesota Timberwolves,Miami Heat,106 - 90
+33,Phoenix Suns,Utah Jazz,126 - 104
+34,Oklahoma City Thunder,Denver Nuggets,95 - 128
+35,Houston Rockets,Golden State Warriors,95 - 106
+36,Milwaukee Bucks,Atlanta Hawks,110 - 127
+37,Philadelphia 76ers,Portland Trail Blazers,126 - 98
+38,LA Clippers,San Antonio Spurs,123 - 83
+39,Sacramento Kings,Los Angeles Lakers,132 - 127
+40,Charlotte Hornets,Brooklyn Nets,121 - 133
+41,Indiana Pacers,Chicago Bulls,105 - 112
+42,Washington Wizards,Boston Celtics,107 - 126
+43,Atlanta Hawks,Minnesota Timberwolves,127 - 113
+44,Toronto Raptors,Portland Trail Blazers,91 - 99
+45,Memphis Grizzlies,Dallas Mavericks,110 - 125
+46,Milwaukee Bucks,Miami Heat,122 - 114
+47,New Orleans Pelicans,Golden State Warriors,102 - 130
+48,Oklahoma City Thunder,Detroit Pistons,124 - 112
+49,Denver Nuggets,Utah Jazz,110 - 102
+50,Los Angeles Lakers,Orlando Magic,106 - 103
+51,Cleveland Cavaliers,New York Knicks,91 - 109
+52,Phoenix Suns,San Antonio Spurs,114 - 115
+53,LA Clippers,Orlando Magic,118 - 102
+54,Detroit Pistons,Portland Trail Blazers,101 - 110
+55,Toronto Raptors,Milwaukee Bucks,130 - 111
+56,Atlanta Hawks,Washington Wizards,130 - 121
+57,Boston Celtics,Indiana Pacers,155 - 104
+58,Miami Heat,Brooklyn Nets,105 - 109
+59,New York Knicks,Cleveland Cavaliers,89 - 95
+60,Oklahoma City Thunder,New Orleans Pelicans,106 - 110
+61,Houston Rockets,Charlotte Hornets,128 - 119
+62,Minnesota Timberwolves,Denver Nuggets,110 - 89
+63,Dallas Mavericks,Chicago Bulls,114 - 105
+64,Utah Jazz,Memphis Grizzlies,133 - 109
+65,Golden State Warriors,Sacramento Kings,102 - 101
+66,Los Angeles Lakers,LA Clippers,130 - 125
+67,Philadelphia 76ers,Toronto Raptors,114 - 99
+68,New Orleans Pelicans,Detroit Pistons,125 - 116
+69,Utah Jazz,Orlando Magic,113 - 115
+70,Phoenix Suns,San Antonio Spurs,121 - 132
+71,Indiana Pacers,Cleveland Cavaliers,121 - 116
+72,Milwaukee Bucks,New York Knicks,110 - 105
+73,Miami Heat,Washington Wizards,121 - 114
+74,Chicago Bulls,Brooklyn Nets,107 - 109
+75,Oklahoma City Thunder,Golden State Warriors,139 - 141
+76,Denver Nuggets,Dallas Mavericks,125 - 114
+77,Portland Trail Blazers,Memphis Grizzlies,115 - 113
+78,Philadelphia 76ers,Phoenix Suns,112 - 100
+79,Indiana Pacers,Charlotte Hornets,124 - 125
+80,Orlando Magic,Los Angeles Lakers,120 - 101
+81,New Orleans Pelicans,Atlanta Hawks,105 - 123
+82,Brooklyn Nets,Boston Celtics,114 - 124
+83,Houston Rockets,Sacramento Kings,107 - 89
+84,Minnesota Timberwolves,Utah Jazz,123 - 95
+85,Denver Nuggets,Chicago Bulls,123 - 101
+86,Detroit Pistons,Phoenix Suns,106 - 120
+87,San Antonio Spurs,Toronto Raptors,116 - 123
+88,Cleveland Cavaliers,Golden State Warriors,115 - 104
+89,Dallas Mavericks,Charlotte Hornets,124 - 118
+90,Portland Trail Blazers,Memphis Grizzlies,100 - 112
+91,Detroit Pistons,Golden State Warriors,109 - 120
+92,Indiana Pacers,San Antonio Spurs,152 - 111
+93,Orlando Magic,Dallas Mavericks,102 - 117
+94,Philadelphia 76ers,Washington Wizards,146 - 128
+95,Brooklyn Nets,Milwaukee Bucks,125 - 129
+96,Miami Heat,Los Angeles Lakers,108 - 107
+97,New York Knicks,LA Clippers,111 - 97
+98,Chicago Bulls,Utah Jazz,130 - 113
+99,Houston Rockets,Sacramento Kings,122 - 97
+100,Minnesota Timberwolves,Boston Celtics,114 - 109
+101,Oklahoma City Thunder,Atlanta Hawks,126 - 117
+102,Denver Nuggets,New Orleans Pelicans,134 - 116
+103,Charlotte Hornets,Washington Wizards,116 - 132
+104,Indiana Pacers,Utah Jazz,134 - 118
+105,Philadelphia 76ers,Boston Celtics,106 - 103
+106,Brooklyn Nets,LA Clippers,100 - 93
+107,New York Knicks,San Antonio Spurs,126 - 105
+108,Chicago Bulls,Phoenix Suns,115 - 116
+109,Houston Rockets,Los Angeles Lakers,128 - 94
+110,Memphis Grizzlies,Miami Heat,102 - 108
+111,Milwaukee Bucks,Detroit Pistons,120 - 118
+112,Minnesota Timberwolves,New Orleans Pelicans,122 - 101
+113,Oklahoma City Thunder,Cleveland Cavaliers,128 - 120
+114,Dallas Mavericks,Toronto Raptors,116 - 127
+115,Denver Nuggets,Golden State Warriors,108 - 105
+116,Sacramento Kings,Portland Trail Blazers,121 - 118
+117,Indiana Pacers,Milwaukee Bucks,126 - 124
+118,Orlando Magic,Atlanta Hawks,119 - 120
+119,Detroit Pistons,Philadelphia 76ers,106 - 114
+120,Washington Wizards,Charlotte Hornets,117 - 124
+121,Boston Celtics,Brooklyn Nets,121 - 107
+122,Houston Rockets,New Orleans Pelicans,104 - 101
+123,Memphis Grizzlies,Utah Jazz,121 - 127
+124,San Antonio Spurs,Minnesota Timberwolves,110 - 117
+125,Dallas Mavericks,LA Clippers,144 - 126
+126,Phoenix Suns,Los Angeles Lakers,119 - 122
+127,Sacramento Kings,Oklahoma City Thunder,105 - 98
+128,Orlando Magic,Milwaukee Bucks,112 - 97
+129,Boston Celtics,Toronto Raptors,117 - 94
+130,Atlanta Hawks,Miami Heat,109 - 117
+131,Golden State Warriors,Cleveland Cavaliers,110 - 118
+132,New York Knicks,Charlotte Hornets,129 - 107
+133,Brooklyn Nets,Washington Wizards,102 - 94
+134,LA Clippers,Memphis Grizzlies,101 - 105
+135,Philadelphia 76ers,Indiana Pacers,137 - 126
+136,Chicago Bulls,Detroit Pistons,119 - 108
+137,Houston Rockets,Denver Nuggets,107 - 104
+138,New Orleans Pelicans,Dallas Mavericks,124 - 136
+139,San Antonio Spurs,Miami Heat,113 - 118
+140,Phoenix Suns,Oklahoma City Thunder,99 - 111
+141,Golden State Warriors,Minnesota Timberwolves,110 - 116
+142,Los Angeles Lakers,Portland Trail Blazers,116 - 110
+143,Boston Celtics,New York Knicks,114 - 98
+144,Toronto Raptors,Washington Wizards,111 - 107
+145,Milwaukee Bucks,Chicago Bulls,118 - 109
+146,Sacramento Kings,Cleveland Cavaliers,132 - 120
+147,Charlotte Hornets,Miami Heat,105 - 111
+148,Detroit Pistons,Atlanta Hawks,120 - 126
+149,Philadelphia 76ers,Indiana Pacers,126 - 132
+150,Brooklyn Nets,Orlando Magic,124 - 104
+151,Oklahoma City Thunder,San Antonio Spurs,123 - 87
+152,New Orleans Pelicans,Dallas Mavericks,131 - 110
+153,Utah Jazz,Portland Trail Blazers,115 - 99
+154,Denver Nuggets,LA Clippers,111 - 108
+155,Golden State Warriors,Minnesota Timberwolves,101 - 104
+156,Los Angeles Lakers,Memphis Grizzlies,134 - 107
+157,Washington Wizards,Dallas Mavericks,117 - 130
+158,Atlanta Hawks,New York Knicks,114 - 116
+159,Philadelphia 76ers,Boston Celtics,107 - 117
+160,Toronto Raptors,Milwaukee Bucks,112 - 128
+161,Chicago Bulls,Orlando Magic,94 - 96
+162,Phoenix Suns,Minnesota Timberwolves,133 - 115
+163,Los Angeles Lakers,Sacramento Kings,110 - 125
+164,Portland Trail Blazers,Cleveland Cavaliers,95 - 109
+165,Miami Heat,Brooklyn Nets,122 - 115
+166,Golden State Warriors,Oklahoma City Thunder,109 - 128
+167,Charlotte Hornets,Milwaukee Bucks,99 - 130
+168,Washington Wizards,New York Knicks,99 - 120
+169,Atlanta Hawks,Philadelphia 76ers,116 - 126
+170,Cleveland Cavaliers,Detroit Pistons,108 - 100
+171,Toronto Raptors,Boston Celtics,105 - 108
+172,San Antonio Spurs,Sacramento Kings,120 - 129
+173,Chicago Bulls,Orlando Magic,97 - 103
+174,New Orleans Pelicans,Denver Nuggets,115 - 110
+175,Utah Jazz,Phoenix Suns,128 - 131
+176,Portland Trail Blazers,Los Angeles Lakers,95 - 107
+177,LA Clippers,Houston Rockets,106 - 100
+178,Charlotte Hornets,New York Knicks,108 - 122
+179,New Orleans Pelicans,Minnesota Timberwolves,120 - 121
+180,Chicago Bulls,Miami Heat,102 - 97
+181,Milwaukee Bucks,Dallas Mavericks,132 - 125
+182,San Antonio Spurs,Memphis Grizzlies,108 - 120
+183,Golden State Warriors,Oklahoma City Thunder,123 - 130
+184,Brooklyn Nets,Philadelphia 76ers,99 - 121
+185,Toronto Raptors,Detroit Pistons,142 - 113
+186,Indiana Pacers,Orlando Magic,116 - 128
+187,Cleveland Cavaliers,Denver Nuggets,121 - 109
+188,Dallas Mavericks,Sacramento Kings,113 - 129
+189,Memphis Grizzlies,Boston Celtics,100 - 102
+190,Utah Jazz,Phoenix Suns,137 - 140
+191,Portland Trail Blazers,Oklahoma City Thunder,91 - 134
+192,Los Angeles Lakers,Houston Rockets,105 - 104
+193,Charlotte Hornets,Boston Celtics,121 - 118
+194,Detroit Pistons,Denver Nuggets,103 - 107
+195,Washington Wizards,Milwaukee Bucks,129 - 142
+196,Chicago Bulls,Miami Heat,100 - 118
+197,Minnesota Timberwolves,New York Knicks,117 - 100
+198,New Orleans Pelicans,Sacramento Kings,129 - 93
+199,San Antonio Spurs,LA Clippers,99 - 124
+200,Golden State Warriors,Houston Rockets,121 - 116
+201,Orlando Magic,Toronto Raptors,126 - 107
+202,Atlanta Hawks,Indiana Pacers,152 - 157
+203,Philadelphia 76ers,Cleveland Cavaliers,119 - 122
+204,Phoenix Suns,Portland Trail Blazers,120 - 107
+205,Los Angeles Lakers,Utah Jazz,131 - 99
+206,Charlotte Hornets,Washington Wizards,117 - 114
+207,Orlando Magic,Denver Nuggets,124 - 119
+208,Atlanta Hawks,Brooklyn Nets,147 - 145
+209,Boston Celtics,Milwaukee Bucks,119 - 116
+210,Cleveland Cavaliers,Miami Heat,96 - 129
+211,Indiana Pacers,Toronto Raptors,131 - 132
+212,Houston Rockets,Memphis Grizzlies,111 - 91
+213,Minnesota Timberwolves,Philadelphia 76ers,112 - 99
+214,New Orleans Pelicans,Sacramento Kings,117 - 112
+215,Oklahoma City Thunder,Chicago Bulls,116 - 102
+216,San Antonio Spurs,LA Clippers,102 - 109
+217,Phoenix Suns,Golden State Warriors,123 - 115
+218,Portland Trail Blazers,Utah Jazz,121 - 105
+219,Los Angeles Lakers,Dallas Mavericks,101 - 104
+220,Orlando Magic,Boston Celtics,113 - 96
+221,Memphis Grizzlies,Phoenix Suns,89 - 110
+222,New York Knicks,Miami Heat,100 - 98
+223,Toronto Raptors,Chicago Bulls,121 - 108
+224,Indiana Pacers,Detroit Pistons,136 - 113
+225,Houston Rockets,Denver Nuggets,105 - 86
+226,Milwaukee Bucks,Washington Wizards,131 - 128
+227,Minnesota Timberwolves,Sacramento Kings,111 - 124
+228,Golden State Warriors,San Antonio Spurs,118 - 112
+229,LA Clippers,New Orleans Pelicans,106 - 116
+230,Oklahoma City Thunder,Philadelphia 76ers,123 - 127
+231,Brooklyn Nets,Miami Heat,112 - 97
+232,Washington Wizards,Atlanta Hawks,108 - 136
+233,Cleveland Cavaliers,Los Angeles Lakers,115 - 121
+234,Utah Jazz,New Orleans Pelicans,105 - 100
+235,LA Clippers,Dallas Mavericks,107 - 88
+236,Milwaukee Bucks,Portland Trail Blazers,108 - 102
+237,Boston Celtics,Atlanta Hawks,113 - 103
+238,New York Knicks,Phoenix Suns,113 - 116
+239,Orlando Magic,Charlotte Hornets,130 - 117
+240,Memphis Grizzlies,Minnesota Timberwolves,97 - 119
+241,Brooklyn Nets,Chicago Bulls,118 - 109
+242,Cleveland Cavaliers,Toronto Raptors,105 - 102
+243,Denver Nuggets,San Antonio Spurs,132 - 120
+244,Detroit Pistons,Washington Wizards,107 - 126
+245,Indiana Pacers,Portland Trail Blazers,110 - 114
+246,Philadelphia 76ers,Los Angeles Lakers,138 - 94
+247,Utah Jazz,New Orleans Pelicans,114 - 112
+248,LA Clippers,Denver Nuggets,104 - 113
+249,Boston Celtics,Chicago Bulls,124 - 97
+250,Brooklyn Nets,Toronto Raptors,115 - 103
+251,Cleveland Cavaliers,Atlanta Hawks,128 - 105
+252,Miami Heat,Milwaukee Bucks,124 - 131
+253,New York Knicks,Charlotte Hornets,115 - 91
+254,Minnesota Timberwolves,Oklahoma City Thunder,106 - 103
+255,Dallas Mavericks,Houston Rockets,121 - 115
+256,Sacramento Kings,Golden State Warriors,124 - 123
+257,Detroit Pistons,Los Angeles Lakers,107 - 133
+258,Orlando Magic,Washington Wizards,139 - 120
+259,Toronto Raptors,Phoenix Suns,112 - 105
+260,Memphis Grizzlies,Utah Jazz,105 - 91
+261,New Orleans Pelicans,Philadelphia 76ers,124 - 114
+262,Denver Nuggets,Houston Rockets,134 - 124
+263,Sacramento Kings,LA Clippers,117 - 131
+264,Cleveland Cavaliers,Portland Trail Blazers,95 - 103
+265,Brooklyn Nets,Charlotte Hornets,128 - 129
+266,Miami Heat,Indiana Pacers,142 - 132
+267,New York Knicks,Detroit Pistons,118 - 112
+268,Chicago Bulls,Milwaukee Bucks,120 - 113
+269,Minnesota Timberwolves,Utah Jazz,101 - 90
+270,Oklahoma City Thunder,Los Angeles Lakers,133 - 110
+271,San Antonio Spurs,Atlanta Hawks,135 - 137
+272,Golden State Warriors,LA Clippers,120 - 114
+273,Orlando Magic,Washington Wizards,130 - 125
+274,Boston Celtics,Philadelphia 76ers,125 - 119
+275,Toronto Raptors,New York Knicks,106 - 119
+276,Dallas Mavericks,Memphis Grizzlies,94 - 108
+277,New Orleans Pelicans,San Antonio Spurs,121 - 106
+278,Phoenix Suns,Denver Nuggets,111 - 119
+279,LA Clippers,Golden State Warriors,113 - 112
+280,Charlotte Hornets,Minnesota Timberwolves,117 - 123
+281,Brooklyn Nets,Orlando Magic,129 - 101
+282,Detroit Pistons,Cleveland Cavaliers,101 - 110
+283,Miami Heat,Indiana Pacers,129 - 144
+284,Chicago Bulls,New Orleans Pelicans,124 - 118
+285,Milwaukee Bucks,Atlanta Hawks,132 - 121
+286,Dallas Mavericks,Oklahoma City Thunder,120 - 126
+287,Phoenix Suns,Memphis Grizzlies,116 - 109
+288,Utah Jazz,Portland Trail Blazers,118 - 113
+289,Sacramento Kings,Denver Nuggets,123 - 117
+290,Los Angeles Lakers,Houston Rockets,107 - 97
+291,Indiana Pacers,Boston Celtics,122 - 112
+292,Sacramento Kings,New Orleans Pelicans,117 - 127
+293,Milwaukee Bucks,New York Knicks,146 - 122
+294,Los Angeles Lakers,Phoenix Suns,106 - 103
+295,Cleveland Cavaliers,Orlando Magic,121 - 111
+296,Detroit Pistons,Memphis Grizzlies,102 - 116
+297,Washington Wizards,Philadelphia 76ers,126 - 131
+298,Toronto Raptors,Miami Heat,103 - 112
+299,Atlanta Hawks,Brooklyn Nets,113 - 114
+300,Minnesota Timberwolves,San Antonio Spurs,102 - 94
+301,Chicago Bulls,Charlotte Hornets,111 - 100
+302,Houston Rockets,Oklahoma City Thunder,110 - 101
+303,Dallas Mavericks,Utah Jazz,147 - 97
+304,Golden State Warriors,Portland Trail Blazers,110 - 106
+305,LA Clippers,Denver Nuggets,111 - 102
+306,Milwaukee Bucks,Indiana Pacers,119 - 128
+307,Los Angeles Lakers,New Orleans Pelicans,133 - 89
+308,Charlotte Hornets,Toronto Raptors,119 - 116
+309,Orlando Magic,Detroit Pistons,123 - 91
+310,Philadelphia 76ers,Atlanta Hawks,125 - 114
+311,Brooklyn Nets,Washington Wizards,124 - 97
+312,Boston Celtics,New York Knicks,133 - 123
+313,Miami Heat,Cleveland Cavaliers,99 - 111
+314,Memphis Grizzlies,Minnesota Timberwolves,103 - 127
+315,Oklahoma City Thunder,Golden State Warriors,138 - 136
+316,San Antonio Spurs,Chicago Bulls,112 - 121
+317,Denver Nuggets,Houston Rockets,106 - 114
+318,Phoenix Suns,Sacramento Kings,106 - 114
+319,Utah Jazz,LA Clippers,103 - 117
+320,Portland Trail Blazers,Dallas Mavericks,112 - 125
+321,Los Angeles Lakers,Indiana Pacers,123 - 109
+322,Charlotte Hornets,Miami Heat,114 - 116
+323,Detroit Pistons,Indiana Pacers,123 - 131
+324,Orlando Magic,Cleveland Cavaliers,104 - 94
+325,Philadelphia 76ers,Washington Wizards,146 - 101
+326,Atlanta Hawks,Denver Nuggets,122 - 129
+327,New York Knicks,Toronto Raptors,136 - 130
+328,Houston Rockets,San Antonio Spurs,93 - 82
+329,Memphis Grizzlies,Dallas Mavericks,113 - 120
+330,Milwaukee Bucks,Chicago Bulls,133 - 129
+331,New Orleans Pelicans,Minnesota Timberwolves,121 - 107
+332,Oklahoma City Thunder,Utah Jazz,134 - 120
+333,Sacramento Kings,Brooklyn Nets,131 - 118
+334,LA Clippers,Portland Trail Blazers,132 - 127
+335,Boston Celtics,Cleveland Cavaliers,120 - 113
+336,Dallas Mavericks,Los Angeles Lakers,127 - 125
+337,Chicago Bulls,Denver Nuggets,106 - 114
+338,Phoenix Suns,Golden State Warriors,119 - 116
+339,LA Clippers,Sacramento Kings,119 - 99
+340,Detroit Pistons,Philadelphia 76ers,111 - 129
+341,Washington Wizards,New Orleans Pelicans,122 - 142
+342,Miami Heat,Charlotte Hornets,115 - 104
+343,Toronto Raptors,Atlanta Hawks,135 - 128
+344,Houston Rockets,Memphis Grizzlies,117 - 104
+345,Milwaukee Bucks,Indiana Pacers,140 - 126
+346,San Antonio Spurs,Los Angeles Lakers,119 - 122
+347,Phoenix Suns,Brooklyn Nets,112 - 116
+348,Utah Jazz,New York Knicks,117 - 113
+349,Boston Celtics,Cleveland Cavaliers,116 - 107
+350,Miami Heat,Chicago Bulls,116 - 124
+351,Dallas Mavericks,Minnesota Timberwolves,101 - 119
+352,Denver Nuggets,Brooklyn Nets,124 - 101
+353,Portland Trail Blazers,Utah Jazz,114 - 122
+354,Sacramento Kings,Oklahoma City Thunder,128 - 123
+355,LA Clippers,Golden State Warriors,121 - 113
+356,Charlotte Hornets,New Orleans Pelicans,107 - 112
+357,Philadelphia 76ers,Detroit Pistons,124 - 92
+358,Washington Wizards,Indiana Pacers,137 - 123
+359,Boston Celtics,Orlando Magic,128 - 111
+360,Toronto Raptors,Atlanta Hawks,104 - 125
+361,San Antonio Spurs,Los Angeles Lakers,129 - 115
+362,Memphis Grizzlies,Houston Rockets,96 - 103
+363,Phoenix Suns,New York Knicks,122 - 139
+364,Milwaukee Bucks,Detroit Pistons,146 - 114
+365,Charlotte Hornets,Philadelphia 76ers,82 - 135
+366,Cleveland Cavaliers,Atlanta Hawks,127 - 119
+367,Miami Heat,Chicago Bulls,118 - 116
+368,Minnesota Timberwolves,Indiana Pacers,127 - 109
+369,Golden State Warriors,Brooklyn Nets,124 - 120
+370,Denver Nuggets,Oklahoma City Thunder,117 - 118
+371,Portland Trail Blazers,Dallas Mavericks,120 - 131
+372,Sacramento Kings,Utah Jazz,125 - 104
+373,LA Clippers,New York Knicks,144 - 122
+374,Boston Celtics,Orlando Magic,114 - 97
+375,San Antonio Spurs,New Orleans Pelicans,110 - 146
+376,Milwaukee Bucks,Houston Rockets,128 - 119
+377,Phoenix Suns,Washington Wizards,112 - 108
+378,Portland Trail Blazers,Golden State Warriors,114 - 118
+379,Cleveland Cavaliers,Houston Rockets,135 - 130
+380,Indiana Pacers,LA Clippers,127 - 151
+381,Philadelphia 76ers,Chicago Bulls,104 - 108
+382,Atlanta Hawks,Detroit Pistons,130 - 124
+383,Miami Heat,Minnesota Timberwolves,108 - 112
+384,Toronto Raptors,Charlotte Hornets,114 - 99
+385,Oklahoma City Thunder,Memphis Grizzlies,116 - 97
+386,Denver Nuggets,Dallas Mavericks,114 - 99
+387,Utah Jazz,Brooklyn Nets,125 - 108
+388,Sacramento Kings,Washington Wizards,143 - 131
+389,Los Angeles Lakers,New York Knicks,109 - 114
+390,New Orleans Pelicans,Memphis Grizzlies,113 - 115
+391,Milwaukee Bucks,San Antonio Spurs,132 - 119
+392,Golden State Warriors,Boston Celtics,132 - 126
+393,Portland Trail Blazers,Phoenix Suns,109 - 104
+394,Cleveland Cavaliers,Utah Jazz,124 - 116
+395,Indiana Pacers,Charlotte Hornets,144 - 113
+396,Orlando Magic,Miami Heat,106 - 115
+397,Philadelphia 76ers,Minnesota Timberwolves,127 - 113
+398,Brooklyn Nets,New York Knicks,102 - 121
+399,Toronto Raptors,Denver Nuggets,104 - 113
+400,Chicago Bulls,Los Angeles Lakers,124 - 108
+401,Houston Rockets,Atlanta Hawks,127 - 134
+402,Dallas Mavericks,LA Clippers,111 - 120
+403,Sacramento Kings,Boston Celtics,119 - 144
+404,Detroit Pistons,Utah Jazz,111 - 119
+405,Cleveland Cavaliers,New Orleans Pelicans,104 - 123
+406,Chicago Bulls,San Antonio Spurs,114 - 95
+407,Memphis Grizzlies,Indiana Pacers,116 - 103
+408,Milwaukee Bucks,Orlando Magic,118 - 114
+409,Oklahoma City Thunder,LA Clippers,134 - 115
+410,Minnesota Timberwolves,Los Angeles Lakers,118 - 111
+411,Portland Trail Blazers,Washington Wizards,117 - 118
+412,Philadelphia 76ers,Toronto Raptors,121 - 111
+413,Brooklyn Nets,Denver Nuggets,117 - 122
+414,Miami Heat,Atlanta Hawks,122 - 113
+415,Houston Rockets,Dallas Mavericks,122 - 96
+416,Golden State Warriors,Washington Wizards,129 - 118
+417,Sacramento Kings,Phoenix Suns,120 - 105
+418,New York Knicks,Milwaukee Bucks,111 - 130
+419,LA Clippers,Boston Celtics,108 - 145
+420,Charlotte Hornets,Denver Nuggets,95 - 102
+421,Indiana Pacers,Orlando Magic,110 - 117
+422,New Orleans Pelicans,Houston Rockets,104 - 106
+423,Atlanta Hawks,Memphis Grizzlies,119 - 125
+424,Brooklyn Nets,Detroit Pistons,126 - 115
+425,Toronto Raptors,Utah Jazz,119 - 126
+426,Chicago Bulls,Cleveland Cavaliers,95 - 109
+427,Oklahoma City Thunder,Los Angeles Lakers,120 - 129
+428,Dallas Mavericks,San Antonio Spurs,144 - 119
+429,Golden State Warriors,Portland Trail Blazers,126 - 106
+430,Sacramento Kings,Minnesota Timberwolves,98 - 110
+431,New York Knicks,Milwaukee Bucks,129 - 122
+432,Denver Nuggets,Golden State Warriors,120 - 114
+433,Los Angeles Lakers,Boston Celtics,115 - 126
+434,Miami Heat,Philadelphia 76ers,119 - 113
+435,Phoenix Suns,Dallas Mavericks,114 - 128
+436,Detroit Pistons,Brooklyn Nets,112 - 118
+437,Washington Wizards,Orlando Magic,119 - 127
+438,Chicago Bulls,Atlanta Hawks,118 - 113
+439,Houston Rockets,Indiana Pacers,117 - 123
+440,New Orleans Pelicans,Memphis Grizzlies,115 - 116
+441,Oklahoma City Thunder,Minnesota Timberwolves,129 - 106
+442,San Antonio Spurs,Utah Jazz,118 - 130
+443,Portland Trail Blazers,Sacramento Kings,130 - 113
+444,LA Clippers,Charlotte Hornets,113 - 104
+445,Orlando Magic,Philadelphia 76ers,92 - 112
+446,Washington Wizards,Toronto Raptors,102 - 132
+447,Brooklyn Nets,Milwaukee Bucks,122 - 144
+448,Houston Rockets,Phoenix Suns,113 - 129
+449,Oklahoma City Thunder,New York Knicks,129 - 120
+450,Dallas Mavericks,Cleveland Cavaliers,110 - 113
+451,Boston Celtics,Detroit Pistons,128 - 122
+452,Chicago Bulls,Indiana Pacers,104 - 120
+453,Minnesota Timberwolves,Dallas Mavericks,118 - 110
+454,New Orleans Pelicans,Utah Jazz,112 - 105
+455,Denver Nuggets,Memphis Grizzlies,142 - 105
+456,Golden State Warriors,Miami Heat,102 - 114
+457,Portland Trail Blazers,San Antonio Spurs,105 - 118
+458,Los Angeles Lakers,Charlotte Hornets,133 - 112
+459,Orlando Magic,New York Knicks,117 - 108
+460,Washington Wizards,Brooklyn Nets,110 - 104
+461,Atlanta Hawks,Sacramento Kings,110 - 117
+462,Boston Celtics,Toronto Raptors,120 - 118
+463,Cleveland Cavaliers,Milwaukee Bucks,111 - 119
+464,Houston Rockets,Philadelphia 76ers,127 - 131
+465,Denver Nuggets,Oklahoma City Thunder,93 - 119
+466,Phoenix Suns,Charlotte Hornets,133 - 119
+467,Portland Trail Blazers,San Antonio Spurs,134 - 128
+468,LA Clippers,Memphis Grizzlies,117 - 106
+469,Utah Jazz,Miami Heat,117 - 109
+470,Detroit Pistons,Toronto Raptors,129 - 127
+471,Indiana Pacers,New York Knicks,140 - 126
+472,Chicago Bulls,Philadelphia 76ers,105 - 92
+473,Minnesota Timberwolves,Los Angeles Lakers,108 - 106
+474,Golden State Warriors,Dallas Mavericks,122 - 132
+475,Washington Wizards,Atlanta Hawks,126 - 130
+476,New Orleans Pelicans,Los Angeles Lakers,129 - 109
+477,Oklahoma City Thunder,Brooklyn Nets,124 - 108
+478,San Antonio Spurs,Boston Celtics,101 - 134
+479,Memphis Grizzlies,Sacramento Kings,92 - 123
+480,Phoenix Suns,Orlando Magic,112 - 107
+481,New York Knicks,Minnesota Timberwolves,112 - 106
+482,Toronto Raptors,Cleveland Cavaliers,124 - 121
+483,Houston Rockets,Detroit Pistons,136 - 113
+484,Milwaukee Bucks,Indiana Pacers,113 - 122
+485,Denver Nuggets,Charlotte Hornets,111 - 93
+486,Phoenix Suns,Portland Trail Blazers,109 - 88
+487,Utah Jazz,Dallas Mavericks,127 - 90
+488,LA Clippers,Miami Heat,121 - 104
+489,Philadelphia 76ers,Chicago Bulls,110 - 97
+490,Memphis Grizzlies,San Antonio Spurs,106 - 98
+491,New Orleans Pelicans,Brooklyn Nets,112 - 85
+492,Oklahoma City Thunder,Boston Celtics,127 - 123
+493,Golden State Warriors,Orlando Magic,121 - 115
+494,Sacramento Kings,Charlotte Hornets,104 - 111
+495,Cleveland Cavaliers,Washington Wizards,140 - 101
+496,Indiana Pacers,Milwaukee Bucks,142 - 130
+497,Atlanta Hawks,Oklahoma City Thunder,141 - 138
+498,Houston Rockets,Brooklyn Nets,112 - 101
+499,Memphis Grizzlies,Toronto Raptors,111 - 116
+500,Minnesota Timberwolves,New Orleans Pelicans,106 - 117
+501,New York Knicks,Chicago Bulls,116 - 100
+502,Dallas Mavericks,Portland Trail Blazers,126 - 97
+503,Phoenix Suns,LA Clippers,122 - 131
+504,Utah Jazz,Detroit Pistons,154 - 148
+505,Los Angeles Lakers,Miami Heat,96 - 110
+506,Sacramento Kings,Orlando Magic,138 - 135
+507,San Antonio Spurs,Milwaukee Bucks,121 - 125
+508,Golden State Warriors,Denver Nuggets,127 - 130
+509,Boston Celtics,Utah Jazz,126 - 97
+510,Indiana Pacers,Atlanta Hawks,150 - 116
+511,Brooklyn Nets,Oklahoma City Thunder,124 - 115
+512,Cleveland Cavaliers,Washington Wizards,114 - 90
+513,Philadelphia 76ers,New York Knicks,92 - 128
+514,Chicago Bulls,Charlotte Hornets,104 - 91
+515,Houston Rockets,Minnesota Timberwolves,95 - 122
+516,New Orleans Pelicans,LA Clippers,95 - 111
+517,Dallas Mavericks,Portland Trail Blazers,139 - 103
+518,Denver Nuggets,Orlando Magic,120 - 122
+519,Phoenix Suns,Miami Heat,113 - 97
+520,Golden State Warriors,Detroit Pistons,113 - 109
+521,Los Angeles Lakers,Memphis Grizzlies,113 - 127
+522,Sacramento Kings,Toronto Raptors,135 - 130
+523,Indiana Pacers,Boston Celtics,101 - 118
+524,Washington Wizards,New York Knicks,105 - 121
+525,Philadelphia 76ers,Utah Jazz,109 - 120
+526,Houston Rockets,Milwaukee Bucks,112 - 108
+527,Cleveland Cavaliers,San Antonio Spurs,117 - 115
+528,Brooklyn Nets,Portland Trail Blazers,127 - 134
+529,Orlando Magic,Atlanta Hawks,117 - 110
+530,Sacramento Kings,New Orleans Pelicans,100 - 133
+531,Dallas Mavericks,Minnesota Timberwolves,115 - 108
+532,Denver Nuggets,Detroit Pistons,131 - 114
+533,Phoenix Suns,Memphis Grizzlies,115 - 121
+534,Golden State Warriors,Toronto Raptors,118 - 133
+535,Los Angeles Lakers,LA Clippers,106 - 103
+536,Charlotte Hornets,Chicago Bulls,112 - 119
+537,Indiana Pacers,Boston Celtics,133 - 131
+538,Washington Wizards,Oklahoma City Thunder,128 - 136
+539,Miami Heat,Houston Rockets,120 - 113
+540,Milwaukee Bucks,Utah Jazz,116 - 132
+541,LA Clippers,Phoenix Suns,138 - 111
+542,Detroit Pistons,Sacramento Kings,110 - 131
+543,Orlando Magic,Minnesota Timberwolves,92 - 113
+544,New York Knicks,Portland Trail Blazers,112 - 84
+545,Dallas Mavericks,Memphis Grizzlies,103 - 120
+546,Los Angeles Lakers,Toronto Raptors,132 - 131
+547,Boston Celtics,Minnesota Timberwolves,127 - 120
+548,Charlotte Hornets,Sacramento Kings,98 - 123
+549,Detroit Pistons,San Antonio Spurs,108 - 130
+550,Indiana Pacers,Washington Wizards,112 - 104
+551,Atlanta Hawks,Philadelphia 76ers,139 - 132
+552,Miami Heat,Oklahoma City Thunder,120 - 128
+553,Chicago Bulls,Houston Rockets,124 - 119
+554,Golden State Warriors,New Orleans Pelicans,105 - 141
+555,Utah Jazz,Denver Nuggets,124 - 111
+556,LA Clippers,Toronto Raptors,126 - 120
+557,Cleveland Cavaliers,Brooklyn Nets,111 - 102
+558,Milwaukee Bucks,Boston Celtics,135 - 102
+559,Oklahoma City Thunder,Portland Trail Blazers,139 - 77
+560,Dallas Mavericks,New York Knicks,128 - 124
+561,Los Angeles Lakers,Phoenix Suns,109 - 127
+562,Philadelphia 76ers,Sacramento Kings,112 - 93
+563,Atlanta Hawks,Indiana Pacers,108 - 126
+564,Detroit Pistons,Houston Rockets,110 - 112
+565,Miami Heat,Orlando Magic,99 - 96
+566,Chicago Bulls,Golden State Warriors,131 - 140
+567,Memphis Grizzlies,LA Clippers,119 - 128
+568,Minnesota Timberwolves,Portland Trail Blazers,116 - 93
+569,San Antonio Spurs,Charlotte Hornets,135 - 99
+570,Utah Jazz,Toronto Raptors,145 - 113
+571,Denver Nuggets,New Orleans Pelicans,125 - 113
+572,Boston Celtics,Houston Rockets,145 - 113
+573,Atlanta Hawks,Washington Wizards,99 - 127
+574,Memphis Grizzlies,New York Knicks,94 - 106
+575,Milwaukee Bucks,Golden State Warriors,129 - 118
+576,Oklahoma City Thunder,Orlando Magic,112 - 100
+577,Dallas Mavericks,New Orleans Pelicans,108 - 118
+578,San Antonio Spurs,Chicago Bulls,116 - 122
+579,Utah Jazz,Los Angeles Lakers,132 - 125
+580,Denver Nuggets,Indiana Pacers,117 - 109
+581,Miami Heat,Charlotte Hornets,104 - 87
+582,Milwaukee Bucks,Sacramento Kings,143 - 142
+583,Minnesota Timberwolves,LA Clippers,109 - 105
+584,Portland Trail Blazers,Phoenix Suns,116 - 127
+585,Philadelphia 76ers,Houston Rockets,124 - 115
+586,Dallas Mavericks,New Orleans Pelicans,125 - 120
+587,New York Knicks,Orlando Magic,94 - 98
+588,Washington Wizards,Detroit Pistons,117 - 129
+589,Atlanta Hawks,San Antonio Spurs,109 - 99
+590,Memphis Grizzlies,Golden State Warriors,116 - 107
+591,Cleveland Cavaliers,Chicago Bulls,109 - 91
+592,Brooklyn Nets,Miami Heat,95 - 96
+593,Toronto Raptors,Boston Celtics,96 - 105
+594,Utah Jazz,Indiana Pacers,132 - 105
+595,Los Angeles Lakers,Oklahoma City Thunder,112 - 105
+596,Philadelphia 76ers,Denver Nuggets,126 - 121
+597,Phoenix Suns,Sacramento Kings,119 - 117
+598,LA Clippers,Oklahoma City Thunder,128 - 117
+599,Detroit Pistons,Minnesota Timberwolves,117 - 124
+600,Atlanta Hawks,Orlando Magic,106 - 104
+601,Boston Celtics,San Antonio Spurs,117 - 98
+602,Cleveland Cavaliers,Milwaukee Bucks,135 - 95
+603,New York Knicks,Houston Rockets,109 - 94
+604,Toronto Raptors,Miami Heat,121 - 97
+605,New Orleans Pelicans,Charlotte Hornets,132 - 112
+606,Los Angeles Lakers,Dallas Mavericks,127 - 110
+607,Portland Trail Blazers,Brooklyn Nets,105 - 103
+608,New York Knicks,Washington Wizards,113 - 109
+609,Toronto Raptors,Chicago Bulls,110 - 116
+610,Utah Jazz,Oklahoma City Thunder,129 - 134
+611,Minnesota Timberwolves,Memphis Grizzlies,118 - 103
+612,Sacramento Kings,Indiana Pacers,121 - 126
+613,Charlotte Hornets,San Antonio Spurs,124 - 120
+614,Orlando Magic,Philadelphia 76ers,109 - 124
+615,Boston Celtics,Denver Nuggets,100 - 102
+616,Miami Heat,Atlanta Hawks,108 - 109
+617,New Orleans Pelicans,Phoenix Suns,109 - 123
+618,Portland Trail Blazers,Indiana Pacers,118 - 115
+619,Los Angeles Lakers,Brooklyn Nets,112 - 130
+620,Detroit Pistons,Milwaukee Bucks,135 - 141
+621,Charlotte Hornets,Philadelphia 76ers,89 - 97
+622,Washington Wizards,San Antonio Spurs,127 - 131
+623,Atlanta Hawks,Cleveland Cavaliers,95 - 116
+624,New York Knicks,Toronto Raptors,126 - 100
+625,Chicago Bulls,Memphis Grizzlies,125 - 96
+626,Houston Rockets,Utah Jazz,127 - 126
+627,Minnesota Timberwolves,Oklahoma City Thunder,97 - 102
+628,LA Clippers,Brooklyn Nets,125 - 114
+629,Orlando Magic,Miami Heat,105 - 87
+630,Washington Wizards,Denver Nuggets,104 - 113
+631,Houston Rockets,Boston Celtics,107 - 116
+632,Phoenix Suns,Indiana Pacers,117 - 110
+633,Los Angeles Lakers,Portland Trail Blazers,134 - 110
+634,Detroit Pistons,Milwaukee Bucks,113 - 122
+635,Orlando Magic,Cleveland Cavaliers,99 - 126
+636,Philadelphia 76ers,San Antonio Spurs,133 - 123
+637,Toronto Raptors,Memphis Grizzlies,100 - 108
+638,Minnesota Timberwolves,Charlotte Hornets,125 - 128
+639,Dallas Mavericks,Boston Celtics,110 - 119
+640,Phoenix Suns,Chicago Bulls,115 - 113
+641,Sacramento Kings,Atlanta Hawks,122 - 107
+642,Indiana Pacers,Denver Nuggets,109 - 114
+643,Brooklyn Nets,New York Knicks,103 - 108
+644,New Orleans Pelicans,Utah Jazz,153 - 24
+645,Oklahoma City Thunder,Portland Trail Blazers,111 - 109
+646,LA Clippers,Los Angeles Lakers,127 - 116
+647,Detroit Pistons,Charlotte Hornets,113 - 106
+648,Washington Wizards,Minnesota Timberwolves,107 - 118
+649,Miami Heat,Memphis Grizzlies,96 - 105
+650,Houston Rockets,Portland Trail Blazers,131 - 137
+651,Milwaukee Bucks,Cleveland Cavaliers,126 - 116
+652,Dallas Mavericks,Phoenix Suns,109 - 132
+653,San Antonio Spurs,Oklahoma City Thunder,114 - 140
+654,Golden State Warriors,Atlanta Hawks,134 - 112
+655,Indiana Pacers,Philadelphia 76ers,134 - 122
+656,Washington Wizards,Utah Jazz,108 - 123
+657,Brooklyn Nets,Minnesota Timberwolves,94 - 96
+658,Miami Heat,Boston Celtics,110 - 143
+659,New York Knicks,Denver Nuggets,122 - 84
+660,Golden State Warriors,Sacramento Kings,133 - 134
+661,Los Angeles Lakers,Chicago Bulls,141 - 132
+662,Atlanta Hawks,Dallas Mavericks,143 - 148
+663,Charlotte Hornets,Houston Rockets,104 - 138
+664,Indiana Pacers,Phoenix Suns,133 - 131
+665,Toronto Raptors,LA Clippers,107 - 127
+666,Memphis Grizzlies,Orlando Magic,107 - 106
+667,Milwaukee Bucks,Cleveland Cavaliers,100 - 112
+668,New Orleans Pelicans,Oklahoma City Thunder,83 - 107
+669,San Antonio Spurs,Portland Trail Blazers,116 - 100
+670,Detroit Pistons,Washington Wizards,104 - 118
+671,New York Knicks,Miami Heat,125 - 109
+672,Denver Nuggets,Philadelphia 76ers,111 - 105
+673,Brooklyn Nets,Houston Rockets,106 - 104
+674,Boston Celtics,LA Clippers,96 - 115
+675,Charlotte Hornets,Utah Jazz,122 - 134
+676,Milwaukee Bucks,New Orleans Pelicans,141 - 117
+677,San Antonio Spurs,Minnesota Timberwolves,113 - 112
+678,Golden State Warriors,Los Angeles Lakers,144 - 145
+679,Dallas Mavericks,Sacramento Kings,115 - 120
+680,Detroit Pistons,Oklahoma City Thunder,120 - 104
+681,Indiana Pacers,Memphis Grizzlies,116 - 110
+682,Atlanta Hawks,Toronto Raptors,126 - 125
+683,Orlando Magic,Phoenix Suns,113 - 98
+684,Portland Trail Blazers,Chicago Bulls,96 - 104
+685,Charlotte Hornets,New York Knicks,92 - 113
+686,Cleveland Cavaliers,LA Clippers,118 - 108
+687,Boston Celtics,New Orleans Pelicans,118 - 112
+688,Brooklyn Nets,Utah Jazz,147 - 114
+689,Miami Heat,Phoenix Suns,105 - 118
+690,Houston Rockets,Los Angeles Lakers,135 - 119
+691,Memphis Grizzlies,Sacramento Kings,94 - 103
+692,Oklahoma City Thunder,Minnesota Timberwolves,101 - 107
+693,San Antonio Spurs,Washington Wizards,113 - 118
+694,Dallas Mavericks,Orlando Magic,131 - 129
+695,Denver Nuggets,Milwaukee Bucks,113 - 107
+696,Portland Trail Blazers,Philadelphia 76ers,130 - 104
+697,Atlanta Hawks,Los Angeles Lakers,138 - 122
+698,Boston Celtics,Indiana Pacers,129 - 124
+699,New York Knicks,Utah Jazz,118 - 103
+700,Chicago Bulls,Toronto Raptors,107 - 118
+701,Golden State Warriors,Philadelphia 76ers,119 - 107
+702,Charlotte Hornets,Chicago Bulls,110 - 117
+703,Cleveland Cavaliers,Detroit Pistons,128 - 121
+704,Washington Wizards,LA Clippers,109 - 125
+705,Miami Heat,Sacramento Kings,115 - 106
+706,Houston Rockets,New Orleans Pelicans,99 - 110
+707,Minnesota Timberwolves,Dallas Mavericks,121 - 87
+708,San Antonio Spurs,Orlando Magic,98 - 108
+709,Oklahoma City Thunder,Denver Nuggets,105 - 100
+710,Brooklyn Nets,Phoenix Suns,120 - 136
+711,Portland Trail Blazers,Milwaukee Bucks,119 - 116
+712,Boston Celtics,Los Angeles Lakers,105 - 114
+713,New York Knicks,Indiana Pacers,109 - 105
+714,Memphis Grizzlies,Cleveland Cavaliers,101 - 108
+715,Utah Jazz,Philadelphia 76ers,124 - 127
+716,Detroit Pistons,LA Clippers,125 - 136
+717,Washington Wizards,Miami Heat,102 - 110
+718,Atlanta Hawks,Phoenix Suns,129 - 120
+719,Indiana Pacers,Sacramento Kings,122 - 133
+720,Houston Rockets,Toronto Raptors,135 - 106
+721,Memphis Grizzlies,Golden State Warriors,101 - 121
+722,Minnesota Timberwolves,Orlando Magic,106 - 108
+723,Oklahoma City Thunder,Charlotte Hornets,126 - 106
+724,San Antonio Spurs,New Orleans Pelicans,113 - 114
+725,Denver Nuggets,Portland Trail Blazers,120 - 108
+726,Philadelphia 76ers,Brooklyn Nets,121 - 136
+727,Atlanta Hawks,Golden State Warriors,141 - 134
+728,Chicago Bulls,Sacramento Kings,115 - 123
+729,New York Knicks,Los Angeles Lakers,105 - 113
+730,Dallas Mavericks,Milwaukee Bucks,117 - 129
+731,San Antonio Spurs,Cleveland Cavaliers,101 - 117
+732,Detroit Pistons,Orlando Magic,99 - 111
+733,Washington Wizards,Phoenix Suns,112 - 140
+734,Boston Celtics,Memphis Grizzlies,131 - 91
+735,Charlotte Hornets,Indiana Pacers,99 - 115
+736,Miami Heat,LA Clippers,95 - 103
+737,Minnesota Timberwolves,Houston Rockets,111 - 90
+738,Oklahoma City Thunder,Toronto Raptors,135 - 127
+739,Utah Jazz,Milwaukee Bucks,123 - 108
+740,Denver Nuggets,Portland Trail Blazers,112 - 103
+741,Charlotte Hornets,Los Angeles Lakers,118 - 124
+742,Cleveland Cavaliers,Sacramento Kings,136 - 110
+743,Philadelphia 76ers,Dallas Mavericks,102 - 118
+744,Atlanta Hawks,LA Clippers,144 - 149
+745,Brooklyn Nets,Golden State Warriors,98 - 109
+746,New Orleans Pelicans,Toronto Raptors,138 - 100
+747,Indiana Pacers,Houston Rockets,132 - 129
+748,Brooklyn Nets,Dallas Mavericks,107 - 119
+749,Miami Heat,Orlando Magic,121 - 95
+750,New York Knicks,Memphis Grizzlies,123 - 113
+751,Chicago Bulls,Minnesota Timberwolves,129 - 123
+752,Utah Jazz,Oklahoma City Thunder,124 - 117
+753,Phoenix Suns,Milwaukee Bucks,114 - 106
+754,Charlotte Hornets,Toronto Raptors,117 - 123
+755,Washington Wizards,Cleveland Cavaliers,106 - 114
+756,Philadelphia 76ers,Golden State Warriors,104 - 127
+757,Boston Celtics,Atlanta Hawks,125 - 117
+758,Miami Heat,San Antonio Spurs,116 - 104
+759,LA Clippers,New Orleans Pelicans,106 - 117
+760,Sacramento Kings,Detroit Pistons,120 - 133
+761,Indiana Pacers,Golden State Warriors,109 - 131
+762,Orlando Magic,San Antonio Spurs,127 - 111
+763,Brooklyn Nets,Cleveland Cavaliers,95 - 118
+764,New York Knicks,Dallas Mavericks,108 - 122
+765,Memphis Grizzlies,Chicago Bulls,110 - 118
+766,Milwaukee Bucks,Minnesota Timberwolves,105 - 129
+767,Phoenix Suns,Utah Jazz,129 - 115
+768,Los Angeles Lakers,Denver Nuggets,106 - 114
+769,Portland Trail Blazers,Detroit Pistons,122 - 128
+770,Philadelphia 76ers,Atlanta Hawks,121 - 127
+771,Boston Celtics,Washington Wizards,133 - 129
+772,Toronto Raptors,Houston Rockets,107 - 104
+773,Milwaukee Bucks,Charlotte Hornets,120 - 84
+774,Sacramento Kings,Denver Nuggets,135 - 106
+775,Los Angeles Lakers,New Orleans Pelicans,139 - 122
+776,Dallas Mavericks,Oklahoma City Thunder,146 - 111
+777,LA Clippers,Detroit Pistons,112 - 106
+778,Brooklyn Nets,San Antonio Spurs,123 - 103
+779,Charlotte Hornets,Memphis Grizzlies,115 - 106
+780,Orlando Magic,Chicago Bulls,114 - 108
+781,Washington Wizards,Philadelphia 76ers,113 - 119
+782,Atlanta Hawks,Houston Rockets,122 - 113
+783,New York Knicks,Indiana Pacers,111 - 125
+784,Toronto Raptors,Cleveland Cavaliers,95 - 119
+785,Golden State Warriors,Phoenix Suns,113 - 112
+786,Portland Trail Blazers,New Orleans Pelicans,84 - 93
+787,Miami Heat,Boston Celtics,106 - 110
+788,Oklahoma City Thunder,Sacramento Kings,127 - 113
+789,Charlotte Hornets,Indiana Pacers,111 - 102
+790,Cleveland Cavaliers,Philadelphia 76ers,121 - 123
+791,Atlanta Hawks,Chicago Bulls,126 - 136
+792,Toronto Raptors,San Antonio Spurs,99 - 122
+793,Houston Rockets,New York Knicks,105 - 103
+794,Memphis Grizzlies,New Orleans Pelicans,87 - 96
+795,Milwaukee Bucks,Denver Nuggets,112 - 95
+796,Dallas Mavericks,Washington Wizards,112 - 104
+797,Utah Jazz,Golden State Warriors,107 - 129
+798,LA Clippers,Minnesota Timberwolves,100 - 121
+799,Brooklyn Nets,Boston Celtics,110 - 118
+800,Orlando Magic,Oklahoma City Thunder,113 - 127
+801,Milwaukee Bucks,Miami Heat,97 - 123
+802,Phoenix Suns,Sacramento Kings,130 - 125
+803,Portland Trail Blazers,Minnesota Timberwolves,109 - 121
+804,Los Angeles Lakers,Detroit Pistons,125 - 111
+805,Charlotte Hornets,Atlanta Hawks,122 - 99
+806,Orlando Magic,New York Knicks,118 - 100
+807,Philadelphia 76ers,Miami Heat,104 - 109
+808,Boston Celtics,Brooklyn Nets,136 - 86
+809,Cleveland Cavaliers,Chicago Bulls,108 - 105
+810,Toronto Raptors,Indiana Pacers,125 - 127
+811,Memphis Grizzlies,Houston Rockets,121 - 113
+812,New Orleans Pelicans,Washington Wizards,133 - 126
+813,Dallas Mavericks,San Antonio Spurs,116 - 93
+814,Denver Nuggets,Sacramento Kings,98 - 102
+815,Phoenix Suns,Detroit Pistons,116 - 100
+816,Utah Jazz,Los Angeles Lakers,122 - 138
+817,Golden State Warriors,LA Clippers,125 - 130
+818,Memphis Grizzlies,Milwaukee Bucks,113 - 110
+819,Utah Jazz,Golden State Warriors,137 - 140
+820,Portland Trail Blazers,Minnesota Timberwolves,91 - 128
+821,Cleveland Cavaliers,Orlando Magic,109 - 116
+822,Indiana Pacers,Detroit Pistons,129 - 115
+823,Philadelphia 76ers,New York Knicks,96 - 110
+824,Toronto Raptors,Brooklyn Nets,121 - 93
+825,Dallas Mavericks,Phoenix Suns,123 - 113
+826,Chicago Bulls,Boston Celtics,112 - 129
+827,New Orleans Pelicans,Houston Rockets,127 - 105
+828,Oklahoma City Thunder,LA Clippers,129 - 107
+829,Denver Nuggets,Washington Wizards,130 - 110
+830,Utah Jazz,Charlotte Hornets,107 - 115
+831,Golden State Warriors,Los Angeles Lakers,128 - 110
+832,Sacramento Kings,San Antonio Spurs,127 - 122
+833,Atlanta Hawks,Toronto Raptors,121 - 123
+834,Philadelphia 76ers,Cleveland Cavaliers,104 - 97
+835,Houston Rockets,Phoenix Suns,114 - 110
+836,Memphis Grizzlies,LA Clippers,95 - 101
+837,Oklahoma City Thunder,Washington Wizards,147 - 106
+838,New Orleans Pelicans,Miami Heat,95 - 106
+839,Minnesota Timberwolves,Milwaukee Bucks,107 - 112
+840,Golden State Warriors,Charlotte Hornets,97 - 84
+841,Portland Trail Blazers,Denver Nuggets,112 - 127
+842,Los Angeles Lakers,San Antonio Spurs,123 - 118
+843,Detroit Pistons,Orlando Magic,109 - 112
+844,New York Knicks,Boston Celtics,102 - 116
+845,Minnesota Timberwolves,Brooklyn Nets,101 - 86
+846,Philadelphia 76ers,Milwaukee Bucks,98 - 119
+847,Phoenix Suns,Los Angeles Lakers,123 - 113
+848,Indiana Pacers,Dallas Mavericks,133 - 111
+849,Washington Wizards,Cleveland Cavaliers,105 - 114
+850,Atlanta Hawks,Orlando Magic,109 - 92
+851,Houston Rockets,Oklahoma City Thunder,110 - 123
+852,New Orleans Pelicans,Chicago Bulls,106 - 114
+853,Golden State Warriors,Denver Nuggets,103 - 119
+854,Utah Jazz,San Antonio Spurs,128 - 109
+855,Portland Trail Blazers,Charlotte Hornets,80 - 93
+856,LA Clippers,Sacramento Kings,107 - 123
+857,Indiana Pacers,Toronto Raptors,122 - 130
+858,New York Knicks,Detroit Pistons,113 - 111
+859,Memphis Grizzlies,Brooklyn Nets,86 - 111
+860,Sacramento Kings,Miami Heat,110 - 121
+861,Cleveland Cavaliers,Dallas Mavericks,121 - 119
+862,Orlando Magic,Brooklyn Nets,108 - 81
+863,Washington Wizards,Golden State Warriors,112 - 123
+864,Atlanta Hawks,Utah Jazz,124 - 97
+865,Boston Celtics,Philadelphia 76ers,117 - 99
+866,New York Knicks,New Orleans Pelicans,92 - 115
+867,Minnesota Timberwolves,San Antonio Spurs,114 - 105
+868,Chicago Bulls,Detroit Pistons,95 - 105
+869,Milwaukee Bucks,Charlotte Hornets,123 - 85
+870,Oklahoma City Thunder,Houston Rockets,112 - 95
+871,Portland Trail Blazers,Miami Heat,96 - 106
+872,Indiana Pacers,New Orleans Pelicans,123 - 114
+873,Toronto Raptors,Dallas Mavericks,125 - 136
+874,Minnesota Timberwolves,Memphis Grizzlies,110 - 101
+875,Chicago Bulls,Cleveland Cavaliers,132 - 123
+876,Denver Nuggets,Sacramento Kings,117 - 96
+877,LA Clippers,Los Angeles Lakers,112 - 116
+878,Charlotte Hornets,Milwaukee Bucks,99 - 111
+879,Orlando Magic,Utah Jazz,115 - 107
+880,Brooklyn Nets,Atlanta Hawks,124 - 97
+881,New York Knicks,Golden State Warriors,99 - 110
+882,San Antonio Spurs,Oklahoma City Thunder,132 - 118
+883,Phoenix Suns,Houston Rockets,110 - 105
+884,Denver Nuggets,Miami Heat,103 - 97
+885,Los Angeles Lakers,Washington Wizards,134 - 131
+886,Detroit Pistons,Cleveland Cavaliers,100 - 110
+887,Philadelphia 76ers,Charlotte Hornets,121 - 114
+888,Boston Celtics,Dallas Mavericks,138 - 110
+889,Toronto Raptors,Golden State Warriors,105 - 120
+890,Memphis Grizzlies,Portland Trail Blazers,92 - 122
+891,Minnesota Timberwolves,Sacramento Kings,120 - 124
+892,New Orleans Pelicans,Indiana Pacers,129 - 102
+893,Chicago Bulls,Milwaukee Bucks,97 - 113
+894,LA Clippers,Washington Wizards,140 - 115
+895,Brooklyn Nets,Atlanta Hawks,114 - 102
+896,Miami Heat,Utah Jazz,126 - 120
+897,Memphis Grizzlies,Portland Trail Blazers,100 - 107
+898,Los Angeles Lakers,Denver Nuggets,114 - 124
+899,Phoenix Suns,Houston Rockets,109 - 118
+900,Dallas Mavericks,Philadelphia 76ers,116 - 120
+901,Boston Celtics,Golden State Warriors,140 - 88
+902,Minnesota Timberwolves,LA Clippers,88 - 89
+903,Orlando Magic,Detroit Pistons,113 - 91
+904,Toronto Raptors,Charlotte Hornets,111 - 106
+905,Cleveland Cavaliers,New York Knicks,98 - 107
+906,San Antonio Spurs,Indiana Pacers,117 - 105
+907,Phoenix Suns,Oklahoma City Thunder,110 - 118
+908,Brooklyn Nets,Memphis Grizzlies,102 - 106
+909,Milwaukee Bucks,LA Clippers,113 - 106
+910,Minnesota Timberwolves,Portland Trail Blazers,119 - 114
+911,Utah Jazz,Washington Wizards,127 - 115
+912,Sacramento Kings,Chicago Bulls,109 - 113
+913,Los Angeles Lakers,Oklahoma City Thunder,116 - 104
+914,Charlotte Hornets,Orlando Magic,89 - 101
+915,Cleveland Cavaliers,Boston Celtics,105 - 104
+916,Brooklyn Nets,Philadelphia 76ers,112 - 107
+917,Miami Heat,Detroit Pistons,118 - 110
+918,New York Knicks,Atlanta Hawks,100 - 116
+919,Toronto Raptors,New Orleans Pelicans,98 - 139
+920,Houston Rockets,San Antonio Spurs,114 - 101
+921,Dallas Mavericks,Indiana Pacers,120 - 137
+922,Denver Nuggets,Phoenix Suns,107 - 117
+923,Washington Wizards,Orlando Magic,109 - 119
+924,Atlanta Hawks,Cleveland Cavaliers,112 - 101
+925,Philadelphia 76ers,Memphis Grizzlies,109 - 115
+926,Houston Rockets,LA Clippers,116 - 122
+927,Utah Jazz,Chicago Bulls,117 - 119
+928,Golden State Warriors,Milwaukee Bucks,125 - 90
+929,Portland Trail Blazers,Oklahoma City Thunder,120 - 128
+930,Los Angeles Lakers,Sacramento Kings,120 - 130
+931,Detroit Pistons,Brooklyn Nets,118 - 112
+932,Indiana Pacers,Minnesota Timberwolves,111 - 113
+933,Dallas Mavericks,Miami Heat,114 - 108
+934,Phoenix Suns,Toronto Raptors,120 - 113
+935,Denver Nuggets,Boston Celtics,115 - 109
+936,Golden State Warriors,Chicago Bulls,122 - 125
+937,Sacramento Kings,San Antonio Spurs,131 - 129
+938,Philadelphia 76ers,New Orleans Pelicans,95 - 103
+939,Washington Wizards,Charlotte Hornets,112 - 100
+940,Cleveland Cavaliers,Minnesota Timberwolves,113 - 104
+941,New York Knicks,Orlando Magic,98 - 74
+942,Memphis Grizzlies,Atlanta Hawks,92 - 99
+943,Oklahoma City Thunder,Miami Heat,107 - 100
+944,Los Angeles Lakers,Milwaukee Bucks,123 - 122
+945,Portland Trail Blazers,Houston Rockets,107 - 123
+946,LA Clippers,Chicago Bulls,112 - 102
+947,Charlotte Hornets,Brooklyn Nets,110 - 99
+948,Detroit Pistons,Dallas Mavericks,123 - 142
+949,Phoenix Suns,Boston Celtics,107 - 117
+950,Golden State Warriors,San Antonio Spurs,113 - 126
+951,Denver Nuggets,Utah Jazz,142 - 121
+952,Portland Trail Blazers,Toronto Raptors,128 - 118
+953,LA Clippers,Milwaukee Bucks,117 - 124
+954,Atlanta Hawks,New Orleans Pelicans,103 - 116
+955,Miami Heat,Washington Wizards,108 - 110
+956,Orlando Magic,Indiana Pacers,97 - 111
+957,Sacramento Kings,Houston Rockets,104 - 112
+958,New York Knicks,Philadelphia 76ers,73 - 79
+959,Cleveland Cavaliers,Brooklyn Nets,101 - 120
+960,Oklahoma City Thunder,Memphis Grizzlies,124 - 93
+961,Los Angeles Lakers,Minnesota Timberwolves,120 - 109
+962,Detroit Pistons,Charlotte Hornets,114 - 97
+963,Cleveland Cavaliers,Phoenix Suns,111 - 117
+964,Chicago Bulls,Dallas Mavericks,92 - 127
+965,San Antonio Spurs,Golden State Warriors,102 - 112
+966,Denver Nuggets,Toronto Raptors,125 - 119
+967,Portland Trail Blazers,Boston Celtics,99 - 121
+968,New York Knicks,Philadelphia 76ers,106 - 79
+969,Memphis Grizzlies,Washington Wizards,109 - 97
+970,Oklahoma City Thunder,Indiana Pacers,111 - 121
+971,San Antonio Spurs,Houston Rockets,101 - 103
+972,Utah Jazz,Boston Celtics,107 - 123
+973,LA Clippers,Minnesota Timberwolves,100 - 118
+974,Sacramento Kings,Milwaukee Bucks,129 - 94
+975,Detroit Pistons,Toronto Raptors,113 - 104
+976,Orlando Magic,Brooklyn Nets,114 - 106
+977,Indiana Pacers,Chicago Bulls,129 - 132
+978,Miami Heat,Denver Nuggets,88 - 100
+979,Memphis Grizzlies,Charlotte Hornets,98 - 110
+980,New Orleans Pelicans,Cleveland Cavaliers,95 - 116
+981,Dallas Mavericks,Golden State Warriors,109 - 99
+982,Portland Trail Blazers,Atlanta Hawks,106 - 102
+983,Sacramento Kings,Los Angeles Lakers,120 - 107
+984,Boston Celtics,Phoenix Suns,127 - 112
+985,Chicago Bulls,LA Clippers,111 - 126
+986,Houston Rockets,Washington Wizards,135 - 119
+987,Milwaukee Bucks,Philadelphia 76ers,114 - 105
+988,Oklahoma City Thunder,Dallas Mavericks,126 - 119
+989,Portland Trail Blazers,New York Knicks,93 - 105
+990,Charlotte Hornets,Phoenix Suns,96 - 107
+991,Detroit Pistons,Miami Heat,95 - 108
+992,Toronto Raptors,Orlando Magic,103 - 113
+993,New Orleans Pelicans,LA Clippers,112 - 104
+994,San Antonio Spurs,Denver Nuggets,106 - 117
+995,Utah Jazz,Atlanta Hawks,124 - 122
+996,Houston Rockets,Cleveland Cavaliers,117 - 103
+997,Indiana Pacers,Brooklyn Nets,121 - 100
+998,Philadelphia 76ers,Charlotte Hornets,109 - 98
+999,New Orleans Pelicans,Portland Trail Blazers,126 - 107
+1000,Chicago Bulls,Washington Wizards,127 - 98
+1001,Memphis Grizzlies,Oklahoma City Thunder,112 - 118
+1002,Los Angeles Lakers,Golden State Warriors,121 - 128
+1003,Utah Jazz,Minnesota Timberwolves,100 - 119
+1004,Sacramento Kings,New York Knicks,91 - 98
+1005,Milwaukee Bucks,Phoenix Suns,140 - 129
+1006,Detroit Pistons,Miami Heat,101 - 104
+1007,Dallas Mavericks,Denver Nuggets,107 - 105
+1008,Orlando Magic,Toronto Raptors,111 - 96
+1009,Washington Wizards,Boston Celtics,104 - 130
+1010,San Antonio Spurs,Brooklyn Nets,122 - 115
+1011,LA Clippers,Atlanta Hawks,93 - 110
+1012,Indiana Pacers,Cleveland Cavaliers,103 - 108
+1013,Boston Celtics,Detroit Pistons,119 - 94
+1014,Philadelphia 76ers,Miami Heat,98 - 91
+1015,Chicago Bulls,Portland Trail Blazers,110 - 107
+1016,Utah Jazz,Minnesota Timberwolves,104 - 114
+1017,Golden State Warriors,New York Knicks,112 - 119
+1018,Sacramento Kings,Memphis Grizzlies,121 - 111
+1019,Los Angeles Lakers,Atlanta Hawks,136 - 105
+1020,Orlando Magic,Charlotte Hornets,112 - 92
+1021,Washington Wizards,Houston Rockets,114 - 137
+1022,Brooklyn Nets,New Orleans Pelicans,91 - 104
+1023,San Antonio Spurs,Dallas Mavericks,107 - 113
+1024,Minnesota Timberwolves,Denver Nuggets,112 - 115
+1025,Cleveland Cavaliers,Miami Heat,104 - 107
+1026,Detroit Pistons,Indiana Pacers,103 - 122
+1027,Boston Celtics,Milwaukee Bucks,122 - 119
+1028,Toronto Raptors,Sacramento Kings,89 - 123
+1029,Oklahoma City Thunder,Utah Jazz,119 - 107
+1030,Golden State Warriors,Memphis Grizzlies,137 - 116
+1031,Phoenix Suns,Philadelphia 76ers,115 - 102
+1032,Portland Trail Blazers,LA Clippers,103 - 116
+1033,Orlando Magic,New Orleans Pelicans,121 - 106
+1034,Washington Wizards,Sacramento Kings,109 - 102
+1035,Houston Rockets,Chicago Bulls,127 - 117
+1036,Milwaukee Bucks,Brooklyn Nets,115 - 108
+1037,Dallas Mavericks,Utah Jazz,113 - 97
+1038,Denver Nuggets,New York Knicks,113 - 100
+1039,Phoenix Suns,Atlanta Hawks,128 - 115
+1040,Detroit Pistons,Boston Celtics,102 - 129
+1041,Toronto Raptors,Oklahoma City Thunder,103 - 123
+1042,Miami Heat,New Orleans Pelicans,88 - 111
+1043,Minnesota Timberwolves,Cleveland Cavaliers,104 - 91
+1044,San Antonio Spurs,Memphis Grizzlies,97 - 99
+1045,Golden State Warriors,Indiana Pacers,111 - 123
+1046,Portland Trail Blazers,LA Clippers,117 - 125
+1047,Los Angeles Lakers,Philadelphia 76ers,101 - 94
+1048,New York Knicks,Brooklyn Nets,105 - 93
+1049,Orlando Magic,Sacramento Kings,107 - 109
+1050,Atlanta Hawks,Charlotte Hornets,132 - 91
+1051,Washington Wizards,Toronto Raptors,112 - 109
+1052,Chicago Bulls,Boston Celtics,113 - 124
+1053,Houston Rockets,Utah Jazz,147 - 119
+1054,San Antonio Spurs,Phoenix Suns,106 - 131
+1055,Portland Trail Blazers,Denver Nuggets,111 - 114
+1056,Detroit Pistons,New Orleans Pelicans,101 - 114
+1057,LA Clippers,Philadelphia 76ers,107 - 121
+1058,Miami Heat,Cleveland Cavaliers,121 - 84
+1059,Milwaukee Bucks,Oklahoma City Thunder,118 - 93
+1060,Minnesota Timberwolves,Golden State Warriors,114 - 110
+1061,Los Angeles Lakers,Indiana Pacers,150 - 145
+1062,Cleveland Cavaliers,Charlotte Hornets,115 - 92
+1063,Atlanta Hawks,Boston Celtics,120 - 118
+1064,New York Knicks,Detroit Pistons,124 - 99
+1065,Toronto Raptors,Brooklyn Nets,88 - 96
+1066,Chicago Bulls,Washington Wizards,105 - 107
+1067,Houston Rockets,Portland Trail Blazers,110 - 92
+1068,San Antonio Spurs,Phoenix Suns,104 - 102
+1069,Denver Nuggets,Memphis Grizzlies,128 - 103
+1070,Utah Jazz,Dallas Mavericks,105 - 115
+1071,Sacramento Kings,Philadelphia 76ers,108 - 96
+1072,LA Clippers,Indiana Pacers,116 - 133
+1073,Miami Heat,Golden State Warriors,92 - 113
+1074,Milwaukee Bucks,Los Angeles Lakers,124 - 128
+1075,New Orleans Pelicans,Oklahoma City Thunder,112 - 119
+1076,Sacramento Kings,Dallas Mavericks,96 - 132
+1077,Charlotte Hornets,Cleveland Cavaliers,118 - 111
+1078,Orlando Magic,Golden State Warriors,93 - 101
+1079,Washington Wizards,Brooklyn Nets,119 - 122
+1080,Atlanta Hawks,Portland Trail Blazers,120 - 106
+1081,Philadelphia 76ers,LA Clippers,107 - 108
+1082,Toronto Raptors,New York Knicks,101 - 145
+1083,Chicago Bulls,Indiana Pacers,125 - 99
+1084,Memphis Grizzlies,Los Angeles Lakers,124 - 136
+1085,Minnesota Timberwolves,Detroit Pistons,106 - 91
+1086,Oklahoma City Thunder,Houston Rockets,126 - 132
+1087,Utah Jazz,San Antonio Spurs,111 - 118
+1088,Denver Nuggets,Phoenix Suns,97 - 104
+1089,Atlanta Hawks,Boston Celtics,123 - 122
+1090,New Orleans Pelicans,Milwaukee Bucks,107 - 100
+1091,Charlotte Hornets,Golden State Warriors,97 - 115
+1092,Indiana Pacers,Los Angeles Lakers,109 - 90
+1093,Orlando Magic,LA Clippers,97 - 100
+1094,Washington Wizards,Detroit Pistons,87 - 96
+1095,Brooklyn Nets,Chicago Bulls,125 - 108
+1096,Cleveland Cavaliers,Philadelphia 76ers,117 - 114
+1097,Miami Heat,Portland Trail Blazers,142 - 82
+1098,Oklahoma City Thunder,Phoenix Suns,128 - 103
+1099,San Antonio Spurs,New York Knicks,130 - 126
+1100,Denver Nuggets,Minnesota Timberwolves,98 - 111
+1101,Utah Jazz,Houston Rockets,100 - 101
+1102,Sacramento Kings,Dallas Mavericks,103 - 107
+1103,New Orleans Pelicans,Boston Celtics,92 - 104
+1104,Orlando Magic,Memphis Grizzlies,118 - 88
+1105,Atlanta Hawks,Milwaukee Bucks,113 - 122
+1106,Denver Nuggets,Cleveland Cavaliers,130 - 101
+1107,Brooklyn Nets,Los Angeles Lakers,104 - 116
+1108,Charlotte Hornets,LA Clippers,118 - 130
+1109,Toronto Raptors,Philadelphia 76ers,120 - 135
+1110,Washington Wizards,Miami Heat,107 - 119
+1111,New York Knicks,Oklahoma City Thunder,112 - 113
+1112,Houston Rockets,Dallas Mavericks,107 - 125
+1113,Minnesota Timberwolves,Chicago Bulls,101 - 109
+1114,San Antonio Spurs,Golden State Warriors,113 - 117
+1115,Sacramento Kings,Utah Jazz,127 - 106
+1116,Charlotte Hornets,Boston Celtics,104 - 118
+1117,Detroit Pistons,Memphis Grizzlies,108 - 110
+1118,Indiana Pacers,Brooklyn Nets,133 - 111
+1119,Orlando Magic,Portland Trail Blazers,104 - 103
+1120,Chicago Bulls,Atlanta Hawks,101 - 113
+1121,New Orleans Pelicans,Phoenix Suns,111 - 124
+1122,Toronto Raptors,Los Angeles Lakers,111 - 128
+1123,Washington Wizards,Milwaukee Bucks,117 - 113
+1124,Philadelphia 76ers,Oklahoma City Thunder,109 - 105
+1125,Miami Heat,New York Knicks,109 - 99
+1126,Minnesota Timberwolves,Houston Rockets,113 - 106
+1127,Denver Nuggets,San Antonio Spurs,110 - 105
+1128,Utah Jazz,Cleveland Cavaliers,113 - 129
+1129,Golden State Warriors,Dallas Mavericks,104 - 100
+1130,Sacramento Kings,LA Clippers,109 - 95
+1131,Charlotte Hornets,Portland Trail Blazers,86 - 89
+1132,Washington Wizards,Los Angeles Lakers,120 - 125
+1133,Atlanta Hawks,Detroit Pistons,121 - 113
+1134,Boston Celtics,Oklahoma City Thunder,135 - 100
+1135,Brooklyn Nets,Indiana Pacers,115 - 111
+1136,Milwaukee Bucks,Memphis Grizzlies,101 - 111
+1137,Minnesota Timberwolves,Toronto Raptors,133 - 85
+1138,New Orleans Pelicans,Orlando Magic,108 - 117
+1139,Phoenix Suns,Cleveland Cavaliers,122 - 101
+1140,Miami Heat,Philadelphia 76ers,105 - 109
+1141,New York Knicks,Sacramento Kings,120 - 109
+1142,Dallas Mavericks,Atlanta Hawks,109 - 95
+1143,Houston Rockets,Golden State Warriors,110 - 133
+1144,LA Clippers,Denver Nuggets,102 - 100
+1145,Charlotte Hornets,Orlando Magic,124 - 115
+1146,Indiana Pacers,Oklahoma City Thunder,126 - 112
+1147,Washington Wizards,Portland Trail Blazers,102 - 108
+1148,Boston Celtics,Sacramento Kings,101 - 100
+1149,Chicago Bulls,New York Knicks,108 - 100
+1150,Houston Rockets,Miami Heat,104 - 119
+1151,Memphis Grizzlies,Detroit Pistons,108 - 90
+1152,Milwaukee Bucks,Toronto Raptors,111 - 117
+1153,New Orleans Pelicans,San Antonio Spurs,109 - 111
+1154,Dallas Mavericks,Golden State Warriors,108 - 106
+1155,Phoenix Suns,Minnesota Timberwolves,97 - 87
+1156,LA Clippers,Utah Jazz,131 - 102
+1157,Los Angeles Lakers,Cleveland Cavaliers,116 - 97
+1158,Brooklyn Nets,Detroit Pistons,113 - 103
+1159,Memphis Grizzlies,Philadelphia 76ers,96 - 116
+1160,Denver Nuggets,Atlanta Hawks,142 - 110
+1161,Dallas Mavericks,Houston Rockets,147 - 136
+1162,LA Clippers,Cleveland Cavaliers,120 - 118
+1163,Indiana Pacers,Miami Heat,117 - 115
+1164,Boston Celtics,Portland Trail Blazers,124 - 107
+1165,Charlotte Hornets,Oklahoma City Thunder,118 - 121
+1166,Orlando Magic,Chicago Bulls,113 - 98
+1167,Toronto Raptors,Washington Wizards,130 - 122
+1168,Phoenix Suns,New Orleans Pelicans,105 - 113
+1169,Milwaukee Bucks,New York Knicks,109 - 122
+1170,San Antonio Spurs,Philadelphia 76ers,126 - 133
+1171,Brooklyn Nets,Sacramento Kings,77 - 107
+1172,Golden State Warriors,Utah Jazz,118 - 110
+1173,Los Angeles Lakers,Minnesota Timberwolves,117 - 127
+1174,Charlotte Hornets,Dallas Mavericks,104 - 130
+1175,Philadelphia 76ers,Detroit Pistons,120 - 102
+1176,Toronto Raptors,Indiana Pacers,123 - 140
+1177,Atlanta Hawks,Miami Heat,111 - 117
+1178,Milwaukee Bucks,Boston Celtics,104 - 91
+1179,Chicago Bulls,New York Knicks,117 - 128
+1180,Houston Rockets,Orlando Magic,118 - 106
+1181,Memphis Grizzlies,San Antonio Spurs,87 - 102
+1182,Minnesota Timberwolves,Washington Wizards,130 - 121
+1183,Oklahoma City Thunder,Sacramento Kings,112 - 105
+1184,Utah Jazz,Denver Nuggets,95 - 111
+1185,Los Angeles Lakers,Golden State Warriors,120 - 134
+1186,Phoenix Suns,LA Clippers,92 - 105
+1187,Portland Trail Blazers,New Orleans Pelicans,100 - 110
+1188,Cleveland Cavaliers,Memphis Grizzlies,110 - 98
+1189,Atlanta Hawks,Charlotte Hornets,114 - 115
+1190,Brooklyn Nets,Toronto Raptors,106 - 102
+1191,Miami Heat,Dallas Mavericks,92 - 111
+1192,Milwaukee Bucks,Orlando Magic,117 - 99
+1193,Oklahoma City Thunder,San Antonio Spurs,127 - 89
+1194,Denver Nuggets,Minnesota Timberwolves,116 - 107
+1195,LA Clippers,Phoenix Suns,108 - 124
+1196,Detroit Pistons,Chicago Bulls,105 - 127
+1197,Boston Celtics,New York Knicks,109 - 118
+1198,Utah Jazz,Houston Rockets,124 - 121
+1199,Portland Trail Blazers,Golden State Warriors,92 - 100
+1200,Sacramento Kings,New Orleans Pelicans,123 - 135
+1201,Philadelphia 76ers,Orlando Magic,125 - 113
+1202,Washington Wizards,Chicago Bulls,127 - 129
+1203,Boston Celtics,Charlotte Hornets,131 - 98
+1204,Cleveland Cavaliers,Indiana Pacers,129 - 120
+1205,New York Knicks,Brooklyn Nets,111 - 107
+1206,Miami Heat,Toronto Raptors,125 - 103
+1207,Memphis Grizzlies,Los Angeles Lakers,120 - 123
+1208,Minnesota Timberwolves,Atlanta Hawks,109 - 106
+1209,Oklahoma City Thunder,Milwaukee Bucks,125 - 107
+1210,San Antonio Spurs,Denver Nuggets,121 - 120
+1211,Dallas Mavericks,Detroit Pistons,89 - 107
+1212,Golden State Warriors,New Orleans Pelicans,109 - 114
+1213,Portland Trail Blazers,Houston Rockets,107 - 116
+1214,LA Clippers,Utah Jazz,109 - 110
+1215,Sacramento Kings,Phoenix Suns,107 - 108
+1216,Boston Celtics,Washington Wizards,132 - 122
+1217,Cleveland Cavaliers,Charlotte Hornets,110 - 120
+1218,Indiana Pacers,Atlanta Hawks,157 - 115
+1219,Miami Heat,Toronto Raptors,118 - 103
+1220,New York Knicks,Chicago Bulls,120 - 119
+1221,Orlando Magic,Milwaukee Bucks,113 - 88
+1222,Philadelphia 76ers,Brooklyn Nets,107 - 86
+1223,Memphis Grizzlies,Denver Nuggets,111 - 126
+1224,Minnesota Timberwolves,Phoenix Suns,106 - 125
+1225,New Orleans Pelicans,Los Angeles Lakers,108 - 124
+1226,Oklahoma City Thunder,Dallas Mavericks,135 - 86
+1227,San Antonio Spurs,Detroit Pistons,123 - 95
+1228,Golden State Warriors,Utah Jazz,123 - 116
+1229,LA Clippers,Houston Rockets,105 - 116
+1230,Sacramento Kings,Portland Trail Blazers,121 - 82
+0,Boston Celtics,New York Knicks,132 - 109
+1,Los Angeles Lakers,Minnesota Timberwolves,110 - 103
+2,Detroit Pistons,Indiana Pacers,109 - 115
+3,Atlanta Hawks,Brooklyn Nets,120 - 116
+4,Miami Heat,Orlando Magic,97 - 116
+5,Philadelphia 76ers,Milwaukee Bucks,109 - 124
+6,Toronto Raptors,Cleveland Cavaliers,106 - 136
+7,Houston Rockets,Charlotte Hornets,105 - 110
+8,New Orleans Pelicans,Chicago Bulls,123 - 111
+9,Utah Jazz,Memphis Grizzlies,124 - 126
+10,LA Clippers,Phoenix Suns,113 - 116
+11,Portland Trail Blazers,Golden State Warriors,104 - 140
+12,Washington Wizards,Boston Celtics,102 - 122
+13,Dallas Mavericks,San Antonio Spurs,120 - 109
+14,Denver Nuggets,Oklahoma City Thunder,87 - 102
+15,Sacramento Kings,Minnesota Timberwolves,115 - 117
+16,Orlando Magic,Brooklyn Nets,116 - 101
+17,Toronto Raptors,Philadelphia 76ers,115 - 107
+18,Atlanta Hawks,Charlotte Hornets,125 - 120
+19,Cleveland Cavaliers,Detroit Pistons,113 - 101
+20,New York Knicks,Indiana Pacers,123 - 98
+21,Houston Rockets,Memphis Grizzlies,128 - 108
+22,Milwaukee Bucks,Chicago Bulls,122 - 133
+23,Utah Jazz,Golden State Warriors,86 - 127
+24,Los Angeles Lakers,Phoenix Suns,123 - 116
+25,Portland Trail Blazers,New Orleans Pelicans,103 - 105
+26,Denver Nuggets,LA Clippers,104 - 109
+27,Charlotte Hornets,Miami Heat,106 - 114
+28,Detroit Pistons,Boston Celtics,118 - 124
+29,Washington Wizards,Cleveland Cavaliers,116 - 135
+30,Chicago Bulls,Oklahoma City Thunder,95 - 114
+31,Memphis Grizzlies,Orlando Magic,124 - 111
+32,Minnesota Timberwolves,Toronto Raptors,112 - 101
+33,San Antonio Spurs,Houston Rockets,109 - 106
+34,Phoenix Suns,Dallas Mavericks,114 - 102
+35,Los Angeles Lakers,Sacramento Kings,131 - 127
+36,Indiana Pacers,Philadelphia 76ers,114 - 118
+37,Brooklyn Nets,Milwaukee Bucks,115 - 102
+38,Portland Trail Blazers,New Orleans Pelicans,125 - 103
+39,Oklahoma City Thunder,Atlanta Hawks,128 - 104
+40,Golden State Warriors,LA Clippers,104 - 112
+41,Orlando Magic,Indiana Pacers,119 - 115
+42,Atlanta Hawks,Washington Wizards,119 - 121
+43,Boston Celtics,Milwaukee Bucks,119 - 108
+44,Miami Heat,Detroit Pistons,106 - 98
+45,New York Knicks,Cleveland Cavaliers,104 - 110
+46,Toronto Raptors,Denver Nuggets,125 - 127
+47,Memphis Grizzlies,Chicago Bulls,123 - 126
+48,San Antonio Spurs,Houston Rockets,101 - 106
+49,Dallas Mavericks,Utah Jazz,110 - 102
+50,Phoenix Suns,Los Angeles Lakers,109 - 105
+51,Sacramento Kings,Portland Trail Blazers,111 - 98
+52,Brooklyn Nets,Denver Nuggets,139 - 144
+53,Minnesota Timberwolves,Dallas Mavericks,114 - 120
+54,Utah Jazz,Sacramento Kings,96 - 113
+55,Golden State Warriors,New Orleans Pelicans,124 - 106
+56,Charlotte Hornets,Toronto Raptors,138 - 133
+57,Cleveland Cavaliers,Los Angeles Lakers,134 - 110
+58,Indiana Pacers,Boston Celtics,135 - 132
+59,Philadelphia 76ers,Detroit Pistons,95 - 105
+60,Washington Wizards,Atlanta Hawks,133 - 120
+61,Miami Heat,New York Knicks,107 - 116
+62,Chicago Bulls,Orlando Magic,102 - 99
+63,Memphis Grizzlies,Brooklyn Nets,106 - 119
+64,Oklahoma City Thunder,San Antonio Spurs,105 - 93
+65,Golden State Warriors,New Orleans Pelicans,104 - 89
+66,LA Clippers,Portland Trail Blazers,105 - 106
+67,Memphis Grizzlies,Milwaukee Bucks,122 - 99
+68,Dallas Mavericks,Houston Rockets,102 - 108
+69,Utah Jazz,San Antonio Spurs,88 - 106
+70,LA Clippers,Phoenix Suns,119 - 125
+71,Charlotte Hornets,Boston Celtics,109 - 124
+72,Cleveland Cavaliers,Orlando Magic,120 - 109
+73,Detroit Pistons,New York Knicks,98 - 128
+74,Atlanta Hawks,Sacramento Kings,115 - 123
+75,Brooklyn Nets,Chicago Bulls,120 - 112
+76,Toronto Raptors,Los Angeles Lakers,125 - 131
+77,New Orleans Pelicans,Indiana Pacers,125 - 118
+78,Minnesota Timberwolves,Denver Nuggets,119 - 116
+79,Portland Trail Blazers,Oklahoma City Thunder,114 - 137
+80,Charlotte Hornets,Boston Celtics,103 - 113
+81,Philadelphia 76ers,Memphis Grizzlies,104 - 124
+82,Toronto Raptors,Sacramento Kings,131 - 128
+83,Houston Rockets,Golden State Warriors,121 - 127
+84,Milwaukee Bucks,Cleveland Cavaliers,113 - 114
+85,San Antonio Spurs,Minnesota Timberwolves,113 - 103
+86,Washington Wizards,Miami Heat,98 - 118
+87,Denver Nuggets,Utah Jazz,129 - 103
+88,Phoenix Suns,Portland Trail Blazers,103 - 97
+89,LA Clippers,Oklahoma City Thunder,92 - 105
+90,Brooklyn Nets,Detroit Pistons,92 - 106
+91,New Orleans Pelicans,Atlanta Hawks,111 - 126
+92,Dallas Mavericks,Orlando Magic,108 - 85
+93,Cleveland Cavaliers,Milwaukee Bucks,116 - 114
+94,Washington Wizards,Golden State Warriors,112 - 125
+95,Detroit Pistons,Los Angeles Lakers,115 - 103
+96,Atlanta Hawks,Boston Celtics,93 - 123
+97,Brooklyn Nets,Memphis Grizzlies,106 - 104
+98,Miami Heat,Sacramento Kings,110 - 111
+99,Chicago Bulls,Utah Jazz,126 - 135
+100,Houston Rockets,New York Knicks,109 - 97
+101,Minnesota Timberwolves,Charlotte Hornets,114 - 93
+102,Oklahoma City Thunder,Orlando Magic,102 - 86
+103,New Orleans Pelicans,Portland Trail Blazers,100 - 118
+104,Dallas Mavericks,Indiana Pacers,127 - 134
+105,Denver Nuggets,Toronto Raptors,121 - 119
+106,Phoenix Suns,Philadelphia 76ers,118 - 116
+107,LA Clippers,San Antonio Spurs,113 - 104
+108,Charlotte Hornets,Detroit Pistons,108 - 107
+109,Indiana Pacers,Orlando Magic,118 - 111
+110,Atlanta Hawks,New York Knicks,121 - 116
+111,Boston Celtics,Golden State Warriors,112 - 118
+112,Houston Rockets,San Antonio Spurs,127 - 100
+113,Memphis Grizzlies,Los Angeles Lakers,131 - 114
+114,New Orleans Pelicans,Cleveland Cavaliers,122 - 131
+115,Dallas Mavericks,Chicago Bulls,119 - 99
+116,Denver Nuggets,Oklahoma City Thunder,124 - 122
+117,Phoenix Suns,Miami Heat,115 - 112
+118,LA Clippers,Philadelphia 76ers,110 - 98
+119,Sacramento Kings,Toronto Raptors,122 - 107
+120,Chicago Bulls,Minnesota Timberwolves,119 - 135
+121,Milwaukee Bucks,Utah Jazz,123 - 100
+122,San Antonio Spurs,Portland Trail Blazers,118 - 105
+123,Charlotte Hornets,Indiana Pacers,103 - 83
+124,Detroit Pistons,Atlanta Hawks,122 - 121
+125,Orlando Magic,New Orleans Pelicans,115 - 88
+126,Boston Celtics,Brooklyn Nets,108 - 104
+127,Cleveland Cavaliers,Golden State Warriors,136 - 117
+128,New York Knicks,Milwaukee Bucks,116 - 94
+129,Dallas Mavericks,Phoenix Suns,113 - 114
+130,Memphis Grizzlies,Washington Wizards,128 - 104
+131,Oklahoma City Thunder,Houston Rockets,126 - 107
+132,Minnesota Timberwolves,Portland Trail Blazers,127 - 102
+133,Denver Nuggets,Miami Heat,135 - 122
+134,Los Angeles Lakers,Philadelphia 76ers,116 - 106
+135,Sacramento Kings,LA Clippers,98 - 107
+136,San Antonio Spurs,Utah Jazz,110 - 111
+137,Atlanta Hawks,Chicago Bulls,113 - 125
+138,Cleveland Cavaliers,Brooklyn Nets,105 - 100
+139,LA Clippers,Toronto Raptors,105 - 103
+140,Detroit Pistons,Houston Rockets,99 - 101
+141,Milwaukee Bucks,Boston Celtics,107 - 113
+142,Indiana Pacers,New York Knicks,132 - 121
+143,Orlando Magic,Washington Wizards,121 - 94
+144,Philadelphia 76ers,Charlotte Hornets,107 - 105
+145,Minnesota Timberwolves,Miami Heat,94 - 95
+146,Oklahoma City Thunder,Golden State Warriors,116 - 127
+147,Denver Nuggets,Dallas Mavericks,122 - 120
+148,Phoenix Suns,Sacramento Kings,118 - 127
+149,Portland Trail Blazers,Memphis Grizzlies,89 - 134
+150,Los Angeles Lakers,Toronto Raptors,123 - 103
+151,Chicago Bulls,Cleveland Cavaliers,113 - 119
+152,Houston Rockets,Washington Wizards,107 - 92
+153,New Orleans Pelicans,Brooklyn Nets,105 - 107
+154,Oklahoma City Thunder,LA Clippers,134 - 128
+155,San Antonio Spurs,Sacramento Kings,116 - 96
+156,Boston Celtics,Atlanta Hawks,116 - 117
+157,Detroit Pistons,Miami Heat,123 - 121
+158,Orlando Magic,Charlotte Hornets,114 - 89
+159,Philadelphia 76ers,New York Knicks,99 - 111
+160,Milwaukee Bucks,Toronto Raptors,99 - 85
+161,Utah Jazz,Phoenix Suns,112 - 120
+162,Golden State Warriors,Dallas Mavericks,120 - 117
+163,Portland Trail Blazers,Minnesota Timberwolves,122 - 108
+164,Orlando Magic,Indiana Pacers,94 - 90
+165,Brooklyn Nets,Boston Celtics,114 - 139
+166,New York Knicks,Chicago Bulls,123 - 124
+167,Philadelphia 76ers,Cleveland Cavaliers,106 - 114
+168,Oklahoma City Thunder,New Orleans Pelicans,106 - 88
+169,Houston Rockets,LA Clippers,111 - 103
+170,Milwaukee Bucks,Detroit Pistons,127 - 120
+171,San Antonio Spurs,Washington Wizards,139 - 130
+172,Los Angeles Lakers,Memphis Grizzlies,128 - 123
+173,Portland Trail Blazers,Minnesota Timberwolves,106 - 98
+174,Sacramento Kings,Phoenix Suns,127 - 104
+175,Utah Jazz,Dallas Mavericks,115 - 113
+176,Indiana Pacers,Miami Heat,111 - 124
+177,Orlando Magic,Philadelphia 76ers,98 - 86
+178,Toronto Raptors,Detroit Pistons,95 - 99
+179,Atlanta Hawks,Washington Wizards,129 - 117
+180,Cleveland Cavaliers,Chicago Bulls,144 - 126
+181,New York Knicks,Brooklyn Nets,124 - 122
+182,San Antonio Spurs,Los Angeles Lakers,115 - 120
+183,Houston Rockets,LA Clippers,125 - 104
+184,New Orleans Pelicans,Denver Nuggets,101 - 94
+185,Oklahoma City Thunder,Phoenix Suns,99 - 83
+186,Golden State Warriors,Memphis Grizzlies,123 - 118
+187,Sacramento Kings,Minnesota Timberwolves,126 - 130
+188,Charlotte Hornets,Milwaukee Bucks,115 - 114
+189,Boston Celtics,Toronto Raptors,126 - 123
+190,New Orleans Pelicans,Los Angeles Lakers,99 - 104
+191,Dallas Mavericks,San Antonio Spurs,110 - 93
+192,Sacramento Kings,Utah Jazz,121 - 117
+193,Minnesota Timberwolves,Phoenix Suns,120 - 117
+194,Indiana Pacers,Miami Heat,119 - 110
+195,Cleveland Cavaliers,Charlotte Hornets,128 - 114
+196,Washington Wizards,Detroit Pistons,104 - 124
+197,Memphis Grizzlies,Denver Nuggets,105 - 90
+198,Portland Trail Blazers,Atlanta Hawks,114 - 110
+199,New York Knicks,Brooklyn Nets,114 - 104
+200,Chicago Bulls,Houston Rockets,107 - 143
+201,Oklahoma City Thunder,Dallas Mavericks,119 - 121
+202,LA Clippers,Utah Jazz,116 - 105
+203,Detroit Pistons,Chicago Bulls,112 - 122
+204,Miami Heat,Philadelphia 76ers,106 - 89
+205,New York Knicks,Washington Wizards,134 - 106
+206,Toronto Raptors,Indiana Pacers,130 - 119
+207,Milwaukee Bucks,Houston Rockets,101 - 100
+208,Phoenix Suns,Orlando Magic,99 - 109
+209,Sacramento Kings,Atlanta Hawks,108 - 109
+210,LA Clippers,Golden State Warriors,102 - 99
+211,Boston Celtics,Cleveland Cavaliers,120 - 117
+212,Brooklyn Nets,Charlotte Hornets,116 - 115
+213,Memphis Grizzlies,Denver Nuggets,110 - 122
+214,Dallas Mavericks,New Orleans Pelicans,132 - 91
+215,San Antonio Spurs,Oklahoma City Thunder,110 - 104
+216,Los Angeles Lakers,Utah Jazz,124 - 118
+217,Cleveland Cavaliers,New Orleans Pelicans,128 - 100
+218,Milwaukee Bucks,Chicago Bulls,122 - 106
+219,Houston Rockets,Indiana Pacers,130 - 113
+220,Memphis Grizzlies,Philadelphia 76ers,117 - 111
+221,Oklahoma City Thunder,Portland Trail Blazers,109 - 99
+222,Phoenix Suns,New York Knicks,122 - 138
+223,Golden State Warriors,Atlanta Hawks,120 - 97
+224,LA Clippers,Orlando Magic,104 - 93
+225,Charlotte Hornets,Detroit Pistons,123 - 121
+226,Toronto Raptors,Minnesota Timberwolves,110 - 105
+227,San Antonio Spurs,Utah Jazz,126 - 118
+228,Los Angeles Lakers,Orlando Magic,118 - 119
+229,Philadelphia 76ers,Brooklyn Nets,113 - 98
+230,Washington Wizards,Boston Celtics,96 - 108
+231,New Orleans Pelicans,Golden State Warriors,108 - 112
+232,Milwaukee Bucks,Indiana Pacers,129 - 117
+233,Chicago Bulls,Atlanta Hawks,136 - 122
+234,Houston Rockets,Portland Trail Blazers,116 - 88
+235,Denver Nuggets,Dallas Mavericks,120 - 123
+236,LA Clippers,Sacramento Kings,104 - 88
+237,Utah Jazz,New York Knicks,121 - 106
+238,Orlando Magic,Detroit Pistons,111 - 100
+239,Chicago Bulls,Memphis Grizzlies,131 - 142
+240,Houston Rockets,Portland Trail Blazers,98 - 104
+241,Milwaukee Bucks,Charlotte Hornets,125 - 119
+242,San Antonio Spurs,Golden State Warriors,104 - 94
+243,Los Angeles Lakers,Denver Nuggets,102 - 127
+244,Boston Celtics,Minnesota Timberwolves,107 - 105
+245,Indiana Pacers,Washington Wizards,115 - 103
+246,Miami Heat,Dallas Mavericks,123 - 118
+247,Philadelphia 76ers,LA Clippers,99 - 125
+248,Cleveland Cavaliers,Toronto Raptors,122 - 108
+249,Sacramento Kings,Brooklyn Nets,103 - 108
+250,Charlotte Hornets,Orlando Magic,84 - 95
+251,Detroit Pistons,Toronto Raptors,102 - 100
+252,Indiana Pacers,New Orleans Pelicans,114 - 110
+253,Atlanta Hawks,Dallas Mavericks,119 - 129
+254,Boston Celtics,LA Clippers,126 - 94
+255,Memphis Grizzlies,Portland Trail Blazers,123 - 98
+256,Denver Nuggets,New York Knicks,118 - 145
+257,Golden State Warriors,Brooklyn Nets,120 - 128
+258,Sacramento Kings,Oklahoma City Thunder,109 - 130
+259,Washington Wizards,Chicago Bulls,108 - 127
+260,Miami Heat,Milwaukee Bucks,103 - 106
+261,Minnesota Timberwolves,Houston Rockets,111 - 117
+262,Utah Jazz,San Antonio Spurs,115 - 128
+263,Phoenix Suns,Los Angeles Lakers,127 - 100
+264,Charlotte Hornets,Miami Heat,94 - 98
+265,Cleveland Cavaliers,Atlanta Hawks,124 - 135
+266,Indiana Pacers,Portland Trail Blazers,121 - 114
+267,Orlando Magic,Chicago Bulls,133 - 119
+268,Philadelphia 76ers,Houston Rockets,115 - 122
+269,Washington Wizards,LA Clippers,96 - 121
+270,Dallas Mavericks,New York Knicks,129 - 114
+271,Memphis Grizzlies,Detroit Pistons,131 - 111
+272,Minnesota Timberwolves,Sacramento Kings,104 - 115
+273,New Orleans Pelicans,Toronto Raptors,93 - 119
+274,San Antonio Spurs,Los Angeles Lakers,101 - 119
+275,Phoenix Suns,Brooklyn Nets,117 - 127
+276,Utah Jazz,Denver Nuggets,103 - 122
+277,Golden State Warriors,Oklahoma City Thunder,101 - 105
+278,Charlotte Hornets,New York Knicks,98 - 99
+279,Atlanta Hawks,Cleveland Cavaliers,117 - 101
+280,Memphis Grizzlies,New Orleans Pelicans,120 - 109
+281,Brooklyn Nets,Orlando Magic,100 - 123
+282,Minnesota Timberwolves,LA Clippers,93 - 92
+283,Indiana Pacers,Detroit Pistons,106 - 130
+284,Miami Heat,Toronto Raptors,121 - 111
+285,Chicago Bulls,Boston Celtics,129 - 138
+286,Los Angeles Lakers,Oklahoma City Thunder,93 - 101
+287,Portland Trail Blazers,Sacramento Kings,115 - 106
+288,Charlotte Hornets,Atlanta Hawks,104 - 107
+289,Detroit Pistons,Philadelphia 76ers,96 - 111
+290,Milwaukee Bucks,Washington Wizards,124 - 114
+291,Phoenix Suns,Golden State Warriors,113 - 105
+292,Utah Jazz,Dallas Mavericks,94 - 106
+293,Brooklyn Nets,Orlando Magic,92 - 100
+294,Memphis Grizzlies,Indiana Pacers,136 - 121
+295,Cleveland Cavaliers,Boston Celtics,115 - 111
+296,New York Knicks,New Orleans Pelicans,118 - 85
+297,Toronto Raptors,Miami Heat,119 - 116
+298,Houston Rockets,Oklahoma City Thunder,119 - 116
+299,Utah Jazz,Los Angeles Lakers,104 - 105
+300,Portland Trail Blazers,Dallas Mavericks,131 - 137
+301,Sacramento Kings,San Antonio Spurs,125 - 127
+302,LA Clippers,Denver Nuggets,126 - 122
+303,Atlanta Hawks,New Orleans Pelicans,124 - 112
+304,Boston Celtics,Miami Heat,108 - 89
+305,Chicago Bulls,Brooklyn Nets,128 - 102
+306,Minnesota Timberwolves,Los Angeles Lakers,109 - 80
+307,Charlotte Hornets,Philadelphia 76ers,104 - 110
+308,Cleveland Cavaliers,Washington Wizards,118 - 87
+309,Detroit Pistons,Milwaukee Bucks,107 - 128
+310,New York Knicks,Orlando Magic,121 - 106
+311,Toronto Raptors,Indiana Pacers,122 - 111
+312,Oklahoma City Thunder,Utah Jazz,133 - 106
+313,Dallas Mavericks,Memphis Grizzlies,121 - 116
+314,Phoenix Suns,San Antonio Spurs,104 - 93
+315,Denver Nuggets,Golden State Warriors,119 - 115
+316,Sacramento Kings,Houston Rockets,120 - 111
+317,LA Clippers,Portland Trail Blazers,127 - 105
+318,Boston Celtics,Detroit Pistons,130 - 120
+319,Brooklyn Nets,Indiana Pacers,99 - 90
+320,Miami Heat,Los Angeles Lakers,134 - 93
+321,Philadelphia 76ers,Orlando Magic,102 - 106
+322,Milwaukee Bucks,Atlanta Hawks,104 - 119
+323,LA Clippers,Minnesota Timberwolves,80 - 108
+324,Cleveland Cavaliers,Denver Nuggets,126 - 114
+325,Washington Wizards,Dallas Mavericks,101 - 137
+326,New York Knicks,Charlotte Hornets,125 - 101
+327,Toronto Raptors,Oklahoma City Thunder,92 - 129
+328,Memphis Grizzlies,Sacramento Kings,115 - 110
+329,New Orleans Pelicans,Phoenix Suns,126 - 124
+330,San Antonio Spurs,Chicago Bulls,124 - 139
+331,Golden State Warriors,Houston Rockets,99 - 93
+332,Philadelphia 76ers,Orlando Magic,102 - 94
+333,Atlanta Hawks,Los Angeles Lakers,134 - 132
+334,Boston Celtics,Milwaukee Bucks,111 - 105
+335,Chicago Bulls,Indiana Pacers,123 - 132
+336,San Antonio Spurs,Sacramento Kings,113 - 140
+337,Golden State Warriors,Minnesota Timberwolves,90 - 107
+338,Portland Trail Blazers,Utah Jazz,99 - 141
+339,Charlotte Hornets,Cleveland Cavaliers,102 - 116
+340,Washington Wizards,Denver Nuggets,122 - 113
+341,New Orleans Pelicans,Oklahoma City Thunder,109 - 119
+342,New York Knicks,Detroit Pistons,111 - 120
+343,Toronto Raptors,Dallas Mavericks,118 - 125
+344,Boston Celtics,Memphis Grizzlies,121 - 127
+345,Miami Heat,Phoenix Suns,121 - 111
+346,Chicago Bulls,Philadelphia 76ers,100 - 108
+347,Brooklyn Nets,Milwaukee Bucks,113 - 118
+348,Indiana Pacers,Charlotte Hornets,109 - 113
+349,Atlanta Hawks,Denver Nuggets,111 - 141
+350,Miami Heat,Cleveland Cavaliers,122 - 113
+351,Orlando Magic,Phoenix Suns,115 - 110
+352,Washington Wizards,Memphis Grizzlies,112 - 140
+353,San Antonio Spurs,New Orleans Pelicans,121 - 116
+354,Golden State Warriors,Minnesota Timberwolves,114 - 106
+355,LA Clippers,Houston Rockets,106 - 117
+356,Sacramento Kings,Utah Jazz,141 - 97
+357,Los Angeles Lakers,Portland Trail Blazers,107 - 98
+358,Toronto Raptors,New York Knicks,108 - 113
+359,Milwaukee Bucks,Orlando Magic,114 - 109
+360,Oklahoma City Thunder,Dallas Mavericks,118 - 104
+361,New York Knicks,Atlanta Hawks,100 - 108
+362,Houston Rockets,Golden State Warriors,91 - 90
+363,Boston Celtics,Detroit Pistons,123 - 99
+364,Miami Heat,Toronto Raptors,114 - 104
+365,New Orleans Pelicans,Sacramento Kings,109 - 111
+366,Cleveland Cavaliers,Washington Wizards,115 - 105
+367,Philadelphia 76ers,Indiana Pacers,107 - 121
+368,Minnesota Timberwolves,Los Angeles Lakers,97 - 87
+369,Memphis Grizzlies,Brooklyn Nets,135 - 119
+370,Chicago Bulls,Charlotte Hornets,109 - 95
+371,Denver Nuggets,LA Clippers,120 - 98
+372,Utah Jazz,Phoenix Suns,126 - 134
+373,Portland Trail Blazers,San Antonio Spurs,116 - 118
+374,Milwaukee Bucks,Atlanta Hawks,110 - 102
+375,Oklahoma City Thunder,Houston Rockets,111 - 96
+376,Indiana Pacers,New Orleans Pelicans,119 - 104
+377,Washington Wizards,Boston Celtics,98 - 112
+378,Orlando Magic,New York Knicks,91 - 100
+379,San Antonio Spurs,Minnesota Timberwolves,92 - 106
+380,Phoenix Suns,Portland Trail Blazers,116 - 109
+381,Golden State Warriors,Dallas Mavericks,133 - 143
+382,Los Angeles Lakers,Memphis Grizzlies,116 - 110
+383,Detroit Pistons,Miami Heat,125 - 124
+384,Charlotte Hornets,Philadelphia 76ers,108 - 121
+385,Toronto Raptors,Chicago Bulls,121 - 122
+386,Brooklyn Nets,Cleveland Cavaliers,101 - 130
+387,Sacramento Kings,Denver Nuggets,129 - 130
+388,LA Clippers,Utah Jazz,144 - 107
+389,Oklahoma City Thunder,Milwaukee Bucks,81 - 97
+390,Detroit Pistons,Utah Jazz,119 - 126
+391,Orlando Magic,Oklahoma City Thunder,99 - 105
+392,Washington Wizards,Charlotte Hornets,123 - 114
+393,Boston Celtics,Chicago Bulls,108 - 117
+394,Toronto Raptors,Brooklyn Nets,94 - 101
+395,Houston Rockets,New Orleans Pelicans,133 - 113
+396,Memphis Grizzlies,Golden State Warriors,144 - 93
+397,San Antonio Spurs,Atlanta Hawks,133 - 126
+398,Dallas Mavericks,LA Clippers,95 - 118
+399,Phoenix Suns,Indiana Pacers,111 - 120
+400,Minnesota Timberwolves,New York Knicks,107 - 133
+401,Portland Trail Blazers,Denver Nuggets,126 - 124
+402,Sacramento Kings,Los Angeles Lakers,100 - 113
+403,Philadelphia 76ers,Charlotte Hornets,108 - 98
+404,Cleveland Cavaliers,Milwaukee Bucks,124 - 101
+405,Miami Heat,Oklahoma City Thunder,97 - 104
+406,Sacramento Kings,Los Angeles Lakers,99 - 103
+407,Orlando Magic,Miami Heat,121 - 114
+408,Atlanta Hawks,Memphis Grizzlies,112 - 128
+409,Brooklyn Nets,Utah Jazz,94 - 105
+410,Cleveland Cavaliers,Philadelphia 76ers,126 - 99
+411,Chicago Bulls,Boston Celtics,98 - 123
+412,Milwaukee Bucks,Washington Wizards,112 - 101
+413,Minnesota Timberwolves,Golden State Warriors,103 - 113
+414,New Orleans Pelicans,New York Knicks,93 - 104
+415,Dallas Mavericks,LA Clippers,113 - 97
+416,San Antonio Spurs,Portland Trail Blazers,114 - 94
+417,Phoenix Suns,Detroit Pistons,125 - 133
+418,Toronto Raptors,Houston Rockets,110 - 114
+419,Sacramento Kings,Indiana Pacers,95 - 122
+420,New Orleans Pelicans,Denver Nuggets,129 - 132
+421,Charlotte Hornets,Houston Rockets,101 - 114
+422,Cleveland Cavaliers,Utah Jazz,124 - 113
+423,Orlando Magic,Boston Celtics,108 - 104
+424,Philadelphia 76ers,San Antonio Spurs,111 - 106
+425,Atlanta Hawks,Minnesota Timberwolves,117 - 104
+426,Miami Heat,Brooklyn Nets,110 - 95
+427,New York Knicks,Toronto Raptors,139 - 125
+428,Chicago Bulls,Milwaukee Bucks,91 - 112
+429,Memphis Grizzlies,LA Clippers,110 - 114
+430,Oklahoma City Thunder,Washington Wizards,123 - 105
+431,Dallas Mavericks,Portland Trail Blazers,132 - 108
+432,Denver Nuggets,Phoenix Suns,117 - 90
+433,Golden State Warriors,Indiana Pacers,105 - 111
+434,Los Angeles Lakers,Detroit Pistons,114 - 117
+435,New York Knicks,San Antonio Spurs,117 - 114
+436,Dallas Mavericks,Minnesota Timberwolves,99 - 105
+437,Boston Celtics,Philadelphia 76ers,114 - 118
+438,Golden State Warriors,Los Angeles Lakers,113 - 115
+439,Phoenix Suns,Denver Nuggets,110 - 100
+440,Indiana Pacers,Oklahoma City Thunder,114 - 120
+441,Orlando Magic,Miami Heat,88 - 89
+442,Washington Wizards,Charlotte Hornets,113 - 110
+443,Atlanta Hawks,Chicago Bulls,141 - 133
+444,Memphis Grizzlies,Toronto Raptors,155 - 126
+445,Milwaukee Bucks,Brooklyn Nets,105 - 111
+446,New Orleans Pelicans,Houston Rockets,111 - 128
+447,Portland Trail Blazers,Utah Jazz,122 - 120
+448,Sacramento Kings,Detroit Pistons,113 - 114
+449,Orlando Magic,New York Knicks,85 - 108
+450,Boston Celtics,Indiana Pacers,142 - 105
+451,Brooklyn Nets,San Antonio Spurs,87 - 95
+452,Houston Rockets,Minnesota Timberwolves,112 - 113
+453,New Orleans Pelicans,Memphis Grizzlies,124 - 132
+454,Denver Nuggets,Cleveland Cavaliers,135 - 149
+455,Phoenix Suns,Dallas Mavericks,89 - 98
+456,LA Clippers,Golden State Warriors,102 - 92
+457,Atlanta Hawks,Miami Heat,120 - 110
+458,Charlotte Hornets,Oklahoma City Thunder,94 - 106
+459,Washington Wizards,New York Knicks,132 - 136
+460,Chicago Bulls,Milwaukee Bucks,116 - 111
+461,Golden State Warriors,Phoenix Suns,109 - 105
+462,Denver Nuggets,Detroit Pistons,134 - 121
+463,Utah Jazz,Philadelphia 76ers,111 - 114
+464,Portland Trail Blazers,Dallas Mavericks,126 - 122
+465,Los Angeles Lakers,Sacramento Kings,132 - 122
+466,Orlando Magic,Brooklyn Nets,102 - 101
+467,Boston Celtics,Indiana Pacers,114 - 123
+468,Toronto Raptors,Atlanta Hawks,107 - 136
+469,Houston Rockets,Miami Heat,100 - 104
+470,Oklahoma City Thunder,Memphis Grizzlies,130 - 106
+471,Minnesota Timberwolves,San Antonio Spurs,112 - 110
+472,Charlotte Hornets,Chicago Bulls,108 - 115
+473,Washington Wizards,New York Knicks,106 - 126
+474,New Orleans Pelicans,LA Clippers,113 - 116
+475,Utah Jazz,Denver Nuggets,121 - 132
+476,Golden State Warriors,Cleveland Cavaliers,95 - 113
+477,Portland Trail Blazers,Philadelphia 76ers,103 - 125
+478,Sacramento Kings,Dallas Mavericks,110 - 100
+479,Boston Celtics,Toronto Raptors,125 - 71
+480,Indiana Pacers,Milwaukee Bucks,112 - 120
+481,San Antonio Spurs,LA Clippers,122 - 86
+482,Oklahoma City Thunder,Minnesota Timberwolves,113 - 105
+483,Phoenix Suns,Memphis Grizzlies,112 - 117
+484,Los Angeles Lakers,Cleveland Cavaliers,110 - 122
+485,Detroit Pistons,Orlando Magic,105 - 96
+486,Washington Wizards,Chicago Bulls,125 - 107
+487,Miami Heat,New Orleans Pelicans,119 - 108
+488,New York Knicks,Utah Jazz,119 - 103
+489,Toronto Raptors,Brooklyn Nets,130 - 113
+490,Houston Rockets,Dallas Mavericks,110 - 99
+491,Denver Nuggets,Atlanta Hawks,139 - 120
+492,Sacramento Kings,Philadelphia 76ers,113 - 107
+493,Miami Heat,Indiana Pacers,115 - 128
+494,Minnesota Timberwolves,Boston Celtics,115 - 118
+495,Milwaukee Bucks,Brooklyn Nets,110 - 113
+496,Oklahoma City Thunder,LA Clippers,116 - 98
+497,Golden State Warriors,Philadelphia 76ers,139 - 105
+498,Los Angeles Lakers,Portland Trail Blazers,114 - 106
+499,Detroit Pistons,Charlotte Hornets,98 - 94
+500,Toronto Raptors,Orlando Magic,97 - 106
+501,Houston Rockets,Boston Celtics,86 - 109
+502,New Orleans Pelicans,Washington Wizards,132 - 120
+503,Oklahoma City Thunder,New York Knicks,117 - 107
+504,Dallas Mavericks,Cleveland Cavaliers,122 - 134
+505,Denver Nuggets,San Antonio Spurs,110 - 113
+506,Sacramento Kings,Memphis Grizzlies,138 - 133
+507,Los Angeles Lakers,Atlanta Hawks,119 - 102
+508,Brooklyn Nets,Philadelphia 76ers,94 - 123
+509,Detroit Pistons,Minnesota Timberwolves,119 - 105
+510,Indiana Pacers,Phoenix Suns,126 - 108
+511,Miami Heat,Utah Jazz,100 - 136
+512,Chicago Bulls,New York Knicks,139 - 126
+513,Milwaukee Bucks,Portland Trail Blazers,102 - 105
+514,San Antonio Spurs,Denver Nuggets,111 - 122
+515,Golden State Warriors,Memphis Grizzlies,121 - 113
+516,LA Clippers,Atlanta Hawks,131 - 105
+517,Oklahoma City Thunder,Boston Celtics,105 - 92
+518,Cleveland Cavaliers,Charlotte Hornets,115 - 105
+519,Washington Wizards,New Orleans Pelicans,98 - 110
+520,Orlando Magic,Utah Jazz,92 - 105
+521,Houston Rockets,Los Angeles Lakers,119 - 115
+522,Golden State Warriors,Sacramento Kings,99 - 129
+523,Detroit Pistons,Portland Trail Blazers,118 - 115
+524,Philadelphia 76ers,Phoenix Suns,99 - 109
+525,Brooklyn Nets,Indiana Pacers,99 - 113
+526,New York Knicks,Orlando Magic,94 - 103
+527,Toronto Raptors,Milwaukee Bucks,104 - 128
+528,Chicago Bulls,San Antonio Spurs,114 - 110
+529,Memphis Grizzlies,Dallas Mavericks,119 - 104
+530,Minnesota Timberwolves,LA Clippers,108 - 106
+531,Sacramento Kings,Miami Heat,123 - 118
+532,Charlotte Hornets,Phoenix Suns,115 - 104
+533,Washington Wizards,Houston Rockets,112 - 135
+534,Dallas Mavericks,Los Angeles Lakers,118 - 97
+535,New Orleans Pelicans,Minnesota Timberwolves,97 - 104
+536,Utah Jazz,Atlanta Hawks,121 - 124
+537,Denver Nuggets,Boston Celtics,106 - 118
+538,Golden State Warriors,Miami Heat,98 - 114
+539,Cleveland Cavaliers,Oklahoma City Thunder,129 - 122
+540,Indiana Pacers,Chicago Bulls,129 - 113
+541,Philadelphia 76ers,Washington Wizards,109 - 103
+542,New York Knicks,Toronto Raptors,112 - 98
+543,Brooklyn Nets,Detroit Pistons,98 - 113
+544,New Orleans Pelicans,Portland Trail Blazers,100 - 119
+545,Denver Nuggets,LA Clippers,126 - 103
+546,Milwaukee Bucks,San Antonio Spurs,121 - 105
+547,Cleveland Cavaliers,Toronto Raptors,132 - 126
+548,Detroit Pistons,Golden State Warriors,104 - 107
+549,Orlando Magic,Minnesota Timberwolves,89 - 104
+550,Dallas Mavericks,Portland Trail Blazers,117 - 111
+551,Memphis Grizzlies,Houston Rockets,115 - 119
+552,Phoenix Suns,Atlanta Hawks,123 - 115
+553,Utah Jazz,Miami Heat,92 - 97
+554,Indiana Pacers,Golden State Warriors,108 - 96
+555,Orlando Magic,Milwaukee Bucks,106 - 109
+556,Philadelphia 76ers,New Orleans Pelicans,115 - 123
+557,Boston Celtics,Sacramento Kings,97 - 114
+558,New York Knicks,Oklahoma City Thunder,101 - 126
+559,Chicago Bulls,Washington Wizards,138 - 105
+560,Denver Nuggets,Brooklyn Nets,124 - 105
+561,Phoenix Suns,Utah Jazz,114 - 106
+562,Detroit Pistons,Toronto Raptors,123 - 114
+563,Minnesota Timberwolves,Memphis Grizzlies,125 - 127
+564,Portland Trail Blazers,Miami Heat,98 - 119
+565,New York Knicks,Milwaukee Bucks,140 - 106
+566,Dallas Mavericks,Denver Nuggets,101 - 112
+567,Chicago Bulls,Sacramento Kings,119 - 124
+568,Boston Celtics,New Orleans Pelicans,120 - 119
+569,Cleveland Cavaliers,Indiana Pacers,93 - 108
+570,Orlando Magic,Philadelphia 76ers,104 - 99
+571,Washington Wizards,Oklahoma City Thunder,95 - 136
+572,Utah Jazz,Brooklyn Nets,112 - 111
+573,Phoenix Suns,Charlotte Hornets,120 - 113
+574,Washington Wizards,Minnesota Timberwolves,106 - 120
+575,New York Knicks,Detroit Pistons,119 - 124
+576,Toronto Raptors,Golden State Warriors,104 - 101
+577,Houston Rockets,Memphis Grizzlies,120 - 118
+578,Los Angeles Lakers,San Antonio Spurs,102 - 126
+579,LA Clippers,Miami Heat,109 - 98
+580,Indiana Pacers,Cleveland Cavaliers,117 - 127
+581,Philadelphia 76ers,Oklahoma City Thunder,102 - 118
+582,Atlanta Hawks,Phoenix Suns,122 - 117
+583,Chicago Bulls,New Orleans Pelicans,113 - 119
+584,Milwaukee Bucks,Sacramento Kings,130 - 115
+585,Dallas Mavericks,Denver Nuggets,99 - 118
+586,Portland Trail Blazers,Brooklyn Nets,114 - 132
+587,Philadelphia 76ers,New York Knicks,119 - 125
+588,Toronto Raptors,Boston Celtics,110 - 97
+589,Chicago Bulls,Atlanta Hawks,94 - 110
+590,Milwaukee Bucks,Orlando Magic,122 - 93
+591,New Orleans Pelicans,Dallas Mavericks,119 - 116
+592,San Antonio Spurs,Memphis Grizzlies,115 - 129
+593,Denver Nuggets,Houston Rockets,108 - 128
+594,Utah Jazz,Charlotte Hornets,112 - 117
+595,Minnesota Timberwolves,Golden State Warriors,115 - 116
+596,Los Angeles Lakers,Miami Heat,117 - 108
+597,LA Clippers,Brooklyn Nets,126 - 67
+598,Detroit Pistons,Indiana Pacers,100 - 111
+599,Washington Wizards,Phoenix Suns,123 - 130
+600,Oklahoma City Thunder,Cleveland Cavaliers,134 - 114
+601,Portland Trail Blazers,LA Clippers,89 - 118
+602,Sacramento Kings,Houston Rockets,132 - 127
+603,Boston Celtics,Orlando Magic,121 - 94
+604,New York Knicks,Minnesota Timberwolves,99 - 116
+605,Miami Heat,Denver Nuggets,113 - 133
+606,Milwaukee Bucks,Toronto Raptors,130 - 112
+607,New Orleans Pelicans,Utah Jazz,136 - 123
+608,Chicago Bulls,Charlotte Hornets,123 - 125
+609,Dallas Mavericks,Oklahoma City Thunder,106 - 98
+610,San Antonio Spurs,Memphis Grizzlies,112 - 140
+611,Los Angeles Lakers,Brooklyn Nets,102 - 101
+612,Detroit Pistons,Phoenix Suns,121 - 125
+613,Boston Celtics,Atlanta Hawks,115 - 119
+614,Indiana Pacers,Philadelphia 76ers,115 - 102
+615,Golden State Warriors,Washington Wizards,122 - 114
+616,Minnesota Timberwolves,Cleveland Cavaliers,117 - 124
+617,Portland Trail Blazers,Houston Rockets,103 - 125
+618,Miami Heat,San Antonio Spurs,128 - 107
+619,Orlando Magic,Denver Nuggets,100 - 113
+620,Milwaukee Bucks,Philadelphia 76ers,123 - 109
+621,Oklahoma City Thunder,Brooklyn Nets,127 - 101
+622,LA Clippers,Los Angeles Lakers,116 - 102
+623,Portland Trail Blazers,Chicago Bulls,113 - 102
+624,Sacramento Kings,Washington Wizards,123 - 100
+625,Charlotte Hornets,Dallas Mavericks,110 - 105
+626,Houston Rockets,Detroit Pistons,96 - 107
+627,Memphis Grizzlies,Minnesota Timberwolves,108 - 106
+628,New York Knicks,Atlanta Hawks,119 - 110
+629,Cleveland Cavaliers,Phoenix Suns,118 - 92
+630,Golden State Warriors,Boston Celtics,85 - 125
+631,New Orleans Pelicans,Utah Jazz,123 - 119
+632,LA Clippers,Chicago Bulls,99 - 112
+633,Brooklyn Nets,New York Knicks,95 - 99
+634,Miami Heat,Portland Trail Blazers,107 - 116
+635,Toronto Raptors,Orlando Magic,109 - 93
+636,Denver Nuggets,Philadelphia 76ers,144 - 109
+637,Los Angeles Lakers,Washington Wizards,111 - 88
+638,Atlanta Hawks,Detroit Pistons,104 - 114
+639,Brooklyn Nets,Phoenix Suns,94 - 108
+640,Dallas Mavericks,Minnesota Timberwolves,114 - 115
+641,Houston Rockets,Cleveland Cavaliers,109 - 108
+642,Memphis Grizzlies,Charlotte Hornets,132 - 120
+643,Oklahoma City Thunder,Utah Jazz,123 - 114
+644,Sacramento Kings,Golden State Warriors,123 - 117
+645,LA Clippers,Boston Celtics,113 - 117
+646,Indiana Pacers,San Antonio Spurs,110 - 140
+647,Orlando Magic,Portland Trail Blazers,79 - 101
+648,Atlanta Hawks,Toronto Raptors,119 - 122
+649,Oklahoma City Thunder,Dallas Mavericks,115 - 121
+650,Milwaukee Bucks,Miami Heat,125 - 96
+651,Denver Nuggets,Sacramento Kings,132 - 123
+652,Golden State Warriors,Chicago Bulls,131 - 106
+653,Los Angeles Lakers,Boston Celtics,117 - 96
+654,LA Clippers,Washington Wizards,110 - 93
+655,Charlotte Hornets,Portland Trail Blazers,97 - 102
+656,Philadelphia 76ers,Cleveland Cavaliers,132 - 129
+657,Memphis Grizzlies,New Orleans Pelicans,139 - 126
+658,San Antonio Spurs,Indiana Pacers,98 - 136
+659,Minnesota Timberwolves,Denver Nuggets,133 - 104
+660,Dallas Mavericks,Boston Celtics,107 - 122
+661,Brooklyn Nets,Miami Heat,97 - 106
+662,Charlotte Hornets,New Orleans Pelicans,123 - 92
+663,Orlando Magic,Detroit Pistons,121 - 113
+664,Atlanta Hawks,Toronto Raptors,94 - 117
+665,Cleveland Cavaliers,Houston Rockets,131 - 135
+666,New York Knicks,Sacramento Kings,143 - 120
+667,Chicago Bulls,Philadelphia 76ers,97 - 109
+668,Memphis Grizzlies,Utah Jazz,123 - 103
+669,Golden State Warriors,Los Angeles Lakers,108 - 118
+670,Phoenix Suns,Washington Wizards,119 - 109
+671,LA Clippers,Milwaukee Bucks,127 - 117
+672,Portland Trail Blazers,Oklahoma City Thunder,108 - 118
+673,Charlotte Hornets,Los Angeles Lakers,107 - 112
+674,Cleveland Cavaliers,Detroit Pistons,110 - 91
+675,Boston Celtics,Houston Rockets,112 - 114
+676,Brooklyn Nets,Sacramento Kings,96 - 110
+677,Miami Heat,Orlando Magic,125 - 119
+678,New York Knicks,Memphis Grizzlies,143 - 106
+679,Toronto Raptors,New Orleans Pelicans,113 - 104
+680,Chicago Bulls,Denver Nuggets,129 - 121
+681,Minnesota Timberwolves,Atlanta Hawks,100 - 92
+682,Dallas Mavericks,Washington Wizards,130 - 108
+683,Utah Jazz,Milwaukee Bucks,110 - 125
+684,Phoenix Suns,LA Clippers,111 - 109
+685,Atlanta Hawks,Houston Rockets,96 - 100
+686,Philadelphia 76ers,Los Angeles Lakers,118 - 104
+687,Golden State Warriors,Utah Jazz,114 - 103
+688,Portland Trail Blazers,Milwaukee Bucks,125 - 112
+689,Charlotte Hornets,Brooklyn Nets,83 - 104
+690,Indiana Pacers,Detroit Pistons,133 - 119
+691,Washington Wizards,Toronto Raptors,82 - 106
+692,Boston Celtics,Chicago Bulls,122 - 100
+693,Miami Heat,Cleveland Cavaliers,106 - 126
+694,New York Knicks,Denver Nuggets,122 - 112
+695,Philadelphia 76ers,Sacramento Kings,117 - 104
+696,New Orleans Pelicans,Dallas Mavericks,136 - 137
+697,San Antonio Spurs,LA Clippers,116 - 128
+698,Phoenix Suns,Minnesota Timberwolves,113 - 121
+699,Golden State Warriors,Oklahoma City Thunder,116 - 109
+700,Washington Wizards,Los Angeles Lakers,96 - 134
+701,Cleveland Cavaliers,Atlanta Hawks,137 - 115
+702,Utah Jazz,Minnesota Timberwolves,113 - 138
+703,Memphis Grizzlies,Houston Rockets,120 - 119
+704,Portland Trail Blazers,Orlando Magic,119 - 90
+705,Charlotte Hornets,LA Clippers,104 - 112
+706,Detroit Pistons,Dallas Mavericks,117 - 102
+707,Philadelphia 76ers,Denver Nuggets,134 - 137
+708,Toronto Raptors,Chicago Bulls,106 - 122
+709,New Orleans Pelicans,Boston Celtics,116 - 118
+710,San Antonio Spurs,Milwaukee Bucks,144 - 118
+711,Golden State Warriors,Phoenix Suns,105 - 130
+712,Indiana Pacers,Atlanta Hawks,132 - 127
+713,Utah Jazz,Orlando Magic,113 - 99
+714,Charlotte Hornets,Denver Nuggets,104 - 107
+715,Houston Rockets,Brooklyn Nets,98 - 110
+716,Minnesota Timberwolves,Washington Wizards,103 - 105
+717,Oklahoma City Thunder,Sacramento Kings,144 - 110
+718,New York Knicks,Los Angeles Lakers,112 - 128
+719,San Antonio Spurs,Miami Heat,103 - 105
+720,Portland Trail Blazers,Phoenix Suns,127 - 108
+721,Detroit Pistons,Chicago Bulls,127 - 119
+722,Cleveland Cavaliers,Dallas Mavericks,144 - 101
+723,Toronto Raptors,LA Clippers,115 - 108
+724,Philadelphia 76ers,Boston Celtics,110 - 118
+725,Milwaukee Bucks,Memphis Grizzlies,119 - 132
+726,Charlotte Hornets,Washington Wizards,114 - 124
+727,Detroit Pistons,Atlanta Hawks,130 - 132
+728,New York Knicks,Houston Rockets,124 - 118
+729,Memphis Grizzlies,San Antonio Spurs,128 - 109
+730,Minnesota Timberwolves,Sacramento Kings,114 - 116
+731,Oklahoma City Thunder,Milwaukee Bucks,125 - 96
+732,Denver Nuggets,New Orleans Pelicans,125 - 113
+733,Utah Jazz,Indiana Pacers,111 - 112
+734,Golden State Warriors,Orlando Magic,104 - 99
+735,Portland Trail Blazers,Phoenix Suns,121 - 119
+736,Philadelphia 76ers,Dallas Mavericks,118 - 116
+737,Cleveland Cavaliers,Boston Celtics,105 - 112
+738,Brooklyn Nets,Houston Rockets,99 - 97
+739,Toronto Raptors,New York Knicks,115 - 121
+740,Chicago Bulls,Miami Heat,133 - 124
+741,LA Clippers,Los Angeles Lakers,97 - 122
+742,Portland Trail Blazers,Indiana Pacers,112 - 89
+743,Charlotte Hornets,Milwaukee Bucks,102 - 112
+744,Detroit Pistons,Cleveland Cavaliers,115 - 118
+745,Atlanta Hawks,San Antonio Spurs,125 - 126
+746,Brooklyn Nets,Washington Wizards,102 - 119
+747,Philadelphia 76ers,Miami Heat,101 - 108
+748,Toronto Raptors,Memphis Grizzlies,107 - 138
+749,Minnesota Timberwolves,Chicago Bulls,127 - 108
+750,Utah Jazz,Golden State Warriors,131 - 128
+751,Denver Nuggets,New Orleans Pelicans,144 - 119
+752,Oklahoma City Thunder,Phoenix Suns,140 - 109
+753,Sacramento Kings,Orlando Magic,111 - 130
+754,Boston Celtics,Dallas Mavericks,120 - 127
+755,Minnesota Timberwolves,Houston Rockets,127 - 114
+756,Denver Nuggets,Orlando Magic,112 - 90
+757,Los Angeles Lakers,Golden State Warriors,120 - 112
+758,Portland Trail Blazers,Sacramento Kings,108 - 102
+759,LA Clippers,Indiana Pacers,112 - 119
+760,Charlotte Hornets,San Antonio Spurs,117 - 116
+761,Washington Wizards,Cleveland Cavaliers,124 - 134
+762,Atlanta Hawks,Milwaukee Bucks,115 - 110
+763,Brooklyn Nets,Miami Heat,102 - 86
+764,Detroit Pistons,Philadelphia 76ers,125 - 112
+765,Oklahoma City Thunder,Toronto Raptors,121 - 109
+766,Phoenix Suns,Utah Jazz,135 - 127
+767,Dallas Mavericks,Houston Rockets,116 - 105
+768,Los Angeles Lakers,Indiana Pacers,124 - 117
+769,Orlando Magic,San Antonio Spurs,112 - 111
+770,Washington Wizards,Atlanta Hawks,111 - 125
+771,Chicago Bulls,Golden State Warriors,111 - 132
+772,Memphis Grizzlies,Oklahoma City Thunder,112 - 125
+773,Minnesota Timberwolves,Portland Trail Blazers,114 - 98
+774,New York Knicks,Boston Celtics,104 - 131
+775,Phoenix Suns,Denver Nuggets,105 - 122
+776,Sacramento Kings,New Orleans Pelicans,123 - 118
+777,LA Clippers,Utah Jazz,130 - 110
+778,Detroit Pistons,Charlotte Hornets,112 - 102
+779,Houston Rockets,Toronto Raptors,94 - 87
+780,Milwaukee Bucks,Philadelphia 76ers,135 - 127
+781,Cleveland Cavaliers,Minnesota Timberwolves,128 - 107
+782,Orlando Magic,Atlanta Hawks,106 - 112
+783,Washington Wizards,San Antonio Spurs,121 - 131
+784,Brooklyn Nets,Charlotte Hornets,97 - 89
+785,Miami Heat,Boston Celtics,85 - 103
+786,Milwaukee Bucks,Golden State Warriors,111 - 125
+787,Oklahoma City Thunder,New Orleans Pelicans,137 - 101
+788,Dallas Mavericks,Sacramento Kings,128 - 129
+789,Denver Nuggets,Portland Trail Blazers,146 - 117
+790,Los Angeles Lakers,Utah Jazz,132 - 113
+791,Philadelphia 76ers,Toronto Raptors,103 - 106
+792,Indiana Pacers,New York Knicks,115 - 128
+793,Chicago Bulls,Detroit Pistons,92 - 132
+794,Phoenix Suns,Memphis Grizzlies,112 - 119
+795,Boston Celtics,San Antonio Spurs,116 - 103
+796,Orlando Magic,Charlotte Hornets,102 - 86
+797,Washington Wizards,Indiana Pacers,130 - 134
+798,Brooklyn Nets,Philadelphia 76ers,100 - 96
+799,New York Knicks,Atlanta Hawks,149 - 148
+800,Toronto Raptors,Cleveland Cavaliers,108 - 131
+801,Chicago Bulls,Detroit Pistons,110 - 128
+802,Minnesota Timberwolves,Milwaukee Bucks,101 - 103
+803,New Orleans Pelicans,Sacramento Kings,111 - 119
+804,Oklahoma City Thunder,Miami Heat,115 - 101
+805,Houston Rockets,Phoenix Suns,119 - 111
+806,Denver Nuggets,Portland Trail Blazers,132 - 121
+807,Utah Jazz,Los Angeles Lakers,131 - 119
+808,Dallas Mavericks,Golden State Warriors,111 - 107
+809,LA Clippers,Memphis Grizzlies,128 - 114
+810,Houston Rockets,Golden State Warriors,98 - 105
+811,New Orleans Pelicans,Sacramento Kings,140 - 133
+812,Dallas Mavericks,Miami Heat,118 - 113
+813,Minnesota Timberwolves,Oklahoma City Thunder,116 - 101
+814,Utah Jazz,LA Clippers,116 - 120
+815,Los Angeles Lakers,Charlotte Hornets,97 - 100
+816,Indiana Pacers,Memphis Grizzlies,127 - 113
+817,Philadelphia 76ers,Boston Celtics,104 - 124
+818,Atlanta Hawks,Orlando Magic,108 - 114
+819,Brooklyn Nets,Cleveland Cavaliers,97 - 110
+820,New York Knicks,Chicago Bulls,113 - 111
+821,Milwaukee Bucks,LA Clippers,116 - 110
+822,Denver Nuggets,Charlotte Hornets,129 - 115
+823,San Antonio Spurs,Phoenix Suns,120 - 109
+824,Portland Trail Blazers,Los Angeles Lakers,102 - 110
+825,Cleveland Cavaliers,New York Knicks,142 - 105
+826,Orlando Magic,Memphis Grizzlies,104 - 105
+827,Washington Wizards,Milwaukee Bucks,101 - 104
+828,Toronto Raptors,Miami Heat,111 - 120
+829,San Antonio Spurs,Detroit Pistons,110 - 125
+830,Dallas Mavericks,New Orleans Pelicans,111 - 103
+831,Houston Rockets,Minnesota Timberwolves,121 - 115
+832,Utah Jazz,Oklahoma City Thunder,107 - 130
+833,Sacramento Kings,Golden State Warriors,108 - 132
+834,Chicago Bulls,Phoenix Suns,117 - 121
+835,Philadelphia 76ers,Brooklyn Nets,103 - 105
+836,Denver Nuggets,Los Angeles Lakers,100 - 123
+837,Utah Jazz,Houston Rockets,124 - 115
+838,Portland Trail Blazers,Charlotte Hornets,141 - 88
+839,Boston Celtics,New York Knicks,118 - 105
+840,Golden State Warriors,Dallas Mavericks,126 - 102
+841,Indiana Pacers,LA Clippers,129 - 111
+842,Atlanta Hawks,Detroit Pistons,143 - 148
+843,Orlando Magic,Washington Wizards,110 - 90
+844,Toronto Raptors,Phoenix Suns,127 - 109
+845,Milwaukee Bucks,Miami Heat,120 - 113
+846,New Orleans Pelicans,San Antonio Spurs,114 - 96
+847,Cleveland Cavaliers,Memphis Grizzlies,129 - 123
+848,Minnesota Timberwolves,Oklahoma City Thunder,123 - 130
+849,Detroit Pistons,LA Clippers,106 - 97
+850,Indiana Pacers,Denver Nuggets,116 - 125
+851,Philadelphia 76ers,Chicago Bulls,110 - 142
+852,Washington Wizards,Brooklyn Nets,107 - 99
+853,Atlanta Hawks,Miami Heat,98 - 86
+854,Oklahoma City Thunder,Minnesota Timberwolves,128 - 131
+855,Utah Jazz,Portland Trail Blazers,112 - 114
+856,Sacramento Kings,Charlotte Hornets,130 - 88
+857,Toronto Raptors,Boston Celtics,101 - 111
+858,Orlando Magic,Cleveland Cavaliers,82 - 122
+859,Houston Rockets,Milwaukee Bucks,100 - 97
+860,Memphis Grizzlies,Phoenix Suns,151 - 148
+861,New Orleans Pelicans,San Antonio Spurs,109 - 103
+862,Golden State Warriors,Charlotte Hornets,128 - 92
+863,Los Angeles Lakers,Dallas Mavericks,107 - 99
+864,Detroit Pistons,Boston Celtics,117 - 97
+865,Indiana Pacers,Toronto Raptors,111 - 91
+866,New York Knicks,Philadelphia 76ers,110 - 105
+867,Washington Wizards,Portland Trail Blazers,121 - 129
+868,Brooklyn Nets,Oklahoma City Thunder,121 - 129
+869,Miami Heat,Atlanta Hawks,131 - 109
+870,Chicago Bulls,LA Clippers,117 - 122
+871,Utah Jazz,Sacramento Kings,101 - 118
+872,Houston Rockets,San Antonio Spurs,118 - 106
+873,Orlando Magic,Golden State Warriors,115 - 121
+874,Milwaukee Bucks,Denver Nuggets,121 - 112
+875,Dallas Mavericks,Charlotte Hornets,103 - 96
+876,Phoenix Suns,New Orleans Pelicans,116 - 124
+877,Los Angeles Lakers,Minnesota Timberwolves,111 - 102
+878,Detroit Pistons,Denver Nuggets,119 - 134
+879,Atlanta Hawks,Oklahoma City Thunder,119 - 135
+880,Boston Celtics,Cleveland Cavaliers,116 - 123
+881,Brooklyn Nets,Portland Trail Blazers,102 - 121
+882,Miami Heat,Indiana Pacers,125 - 120
+883,Chicago Bulls,Toronto Raptors,125 - 115
+884,Memphis Grizzlies,New York Knicks,113 - 114
+885,Phoenix Suns,New Orleans Pelicans,125 - 108
+886,Utah Jazz,Minnesota Timberwolves,117 - 116
+887,Los Angeles Lakers,LA Clippers,106 - 102
+888,Charlotte Hornets,Washington Wizards,100 - 113
+889,Detroit Pistons,Brooklyn Nets,115 - 94
+890,Houston Rockets,Sacramento Kings,103 - 113
+891,Memphis Grizzlies,San Antonio Spurs,128 - 130
+892,Philadelphia 76ers,Golden State Warriors,126 - 119
+893,Dallas Mavericks,Milwaukee Bucks,117 - 132
+894,Boston Celtics,Denver Nuggets,110 - 103
+895,Cleveland Cavaliers,Portland Trail Blazers,133 - 129
+896,Indiana Pacers,Chicago Bulls,127 - 112
+897,Miami Heat,New York Knicks,112 - 116
+898,Orlando Magic,Toronto Raptors,102 - 104
+899,San Antonio Spurs,Oklahoma City Thunder,132 - 146
+900,Utah Jazz,New Orleans Pelicans,121 - 128
+901,Phoenix Suns,Minnesota Timberwolves,98 - 116
+902,Los Angeles Lakers,LA Clippers,108 - 102
+903,Charlotte Hornets,Golden State Warriors,101 - 119
+904,Philadelphia 76ers,Portland Trail Blazers,102 - 119
+905,Miami Heat,Washington Wizards,106 - 90
+906,Memphis Grizzlies,Atlanta Hawks,130 - 132
+907,Oklahoma City Thunder,Houston Rockets,137 - 128
+908,Dallas Mavericks,Sacramento Kings,98 - 122
+909,Utah Jazz,Detroit Pistons,106 - 134
+910,Indiana Pacers,Houston Rockets,115 - 102
+911,Orlando Magic,Toronto Raptors,113 - 114
+912,Atlanta Hawks,Milwaukee Bucks,121 - 127
+913,New York Knicks,Golden State Warriors,102 - 114
+914,Chicago Bulls,Cleveland Cavaliers,117 - 139
+915,Minnesota Timberwolves,Philadelphia 76ers,126 - 112
+916,San Antonio Spurs,Brooklyn Nets,127 - 113
+917,Phoenix Suns,LA Clippers,119 - 117
+918,Los Angeles Lakers,New Orleans Pelicans,136 - 115
+919,Boston Celtics,Portland Trail Blazers,128 - 118
+920,Charlotte Hornets,Minnesota Timberwolves,110 - 125
+921,Cleveland Cavaliers,Miami Heat,112 - 107
+922,Washington Wizards,Utah Jazz,125 - 122
+923,Milwaukee Bucks,Dallas Mavericks,137 - 107
+924,Denver Nuggets,Sacramento Kings,116 - 110
+925,Memphis Grizzlies,Oklahoma City Thunder,103 - 120
+926,LA Clippers,Detroit Pistons,123 - 115
+927,Orlando Magic,Chicago Bulls,123 - 125
+928,Atlanta Hawks,Indiana Pacers,124 - 118
+929,Boston Celtics,Philadelphia 76ers,123 - 105
+930,Brooklyn Nets,Golden State Warriors,119 - 121
+931,New Orleans Pelicans,Houston Rockets,97 - 109
+932,Los Angeles Lakers,New York Knicks,113 - 109
+933,Charlotte Hornets,Cleveland Cavaliers,117 - 118
+934,Toronto Raptors,Utah Jazz,118 - 109
+935,Dallas Mavericks,Memphis Grizzlies,111 - 122
+936,Miami Heat,Minnesota Timberwolves,104 - 106
+937,Oklahoma City Thunder,Portland Trail Blazers,107 - 89
+938,Denver Nuggets,Phoenix Suns,149 - 141
+939,Sacramento Kings,San Antonio Spurs,127 - 109
+940,LA Clippers,New York Knicks,105 - 95
+941,Charlotte Hornets,Brooklyn Nets,105 - 102
+942,Houston Rockets,New Orleans Pelicans,146 - 117
+943,Atlanta Hawks,Indiana Pacers,120 - 118
+944,Toronto Raptors,Washington Wizards,117 - 118
+945,Miami Heat,Chicago Bulls,109 - 114
+946,Milwaukee Bucks,Orlando Magic,109 - 111
+947,Boston Celtics,Los Angeles Lakers,111 - 101
+948,Golden State Warriors,Detroit Pistons,115 - 110
+949,Oklahoma City Thunder,Denver Nuggets,127 - 103
+950,Dallas Mavericks,Phoenix Suns,116 - 125
+951,New Orleans Pelicans,Memphis Grizzlies,104 - 107
+952,Philadelphia 76ers,Utah Jazz,126 - 122
+953,Milwaukee Bucks,Cleveland Cavaliers,100 - 112
+954,Minnesota Timberwolves,San Antonio Spurs,141 - 124
+955,Portland Trail Blazers,Detroit Pistons,112 - 119
+956,LA Clippers,Sacramento Kings,111 - 110
+957,Atlanta Hawks,Philadelphia 76ers,132 - 123
+958,Boston Celtics,Utah Jazz,114 - 108
+959,Brooklyn Nets,Los Angeles Lakers,111 - 108
+960,Miami Heat,Charlotte Hornets,102 - 105
+961,Toronto Raptors,Washington Wizards,119 - 104
+962,Chicago Bulls,Indiana Pacers,121 - 103
+963,Houston Rockets,Orlando Magic,97 - 84
+964,Memphis Grizzlies,Phoenix Suns,120 - 118
+965,Oklahoma City Thunder,Denver Nuggets,127 - 140
+966,San Antonio Spurs,Dallas Mavericks,129 - 133
+967,Golden State Warriors,Portland Trail Blazers,130 - 120
+968,Sacramento Kings,New York Knicks,104 - 133
+969,Cleveland Cavaliers,Brooklyn Nets,109 - 104
+970,Detroit Pistons,Washington Wizards,123 - 103
+971,Indiana Pacers,Milwaukee Bucks,115 - 114
+972,New Orleans Pelicans,LA Clippers,127 - 120
+973,Atlanta Hawks,Charlotte Hornets,123 - 110
+974,Boston Celtics,Oklahoma City Thunder,112 - 118
+975,Toronto Raptors,Philadelphia 76ers,118 - 105
+976,Miami Heat,LA Clippers,104 - 119
+977,Houston Rockets,Phoenix Suns,111 - 104
+978,Memphis Grizzlies,Utah Jazz,122 - 115
+979,San Antonio Spurs,Dallas Mavericks,126 - 116
+980,Denver Nuggets,Minnesota Timberwolves,95 - 115
+981,Portland Trail Blazers,New York Knicks,113 - 114
+982,Detroit Pistons,Washington Wizards,125 - 129
+983,Milwaukee Bucks,Los Angeles Lakers,126 - 106
+984,Chicago Bulls,Brooklyn Nets,116 - 110
+985,New Orleans Pelicans,Orlando Magic,93 - 113
+986,Golden State Warriors,Sacramento Kings,130 - 104
+987,Miami Heat,Boston Celtics,91 - 103
+988,Philadelphia 76ers,Indiana Pacers,100 - 112
+989,Atlanta Hawks,LA Clippers,98 - 121
+990,Houston Rockets,Dallas Mavericks,133 - 96
+991,Memphis Grizzlies,Cleveland Cavaliers,124 - 133
+992,Minnesota Timberwolves,Orlando Magic,118 - 111
+993,San Antonio Spurs,Charlotte Hornets,134 - 145
+994,Denver Nuggets,Los Angeles Lakers,131 - 126
+995,Utah Jazz,Toronto Raptors,118 - 126
+996,Phoenix Suns,Sacramento Kings,122 - 106
+997,Brooklyn Nets,Boston Celtics,113 - 115
+998,Detroit Pistons,Oklahoma City Thunder,107 - 113
+999,Houston Rockets,Chicago Bulls,117 - 114
+1000,Memphis Grizzlies,Miami Heat,125 - 91
+1001,Milwaukee Bucks,Indiana Pacers,126 - 119
+1002,San Antonio Spurs,New Orleans Pelicans,119 - 115
+1003,Golden State Warriors,New York Knicks,97 - 94
+1004,Denver Nuggets,Washington Wizards,123 - 126
+1005,Dallas Mavericks,Philadelphia 76ers,125 - 130
+1006,Cleveland Cavaliers,Orlando Magic,103 - 108
+1007,Los Angeles Lakers,Phoenix Suns,107 - 96
+1008,Brooklyn Nets,Atlanta Hawks,122 - 114
+1009,Portland Trail Blazers,Toronto Raptors,105 - 102
+1010,LA Clippers,Charlotte Hornets,123 - 88
+1011,Minnesota Timberwolves,Utah Jazz,128 - 102
+1012,Milwaukee Bucks,Oklahoma City Thunder,105 - 121
+1013,New York Knicks,Miami Heat,116 - 95
+1014,Houston Rockets,Philadelphia 76ers,144 - 137
+1015,Minnesota Timberwolves,Indiana Pacers,130 - 132
+1016,New Orleans Pelicans,Detroit Pistons,81 - 127
+1017,Utah Jazz,Chicago Bulls,97 - 111
+1018,Golden State Warriors,Denver Nuggets,105 - 114
+1019,Phoenix Suns,Toronto Raptors,129 - 89
+1020,Sacramento Kings,Memphis Grizzlies,132 - 122
+1021,Portland Trail Blazers,Washington Wizards,112 - 97
+1022,Los Angeles Lakers,San Antonio Spurs,125 - 109
+1023,Charlotte Hornets,Atlanta Hawks,102 - 134
+1024,Boston Celtics,Brooklyn Nets,104 - 96
+1025,Golden State Warriors,Milwaukee Bucks,104 - 93
+1026,LA Clippers,Cleveland Cavaliers,132 - 119
+1027,Indiana Pacers,Dallas Mavericks,135 - 131
+1028,Orlando Magic,Houston Rockets,108 - 116
+1029,Miami Heat,Detroit Pistons,113 - 116
+1030,Minnesota Timberwolves,New Orleans Pelicans,115 - 119
+1031,Oklahoma City Thunder,Philadelphia 76ers,133 - 100
+1032,San Antonio Spurs,New York Knicks,120 - 105
+1033,Utah Jazz,Washington Wizards,128 - 112
+1034,Los Angeles Lakers,Denver Nuggets,120 - 108
+1035,Phoenix Suns,Chicago Bulls,127 - 121
+1036,Portland Trail Blazers,Memphis Grizzlies,115 - 99
+1037,Sacramento Kings,Cleveland Cavaliers,123 - 119
+1038,Charlotte Hornets,New York Knicks,115 - 98
+1039,Indiana Pacers,Brooklyn Nets,105 - 99
+1040,Golden State Warriors,Toronto Raptors,117 - 114
+1041,Sacramento Kings,Chicago Bulls,116 - 128
+1042,Los Angeles Lakers,Milwaukee Bucks,89 - 118
+1043,Washington Wizards,Orlando Magic,105 - 120
+1044,Miami Heat,Houston Rockets,98 - 102
+1045,Minnesota Timberwolves,New Orleans Pelicans,134 - 93
+1046,Oklahoma City Thunder,Charlotte Hornets,141 - 106
+1047,San Antonio Spurs,Philadelphia 76ers,128 - 120
+1048,Dallas Mavericks,Detroit Pistons,123 - 117
+1049,Utah Jazz,Boston Celtics,99 - 121
+1050,Phoenix Suns,Cleveland Cavaliers,123 - 112
+1051,Portland Trail Blazers,Denver Nuggets,128 - 109
+1052,LA Clippers,Memphis Grizzlies,128 - 108
+1053,Indiana Pacers,Brooklyn Nets,108 - 103
+1054,Atlanta Hawks,Golden State Warriors,124 - 115
+1055,New York Knicks,Washington Wizards,122 - 103
+1056,Sacramento Kings,Milwaukee Bucks,108 - 114
+1057,Los Angeles Lakers,Chicago Bulls,115 - 146
+1058,Detroit Pistons,New Orleans Pelicans,136 - 130
+1059,Utah Jazz,Cleveland Cavaliers,91 - 120
+1060,Atlanta Hawks,Philadelphia 76ers,132 - 119
+1061,Miami Heat,Charlotte Hornets,122 - 105
+1062,Toronto Raptors,San Antonio Spurs,89 - 123
+1063,Portland Trail Blazers,Boston Celtics,116 - 129
+1064,Houston Rockets,Denver Nuggets,111 - 116
+1065,LA Clippers,Oklahoma City Thunder,101 - 103
+1066,Indiana Pacers,Minnesota Timberwolves,119 - 103
+1067,Orlando Magic,Los Angeles Lakers,118 - 106
+1068,Washington Wizards,Toronto Raptors,104 - 112
+1069,Brooklyn Nets,Dallas Mavericks,101 - 120
+1070,New Orleans Pelicans,Philadelphia 76ers,112 - 99
+1071,Denver Nuggets,Chicago Bulls,119 - 129
+1072,Phoenix Suns,Milwaukee Bucks,108 - 106
+1073,Sacramento Kings,Boston Celtics,95 - 113
+1074,Charlotte Hornets,Orlando Magic,104 - 111
+1075,Detroit Pistons,San Antonio Spurs,122 - 96
+1076,Miami Heat,Golden State Warriors,112 - 86
+1077,New York Knicks,Dallas Mavericks,128 - 113
+1078,Houston Rockets,Atlanta Hawks,121 - 114
+1079,Utah Jazz,Memphis Grizzlies,103 - 140
+1080,Portland Trail Blazers,Cleveland Cavaliers,111 - 122
+1081,Sacramento Kings,Oklahoma City Thunder,105 - 121
+1082,Philadelphia 76ers,Washington Wizards,114 - 119
+1083,Brooklyn Nets,Toronto Raptors,86 - 116
+1084,Indiana Pacers,Los Angeles Lakers,119 - 120
+1085,New York Knicks,LA Clippers,113 - 126
+1086,Denver Nuggets,Milwaukee Bucks,127 - 117
+1087,Phoenix Suns,Boston Celtics,102 - 132
+1088,Cleveland Cavaliers,San Antonio Spurs,124 - 116
+1089,Orlando Magic,Dallas Mavericks,92 - 101
+1090,Washington Wizards,Indiana Pacers,109 - 162
+1091,Miami Heat,Atlanta Hawks,122 - 112
+1092,Chicago Bulls,Los Angeles Lakers,119 - 117
+1093,Oklahoma City Thunder,Memphis Grizzlies,125 - 104
+1094,Utah Jazz,Houston Rockets,110 - 121
+1095,Sacramento Kings,Portland Trail Blazers,128 - 107
+1096,Detroit Pistons,Cleveland Cavaliers,133 - 122
+1097,Brooklyn Nets,LA Clippers,100 - 132
+1098,Toronto Raptors,Charlotte Hornets,108 - 97
+1099,Milwaukee Bucks,New York Knicks,107 - 116
+1100,Minnesota Timberwolves,Phoenix Suns,124 - 109
+1101,New Orleans Pelicans,Golden State Warriors,95 - 111
+1102,Denver Nuggets,Utah Jazz,129 - 93
+1103,Orlando Magic,Sacramento Kings,121 - 91
+1104,Washington Wizards,Brooklyn Nets,112 - 115
+1105,Philadelphia 76ers,Miami Heat,95 - 118
+1106,Chicago Bulls,Dallas Mavericks,119 - 120
+1107,Memphis Grizzlies,Los Angeles Lakers,127 - 134
+1108,Oklahoma City Thunder,Indiana Pacers,132 - 111
+1109,San Antonio Spurs,Boston Celtics,111 - 121
+1110,Cleveland Cavaliers,LA Clippers,127 - 122
+1111,New York Knicks,Portland Trail Blazers,110 - 93
+1112,Milwaukee Bucks,Atlanta Hawks,124 - 145
+1113,Minnesota Timberwolves,Detroit Pistons,123 - 104
+1114,New Orleans Pelicans,Charlotte Hornets,98 - 94
+1115,San Antonio Spurs,Golden State Warriors,106 - 148
+1116,Philadelphia 76ers,Toronto Raptors,109 - 127
+1117,Phoenix Suns,Houston Rockets,109 - 148
+1118,Charlotte Hornets,Utah Jazz,110 - 106
+1119,Indiana Pacers,Sacramento Kings,111 - 109
+1120,Orlando Magic,LA Clippers,87 - 96
+1121,Washington Wizards,Miami Heat,94 - 120
+1122,Memphis Grizzlies,Boston Celtics,103 - 117
+1123,Oklahoma City Thunder,Chicago Bulls,145 - 117
+1124,Dallas Mavericks,Brooklyn Nets,109 - 113
+1125,Los Angeles Lakers,Houston Rockets,104 - 98
+1126,Atlanta Hawks,Portland Trail Blazers,113 - 127
+1127,New York Knicks,Philadelphia 76ers,105 - 91
+1128,Milwaukee Bucks,Phoenix Suns,133 - 123
+1129,San Antonio Spurs,Orlando Magic,105 - 116
+1130,Chicago Bulls,Toronto Raptors,137 - 118
+1131,Memphis Grizzlies,Golden State Warriors,125 - 134
+1132,Denver Nuggets,Minnesota Timberwolves,139 - 140
+1133,Cleveland Cavaliers,New York Knicks,124 - 105
+1134,Indiana Pacers,Charlotte Hornets,119 - 105
+1135,Washington Wizards,Sacramento Kings,116 - 111
+1136,Boston Celtics,Miami Heat,103 - 124
+1137,Houston Rockets,Utah Jazz,143 - 105
+1138,Dallas Mavericks,Atlanta Hawks,120 - 118
+1139,Denver Nuggets,San Antonio Spurs,106 - 113
+1140,Oklahoma City Thunder,Detroit Pistons,119 - 103
+1141,LA Clippers,New Orleans Pelicans,114 - 98
+1142,Washington Wizards,Orlando Magic,97 - 109
+1143,Philadelphia 76ers,Milwaukee Bucks,113 - 126
+1144,Brooklyn Nets,Minnesota Timberwolves,90 - 105
+1145,Miami Heat,Memphis Grizzlies,108 - 110
+1146,Toronto Raptors,Portland Trail Blazers,103 - 112
+1147,Los Angeles Lakers,Golden State Warriors,116 - 123
+1148,Charlotte Hornets,Sacramento Kings,102 - 125
+1149,Indiana Pacers,Utah Jazz,140 - 112
+1150,Boston Celtics,Phoenix Suns,123 - 103
+1151,Toronto Raptors,Detroit Pistons,105 - 117
+1152,Chicago Bulls,Portland Trail Blazers,118 - 113
+1153,Houston Rockets,Oklahoma City Thunder,125 - 111
+1154,San Antonio Spurs,Cleveland Cavaliers,113 - 114
+1155,Golden State Warriors,Denver Nuggets,118 - 104
+1156,Los Angeles Lakers,New Orleans Pelicans,124 - 108
+1157,LA Clippers,Dallas Mavericks,114 - 91
+1158,Atlanta Hawks,New York Knicks,105 - 121
+1159,Detroit Pistons,Memphis Grizzlies,103 - 109
+1160,Philadelphia 76ers,Minnesota Timberwolves,109 - 114
+1161,Miami Heat,Milwaukee Bucks,115 - 121
+1162,LA Clippers,Dallas Mavericks,135 - 104
+1163,Charlotte Hornets,Chicago Bulls,117 - 131
+1164,Brooklyn Nets,Toronto Raptors,109 - 120
+1165,Oklahoma City Thunder,Los Angeles Lakers,99 - 126
+1166,Atlanta Hawks,Utah Jazz,147 - 134
+1167,Boston Celtics,Washington Wizards,124 - 90
+1168,Cleveland Cavaliers,Sacramento Kings,113 - 120
+1169,Portland Trail Blazers,San Antonio Spurs,120 - 109
+1170,New York Knicks,Phoenix Suns,112 - 98
+1171,Denver Nuggets,Indiana Pacers,120 - 125
+1172,New Orleans Pelicans,Milwaukee Bucks,107 - 111
+1173,Golden State Warriors,Houston Rockets,96 - 106
+1174,Detroit Pistons,Sacramento Kings,117 - 127
+1175,Miami Heat,Philadelphia 76ers,117 - 105
+1176,Charlotte Hornets,Memphis Grizzlies,100 - 124
+1177,Cleveland Cavaliers,Chicago Bulls,135 - 113
+1178,Indiana Pacers,Washington Wizards,104 - 98
+1179,Orlando Magic,Atlanta Hawks,119 - 112
+1180,Brooklyn Nets,New Orleans Pelicans,119 - 114
+1181,New York Knicks,Boston Celtics,117 - 119
+1182,Milwaukee Bucks,Minnesota Timberwolves,110 - 103
+1183,Oklahoma City Thunder,Los Angeles Lakers,136 - 120
+1184,Phoenix Suns,Golden State Warriors,95 - 133
+1185,LA Clippers,San Antonio Spurs,122 - 117
+1186,Orlando Magic,Boston Celtics,96 - 76
+1187,Washington Wizards,Philadelphia 76ers,103 - 122
+1188,Toronto Raptors,Charlotte Hornets,126 - 96
+1189,Dallas Mavericks,Los Angeles Lakers,97 - 112
+1190,Chicago Bulls,Miami Heat,119 - 111
+1191,Utah Jazz,Portland Trail Blazers,133 - 126
+1192,Golden State Warriors,San Antonio Spurs,111 - 114
+1193,Phoenix Suns,Oklahoma City Thunder,112 - 125
+1194,Sacramento Kings,Denver Nuggets,116 - 124
+1195,LA Clippers,Houston Rockets,134 - 117
+1196,Detroit Pistons,New York Knicks,115 - 106
+1197,Indiana Pacers,Cleveland Cavaliers,114 - 112
+1198,Brooklyn Nets,Atlanta Hawks,109 - 133
+1199,Milwaukee Bucks,New Orleans Pelicans,136 - 111
+1200,Memphis Grizzlies,Minnesota Timberwolves,125 - 141
+1201,Detroit Pistons,Milwaukee Bucks,119 - 125
+1202,Indiana Pacers,Orlando Magic,115 - 129
+1203,Philadelphia 76ers,Atlanta Hawks,110 - 124
+1204,Boston Celtics,Charlotte Hornets,130 - 94
+1205,New York Knicks,Cleveland Cavaliers,102 - 108
+1206,Chicago Bulls,Washington Wizards,119 - 89
+1207,New Orleans Pelicans,Miami Heat,104 - 153
+1208,Dallas Mavericks,Toronto Raptors,124 - 102
+1209,Minnesota Timberwolves,Brooklyn Nets,117 - 91
+1210,Denver Nuggets,Memphis Grizzlies,117 - 109
+1211,Utah Jazz,Oklahoma City Thunder,111 - 145
+1212,Phoenix Suns,San Antonio Spurs,117 - 98
+1213,Portland Trail Blazers,Golden State Warriors,86 - 103
+1214,Sacramento Kings,LA Clippers,100 - 101
+1215,Los Angeles Lakers,Houston Rockets,140 - 109
+1216,Atlanta Hawks,Orlando Magic,117 - 105
+1217,Boston Celtics,Charlotte Hornets,93 - 86
+1218,Brooklyn Nets,New York Knicks,105 - 113
+1219,Cleveland Cavaliers,Indiana Pacers,118 - 126
+1220,Miami Heat,Washington Wizards,118 - 119
+1221,Philadelphia 76ers,Chicago Bulls,102 - 122
+1222,Milwaukee Bucks,Detroit Pistons,140 - 133
+1223,Houston Rockets,Denver Nuggets,111 - 126
+1224,Memphis Grizzlies,Dallas Mavericks,132 - 97
+1225,Minnesota Timberwolves,Utah Jazz,116 - 105
+1226,New Orleans Pelicans,Oklahoma City Thunder,100 - 115
+1227,San Antonio Spurs,Toronto Raptors,125 - 118
+1228,Golden State Warriors,LA Clippers,119 - 124
+1229,Portland Trail Blazers,Los Angeles Lakers,109 - 81
+1230,Sacramento Kings,Phoenix Suns,109 - 98
+0,Oklahoma City Thunder,Houston Rockets,125 - 124
+1,Los Angeles Lakers,Golden State Warriors,109 - 119
+2,New York Knicks,Cleveland Cavaliers,119 - 111
+3,Charlotte Hornets,Brooklyn Nets,136 - 117
+4,Orlando Magic,Miami Heat,125 - 121
+5,Atlanta Hawks,Toronto Raptors,118 - 138
+6,Boston Celtics,Philadelphia 76ers,116 - 117
+7,Chicago Bulls,Detroit Pistons,115 - 111
+8,Memphis Grizzlies,New Orleans Pelicans,128 - 122
+9,Milwaukee Bucks,Washington Wizards,133 - 120
+10,Utah Jazz,LA Clippers,129 - 108
+11,Dallas Mavericks,San Antonio Spurs,92 - 125
+12,Phoenix Suns,Sacramento Kings,120 - 116
+13,Portland Trail Blazers,Minnesota Timberwolves,114 - 118
+14,Indiana Pacers,Oklahoma City Thunder,135 - 141
+15,Golden State Warriors,Denver Nuggets,137 - 131
+16,Toronto Raptors,Milwaukee Bucks,116 - 122
+17,Orlando Magic,Atlanta Hawks,107 - 111
+18,New York Knicks,Boston Celtics,105 - 95
+19,Brooklyn Nets,Cleveland Cavaliers,124 - 131
+20,Houston Rockets,Detroit Pistons,111 - 115
+21,Memphis Grizzlies,Miami Heat,114 - 146
+22,New Orleans Pelicans,San Antonio Spurs,116 - 120
+23,Dallas Mavericks,Washington Wizards,107 - 117
+24,Los Angeles Lakers,Minnesota Timberwolves,128 - 110
+25,Portland Trail Blazers,Golden State Warriors,139 - 119
+26,Sacramento Kings,Utah Jazz,105 - 104
+27,LA Clippers,Phoenix Suns,129 - 102
+28,Orlando Magic,Chicago Bulls,98 - 110
+29,Atlanta Hawks,Oklahoma City Thunder,100 - 117
+30,Philadelphia 76ers,Charlotte Hornets,125 - 121
+31,Memphis Grizzlies,Indiana Pacers,128 - 103
+32,Denver Nuggets,Phoenix Suns,133 - 111
+33,San Antonio Spurs,Brooklyn Nets,118 - 107
+34,Detroit Pistons,Boston Celtics,119 - 113
+35,Cleveland Cavaliers,Milwaukee Bucks,118 - 113
+36,Miami Heat,New York Knicks,115 - 107
+37,Washington Wizards,Charlotte Hornets,113 - 139
+38,Minnesota Timberwolves,Indiana Pacers,114 - 110
+39,Dallas Mavericks,Toronto Raptors,139 - 129
+40,LA Clippers,Portland Trail Blazers,114 - 107
+41,Sacramento Kings,Los Angeles Lakers,120 - 127
+42,Detroit Pistons,Cleveland Cavaliers,95 - 116
+43,Philadelphia 76ers,Orlando Magic,136 - 124
+44,Chicago Bulls,Atlanta Hawks,128 - 123
+45,Houston Rockets,Brooklyn Nets,137 - 109
+46,New Orleans Pelicans,Boston Celtics,90 - 122
+47,San Antonio Spurs,Toronto Raptors,121 - 103
+48,Dallas Mavericks,Oklahoma City Thunder,94 - 101
+49,Utah Jazz,Phoenix Suns,138 - 134
+50,Minnesota Timberwolves,Denver Nuggets,114 - 127
+51,Golden State Warriors,Memphis Grizzlies,131 - 118
+52,Los Angeles Lakers,Portland Trail Blazers,108 - 122
+53,Washington Wizards,Philadelphia 76ers,134 - 139
+54,Miami Heat,Charlotte Hornets,144 - 117
+55,Milwaukee Bucks,New York Knicks,121 - 111
+56,Oklahoma City Thunder,Sacramento Kings,107 - 101
+57,Golden State Warriors,LA Clippers,98 - 79
+58,Toronto Raptors,Houston Rockets,121 - 139
+59,Boston Celtics,Cleveland Cavaliers,125 - 105
+60,Detroit Pistons,Orlando Magic,135 - 116
+61,Brooklyn Nets,Atlanta Hawks,112 - 117
+62,Chicago Bulls,Sacramento Kings,126 - 113
+63,Dallas Mavericks,Indiana Pacers,107 - 105
+64,Denver Nuggets,New Orleans Pelicans,122 - 88
+65,Utah Jazz,Portland Trail Blazers,134 - 136
+66,Minnesota Timberwolves,Los Angeles Lakers,115 - 116
+67,Phoenix Suns,Memphis Grizzlies,113 - 114
+68,Charlotte Hornets,Orlando Magic,107 - 123
+69,Milwaukee Bucks,Golden State Warriors,120 - 110
+70,Oklahoma City Thunder,Washington Wizards,127 - 108
+71,San Antonio Spurs,Miami Heat,107 - 101
+72,Indiana Pacers,Atlanta Hawks,108 - 128
+73,Philadelphia 76ers,Boston Celtics,108 - 109
+74,Cleveland Cavaliers,Toronto Raptors,101 - 112
+75,Chicago Bulls,New York Knicks,135 - 125
+76,Memphis Grizzlies,Los Angeles Lakers,112 - 117
+77,Phoenix Suns,Utah Jazz,118 - 96
+78,Portland Trail Blazers,Denver Nuggets,109 - 107
+79,LA Clippers,New Orleans Pelicans,126 - 124
+80,Milwaukee Bucks,Sacramento Kings,133 - 135
+81,Charlotte Hornets,Minnesota Timberwolves,105 - 122
+82,Indiana Pacers,Golden State Warriors,114 - 109
+83,Washington Wizards,Orlando Magic,94 - 125
+84,Boston Celtics,Houston Rockets,101 - 128
+85,Detroit Pistons,Dallas Mavericks,122 - 110
+86,Oklahoma City Thunder,New Orleans Pelicans,137 - 106
+87,Brooklyn Nets,Philadelphia 76ers,105 - 129
+88,Charlotte Hornets,Utah Jazz,126 - 103
+89,Cleveland Cavaliers,Atlanta Hawks,117 - 109
+90,Toronto Raptors,Memphis Grizzlies,117 - 104
+91,New York Knicks,Chicago Bulls,128 - 116
+92,Phoenix Suns,San Antonio Spurs,130 - 118
+93,Los Angeles Lakers,Miami Heat,130 - 120
